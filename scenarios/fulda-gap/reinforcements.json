@@ -1,0 +1,550 @@
+{
+  "reinforcements": [
+    {
+      "phase": 1,
+      "unit": {
+        "id": "B13",
+        "side": "blue",
+        "name": "PzBtl 144（增援）",
+        "formation_id": "formation-B13",
+        "equipment": {
+          "tanks": 31,
+          "ifv": 10,
+          "infantry": 4,
+          "artillery": 0,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-549500-5602000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-B13",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 1,
+      "unit": {
+        "id": "R13",
+        "side": "red",
+        "name": "39 GMRD（增援）",
+        "formation_id": "formation-R13",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-555000-5615000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-R13",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 2,
+      "unit": {
+        "id": "B14",
+        "side": "blue",
+        "name": "PzGrenBtl 141（增援）",
+        "formation_id": "formation-B14",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-548500-5605500",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-B14",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 2,
+      "unit": {
+        "id": "R14",
+        "side": "red",
+        "name": "57 GMRD（增援）",
+        "formation_id": "formation-R14",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-556500-5615000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-R14",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 3,
+      "unit": {
+        "id": "B15",
+        "side": "blue",
+        "name": "PzBtl 143（补充）",
+        "formation_id": "formation-B15",
+        "equipment": {
+          "tanks": 31,
+          "ifv": 10,
+          "infantry": 4,
+          "artillery": 0,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-548500-5602500",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-B15",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 3,
+      "unit": {
+        "id": "R15",
+        "side": "red",
+        "name": "79 GTD（第二梯队）",
+        "formation_id": "formation-R15",
+        "equipment": {
+          "tanks": 31,
+          "ifv": 10,
+          "infantry": 4,
+          "artillery": 0,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-555500-5613500",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-R15",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 4,
+      "unit": {
+        "id": "B16",
+        "side": "blue",
+        "name": "3-11 ACR（增援）",
+        "formation_id": "formation-B16",
+        "equipment": {
+          "tanks": 31,
+          "ifv": 10,
+          "infantry": 4,
+          "artillery": 0,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-550000-5602000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-B16",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 4,
+      "unit": {
+        "id": "R16",
+        "side": "red",
+        "name": "OMG（第二梯队）",
+        "formation_id": "formation-R16",
+        "equipment": {
+          "tanks": 31,
+          "ifv": 10,
+          "infantry": 4,
+          "artillery": 0,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-555000-5612000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-R16",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 5,
+      "unit": {
+        "id": "B17",
+        "side": "blue",
+        "name": "PzArtBtl 145（增援）",
+        "formation_id": "formation-B17",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-548000-5601000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-B17",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 5,
+      "unit": {
+        "id": "R17",
+        "side": "red",
+        "name": "8 Gds Army（炮兵增援）",
+        "formation_id": "formation-R17",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-556500-5614500",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-R17",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 6,
+      "unit": {
+        "id": "B18",
+        "side": "blue",
+        "name": "PzPiBtl 143（增援）",
+        "formation_id": "formation-B18",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-547500-5600000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-B18",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 6,
+      "unit": {
+        "id": "R18",
+        "side": "red",
+        "name": "39 GMRD（第三梯队）",
+        "formation_id": "formation-R18",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-554000-5611000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-R18",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 7,
+      "unit": {
+        "id": "B19",
+        "side": "blue",
+        "name": "PzGrenBtl 142（增援）",
+        "formation_id": "formation-B19",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-549500-5601000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-B19",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 7,
+      "unit": {
+        "id": "R19",
+        "side": "red",
+        "name": "57 GMRD（第三梯队）",
+        "formation_id": "formation-R19",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-557000-5612000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-R19",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    }
+  ]
+}

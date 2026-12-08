@@ -1,0 +1,15 @@
+{
+  "map_id": "fulda-huenfeld",
+  "map_version": "0.2.0-m1",
+  "historical_profile": "1989-strategic-reviewed",
+  "bounds": [9.61, 50.52, 9.84, 50.69],
+  "bounds_status": "M1 proposal; M0/M6 acceptance pending",
+  "cell_size_m": 500,
+  "road_simplification_m": 5,
+  "dem_size": [544, 608],
+  "dem_source_crs": "EPSG:25832",
+  "rules_crs": "EPSG:32632",
+  "vertical_datum": "DHHN2016 normal height, metres (EPSG:7837); unchanged",
+  "wcs_endpoint": "https://inspire-hessen.de/raster/dgm1/ows",
+  "overpass_endpoint": "https://ovp.dresel.systems/api/interpreter"
+}

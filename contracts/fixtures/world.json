@@ -1,0 +1,299 @@
+{
+  "battles": [],
+  "clock": {
+    "active_side": "blue",
+    "day": 1,
+    "phase_index": 0
+  },
+  "commands": [],
+  "contacts": {
+    "blue": [],
+    "red": []
+  },
+  "contract_version": "0.2.0-m0.1",
+  "control": {
+    "c-0": "neutral",
+    "c-1": "neutral",
+    "c-2": "neutral"
+  },
+  "deviations": {
+    "blue": [],
+    "red": []
+  },
+  "events": [],
+  "history": [
+    {
+      "blue": {
+        "capabilities": [
+          "fixture:hold",
+          "fixture:end_side"
+        ],
+        "clock": {
+          "active_side": "blue",
+          "day": 1,
+          "phase_index": 0
+        },
+        "contacts": [],
+        "contract_version": "0.2.0-m0.1",
+        "control": {
+          "c-0": "neutral",
+          "c-1": "neutral",
+          "c-2": "neutral"
+        },
+        "deviations": [],
+        "events": [],
+        "integration_status": "synthetic-fixture",
+        "map_id": "m0-synthetic",
+        "map_version": "0.1.0",
+        "observer_side": "blue",
+        "revision": 0,
+        "rules": {
+          "ap_budget": 4,
+          "ap_charge_at": "execution",
+          "hold_ap": 1,
+          "phase_minutes": 240,
+          "phases": [
+            "morning",
+            "afternoon",
+            "evening"
+          ]
+        },
+        "ruleset_id": "m0-fixture",
+        "ruleset_version": "0.1.0",
+        "units": [
+          {
+            "ammo": 100,
+            "ap": 4,
+            "authority": "none",
+            "cell_id": "c-0",
+            "commander": {
+              "competence": 0.5,
+              "id": "blue-commander"
+            },
+            "equipment": {
+              "fixture-vehicle": 10
+            },
+            "fatigue": 0,
+            "formation_id": "blue-formation-01",
+            "fuel": 100,
+            "id": "blue-bn-01",
+            "max_ap": 4,
+            "name": "blue fixture battalion",
+            "organization": 100,
+            "reported_revision": 0,
+            "side": "blue",
+            "status": "ready"
+          }
+        ]
+      },
+      "red": {
+        "capabilities": [
+          "fixture:hold",
+          "fixture:end_side"
+        ],
+        "clock": {
+          "active_side": "blue",
+          "day": 1,
+          "phase_index": 0
+        },
+        "contacts": [],
+        "contract_version": "0.2.0-m0.1",
+        "control": {
+          "c-0": "neutral",
+          "c-1": "neutral",
+          "c-2": "neutral"
+        },
+        "deviations": [],
+        "events": [],
+        "integration_status": "synthetic-fixture",
+        "map_id": "m0-synthetic",
+        "map_version": "0.1.0",
+        "observer_side": "red",
+        "revision": 0,
+        "rules": {
+          "ap_budget": 4,
+          "ap_charge_at": "execution",
+          "hold_ap": 1,
+          "phase_minutes": 240,
+          "phases": [
+            "morning",
+            "afternoon",
+            "evening"
+          ]
+        },
+        "ruleset_id": "m0-fixture",
+        "ruleset_version": "0.1.0",
+        "units": [
+          {
+            "ammo": 100,
+            "ap": 4,
+            "authority": "none",
+            "cell_id": "c-2",
+            "commander": {
+              "competence": 0.5,
+              "id": "red-commander"
+            },
+            "equipment": {
+              "fixture-vehicle": 10
+            },
+            "fatigue": 0,
+            "formation_id": "red-formation-01",
+            "fuel": 100,
+            "id": "red-bn-01",
+            "max_ap": 4,
+            "name": "red fixture battalion",
+            "organization": 100,
+            "reported_revision": 0,
+            "side": "red",
+            "status": "ready"
+          }
+        ]
+      },
+      "revision": 0
+    }
+  ],
+  "known_control": {
+    "blue": {
+      "c-0": "neutral",
+      "c-1": "neutral",
+      "c-2": "neutral"
+    },
+    "red": {
+      "c-0": "neutral",
+      "c-1": "neutral",
+      "c-2": "neutral"
+    }
+  },
+  "map_id": "m0-synthetic",
+  "map_version": "0.1.0",
+  "pending_commands": [],
+  "reports": {
+    "blue": [
+      {
+        "ammo": 100,
+        "ap": 4,
+        "authority": "none",
+        "cell_id": "c-0",
+        "commander": {
+          "competence": 0.5,
+          "id": "blue-commander"
+        },
+        "equipment": {
+          "fixture-vehicle": 10
+        },
+        "fatigue": 0,
+        "formation_id": "blue-formation-01",
+        "fuel": 100,
+        "id": "blue-bn-01",
+        "max_ap": 4,
+        "name": "blue fixture battalion",
+        "organization": 100,
+        "reported_revision": 0,
+        "side": "blue",
+        "status": "ready"
+      }
+    ],
+    "red": [
+      {
+        "ammo": 100,
+        "ap": 4,
+        "authority": "none",
+        "cell_id": "c-2",
+        "commander": {
+          "competence": 0.5,
+          "id": "red-commander"
+        },
+        "equipment": {
+          "fixture-vehicle": 10
+        },
+        "fatigue": 0,
+        "formation_id": "red-formation-01",
+        "fuel": 100,
+        "id": "red-bn-01",
+        "max_ap": 4,
+        "name": "red fixture battalion",
+        "organization": 100,
+        "reported_revision": 0,
+        "side": "red",
+        "status": "ready"
+      }
+    ]
+  },
+  "revision": 0,
+  "rules": {
+    "ap_budget": 4,
+    "ap_charge_at": "execution",
+    "hold_ap": 1,
+    "phase_minutes": 240,
+    "phases": [
+      "morning",
+      "afternoon",
+      "evening"
+    ]
+  },
+  "ruleset_id": "m0-fixture",
+  "ruleset_version": "0.1.0",
+  "scores": {
+    "blue": 0,
+    "red": 0
+  },
+  "seed": 1989,
+  "stocks": {
+    "blue": {
+      "ammo": 100,
+      "fuel": 100
+    },
+    "red": {
+      "ammo": 100,
+      "fuel": 100
+    }
+  },
+  "units": [
+    {
+      "ammo": 100,
+      "ap": 4,
+      "authority": "none",
+      "cell_id": "c-0",
+      "commander": {
+        "competence": 0.5,
+        "id": "blue-commander"
+      },
+      "equipment": {
+        "fixture-vehicle": 10
+      },
+      "fatigue": 0,
+      "formation_id": "blue-formation-01",
+      "fuel": 100,
+      "id": "blue-bn-01",
+      "max_ap": 4,
+      "name": "blue fixture battalion",
+      "organization": 100,
+      "reported_revision": 0,
+      "side": "blue",
+      "status": "ready"
+    },
+    {
+      "ammo": 100,
+      "ap": 4,
+      "authority": "none",
+      "cell_id": "c-2",
+      "commander": {
+        "competence": 0.5,
+        "id": "red-commander"
+      },
+      "equipment": {
+        "fixture-vehicle": 10
+      },
+      "fatigue": 0,
+      "formation_id": "red-formation-01",
+      "fuel": 100,
+      "id": "red-bn-01",
+      "max_ap": 4,
+      "name": "red fixture battalion",
+      "organization": 100,
+      "reported_revision": 0,
+      "side": "red",
+      "status": "ready"
+    }
+  ]
+}

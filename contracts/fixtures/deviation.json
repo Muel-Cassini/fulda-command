@@ -1,0 +1,14 @@
+{
+  "id": "deviation-fixture",
+  "command_id": "cmd-fixture-hold",
+  "intent": "保持预备队",
+  "actual_action": "hold",
+  "reason_code": "fixture",
+  "known_contact_ids": [],
+  "communications": "delayed",
+  "authority": "preserve",
+  "ap_delta": -1,
+  "minutes_delta": 0,
+  "resource_delta": {},
+  "report_revision": 0
+}

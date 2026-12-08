@@ -1,0 +1,73 @@
+{
+  "format": "fulda-scenario",
+  "version": 2,
+  "contract_version": "0.2.0-m0.1",
+  "id": "m0-integration",
+  "title": "M0 合成接口测试",
+  "description": "仅供模块联调，不是富尔达真实地图或可玩战役。",
+  "synthetic": true,
+  "map_id": "m0-synthetic",
+  "map_version": "0.1.0",
+  "ruleset_id": "m0-fixture",
+  "ruleset_version": "0.1.0",
+  "seed": 1989,
+  "rules": {
+    "phases": [
+      "morning",
+      "afternoon",
+      "evening"
+    ],
+    "phase_minutes": 240,
+    "ap_budget": 4,
+    "hold_ap": 1,
+    "ap_charge_at": "execution"
+  },
+  "units": [
+    {
+      "id": "blue-bn-01",
+      "side": "blue",
+      "name": "blue fixture battalion",
+      "formation_id": "blue-formation-01",
+      "equipment": {
+        "fixture-vehicle": 10
+      },
+      "cell_id": "c-0",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 0,
+      "organization": 100,
+      "ammo": 100,
+      "fuel": 100,
+      "status": "ready",
+      "commander": {
+        "id": "blue-commander",
+        "competence": 0.5
+      },
+      "authority": "none",
+      "reported_revision": 0
+    },
+    {
+      "id": "red-bn-01",
+      "side": "red",
+      "name": "red fixture battalion",
+      "formation_id": "red-formation-01",
+      "equipment": {
+        "fixture-vehicle": 10
+      },
+      "cell_id": "c-2",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 0,
+      "organization": 100,
+      "ammo": 100,
+      "fuel": 100,
+      "status": "ready",
+      "commander": {
+        "id": "red-commander",
+        "competence": 0.5
+      },
+      "authority": "none",
+      "reported_revision": 0
+    }
+  ]
+}

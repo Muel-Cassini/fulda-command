@@ -1,0 +1,11 @@
+{
+  "command_id": "cmd-fixture-hold",
+  "expected_revision": 0,
+  "kind": "hold",
+  "unit_ids": [
+    "blue-bn-01"
+  ],
+  "constraints": {
+    "reserve_ap": 1
+  }
+}

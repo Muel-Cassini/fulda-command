@@ -1,0 +1,18 @@
+{
+  "id": "event-fixture",
+  "kind": "fixture",
+  "clock": {
+    "active_side": "blue",
+    "day": 1,
+    "phase_index": 0
+  },
+  "scope": [
+    "c-1"
+  ],
+  "visibility": "public",
+  "release_revision": 0,
+  "expires_phase": 1,
+  "effects": {},
+  "caused_by": "cmd-fixture-hold",
+  "summary": "Contract example; no gameplay effect"
+}

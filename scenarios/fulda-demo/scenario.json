@@ -1,0 +1,1323 @@
+{
+  "format": "fulda-m3-scenario",
+  "version": 1,
+  "id": "fulda-demo-huenfeld-1989",
+  "title": "富尔达 · 1989 · 许恩费尔德走廊（演示）",
+  "synthetic": true,
+  "map_id": "fulda-huenfeld",
+  "map_version": "0.2.0-m1",
+  "seed": 1989,
+  "rules": {
+    "phases": [
+      "morning",
+      "afternoon",
+      "evening"
+    ],
+    "phase_minutes": 240,
+    "ap_budget": 4,
+    "hold_ap": 1,
+    "ap_charge_at": "execution"
+  },
+  "profile": {
+    "side_order": [
+      "blue",
+      "red"
+    ],
+    "rates_milli_ap_per_km": {
+      "tracked": {
+        "road": 500,
+        "offroad": 1600
+      },
+      "wheeled": {
+        "road": 400,
+        "offroad": 2200
+      },
+      "foot": {
+        "road": 1400,
+        "offroad": 1800
+      }
+    },
+    "terrain_permille": {
+      "plain": 1000,
+      "forest": 1600,
+      "town": 1400,
+      "urban": 1800,
+      "hills": 1500,
+      "water": 0
+    },
+    "max_slope_deg": {
+      "tracked": 35,
+      "wheeled": 22,
+      "foot": 45
+    },
+    "slope_permille_per_degree": 20,
+    "fatigue_permille_per_point": 4,
+    "weather_by_phase": {},
+    "communications_permille": 1000,
+    "zoc_min_organization": 25,
+    "zoc_max_fatigue": 85,
+    "disengage_ap": 1,
+    "contact_probe_ap": 1,
+    "battle_ap": 1,
+    "battle_range_cells": 2,
+    "battle_support_cells": 2,
+    "battle_artillery_cells": 3,
+    "battle_main_ap": 1,
+    "battle_support_ap": 1,
+    "battle_artillery_ap": 1,
+    "battle_max_fatigue": 90,
+    "battle_min_organization": 20,
+    "battle_min_ammo": 5,
+    "battle_support_power_permille": 180,
+    "battle_artillery_power_permille": 320,
+    "command_delay_minutes": 20,
+    "battle_loss_permille": 140,
+    "battle_destroy_equipment": 2,
+    "battle_retreat_organization": 12,
+    "fuel_per_move_ap": {
+      "tracked": 5,
+      "wheeled": 4,
+      "foot": 0
+    },
+    "move_fatigue_per_ap": 3,
+    "resupply_ap": 1,
+    "defend_ap": 1,
+    "recon_ap": 1,
+    "recon_radius_cells": 2,
+    "rest_fatigue_recovery": 16,
+    "reserve_fatigue_recovery": 8,
+    "active_fatigue_recovery": 2,
+    "rest_organization_recovery": 12,
+    "reserve_organization_recovery": 6,
+    "active_organization_recovery": 2,
+    "recovery_supply_required": true,
+    "supply_through_neutral": true,
+    "retreat_ap_limit": 3,
+    "retreat_fatigue": 12,
+    "retreat_organization_loss": 15,
+    "score_to_win": 60,
+    "max_phases": 6
+  },
+  "units": [
+    {
+      "id": "B01",
+      "side": "blue",
+      "name": "第 11 骑兵侦察营",
+      "formation_id": "formation-B01",
+      "equipment": {
+        "tanks": 6,
+        "ifv": 8,
+        "infantry": 8,
+        "artillery": 0,
+        "recon": 12,
+        "anti_tank": 3
+      },
+      "cell_id": "c-553000-5613000",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 8.0,
+      "organization": 92.0,
+      "ammo": 80,
+      "fuel": 85,
+      "status": "ready",
+      "commander": {
+        "id": "commander-B01",
+        "competence": 0.85
+      },
+      "authority": "preserve",
+      "reported_revision": 0
+    },
+    {
+      "id": "B02",
+      "side": "blue",
+      "name": "第 21 装甲营",
+      "formation_id": "formation-B02",
+      "equipment": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      },
+      "cell_id": "c-554000-5612500",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 10.0,
+      "organization": 90.0,
+      "ammo": 80,
+      "fuel": 85,
+      "status": "ready",
+      "commander": {
+        "id": "commander-B02",
+        "competence": 0.8
+      },
+      "authority": "mission",
+      "reported_revision": 0
+    },
+    {
+      "id": "B03",
+      "side": "blue",
+      "name": "第 31 机械化营",
+      "formation_id": "formation-B03",
+      "equipment": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      },
+      "cell_id": "c-554500-5612500",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 14.0,
+      "organization": 88.0,
+      "ammo": 75,
+      "fuel": 80,
+      "status": "ready",
+      "commander": {
+        "id": "commander-B03",
+        "competence": 0.75
+      },
+      "authority": "preserve",
+      "reported_revision": 0
+    },
+    {
+      "id": "B04",
+      "side": "blue",
+      "name": "第 41 步兵营",
+      "formation_id": "formation-B04",
+      "equipment": {
+        "tanks": 0,
+        "ifv": 5,
+        "infantry": 36,
+        "artillery": 2,
+        "recon": 1,
+        "anti_tank": 7
+      },
+      "cell_id": "c-554000-5612000",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 18.0,
+      "organization": 84.0,
+      "ammo": 70,
+      "fuel": 75,
+      "status": "ready",
+      "commander": {
+        "id": "commander-B04",
+        "competence": 0.7
+      },
+      "authority": "preserve",
+      "reported_revision": 0
+    },
+    {
+      "id": "B05",
+      "side": "blue",
+      "name": "第 12 骑兵侦察营",
+      "formation_id": "formation-B05",
+      "equipment": {
+        "tanks": 5,
+        "ifv": 7,
+        "infantry": 7,
+        "artillery": 0,
+        "recon": 10,
+        "anti_tank": 3
+      },
+      "cell_id": "c-552000-5610500",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 16.0,
+      "organization": 80.0,
+      "ammo": 78,
+      "fuel": 82,
+      "status": "ready",
+      "commander": {
+        "id": "commander-B05",
+        "competence": 0.7
+      },
+      "authority": "preserve",
+      "reported_revision": 0
+    },
+    {
+      "id": "B06",
+      "side": "blue",
+      "name": "第 33 机械化营",
+      "formation_id": "formation-B06",
+      "equipment": {
+        "tanks": 8,
+        "ifv": 26,
+        "infantry": 10,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 5
+      },
+      "cell_id": "c-551000-5607500",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 12.0,
+      "organization": 86.0,
+      "ammo": 76,
+      "fuel": 80,
+      "status": "ready",
+      "commander": {
+        "id": "commander-B06",
+        "competence": 0.7
+      },
+      "authority": "preserve",
+      "reported_revision": 0
+    },
+    {
+      "id": "B07",
+      "side": "blue",
+      "name": "第 51 装甲营",
+      "formation_id": "formation-B07",
+      "equipment": {
+        "tanks": 25,
+        "ifv": 8,
+        "infantry": 3,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 5
+      },
+      "cell_id": "c-547500-5600000",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 22.0,
+      "organization": 88.0,
+      "ammo": 78,
+      "fuel": 82,
+      "status": "ready",
+      "commander": {
+        "id": "commander-B07",
+        "competence": 0.8
+      },
+      "authority": "preserve",
+      "reported_revision": 0
+    },
+    {
+      "id": "B08",
+      "side": "blue",
+      "name": "第 5 炮兵营",
+      "formation_id": "formation-B08",
+      "equipment": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      },
+      "cell_id": "c-550000-5601000",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 0.0,
+      "organization": 96.0,
+      "ammo": 100,
+      "fuel": 95,
+      "status": "ready",
+      "commander": {
+        "id": "commander-B08",
+        "competence": 0.75
+      },
+      "authority": "preserve",
+      "reported_revision": 0
+    },
+    {
+      "id": "B09",
+      "side": "blue",
+      "name": "第 42 步兵营（疲惫）",
+      "formation_id": "formation-B09",
+      "equipment": {
+        "tanks": 0,
+        "ifv": 3,
+        "infantry": 20,
+        "artillery": 1,
+        "recon": 0,
+        "anti_tank": 4
+      },
+      "cell_id": "c-548000-5603000",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 94.0,
+      "organization": 14.0,
+      "ammo": 3,
+      "fuel": 25,
+      "status": "ready",
+      "commander": {
+        "id": "commander-B09",
+        "competence": 0.55
+      },
+      "authority": "preserve",
+      "reported_revision": 0
+    },
+    {
+      "id": "R01",
+      "side": "red",
+      "name": "第 51 摩步营（前卫）",
+      "formation_id": "formation-R01",
+      "equipment": {
+        "tanks": 7,
+        "ifv": 21,
+        "infantry": 8,
+        "artillery": 1,
+        "recon": 1,
+        "anti_tank": 4
+      },
+      "cell_id": "c-554000-5613000",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 10.0,
+      "organization": 86.0,
+      "ammo": 78,
+      "fuel": 80,
+      "status": "ready",
+      "commander": {
+        "id": "commander-R01",
+        "competence": 0.68
+      },
+      "authority": "mission",
+      "reported_revision": 0
+    },
+    {
+      "id": "R02",
+      "side": "red",
+      "name": "第 61 坦克营",
+      "formation_id": "formation-R02",
+      "equipment": {
+        "tanks": 25,
+        "ifv": 8,
+        "infantry": 3,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 5
+      },
+      "cell_id": "c-555000-5613500",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 8.0,
+      "organization": 92.0,
+      "ammo": 85,
+      "fuel": 85,
+      "status": "ready",
+      "commander": {
+        "id": "commander-R02",
+        "competence": 0.75
+      },
+      "authority": "mission",
+      "reported_revision": 0
+    },
+    {
+      "id": "R03",
+      "side": "red",
+      "name": "第 62 坦克营",
+      "formation_id": "formation-R03",
+      "equipment": {
+        "tanks": 23,
+        "ifv": 8,
+        "infantry": 3,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 4
+      },
+      "cell_id": "c-555000-5614000",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 12.0,
+      "organization": 90.0,
+      "ammo": 82,
+      "fuel": 82,
+      "status": "ready",
+      "commander": {
+        "id": "commander-R03",
+        "competence": 0.7
+      },
+      "authority": "mission",
+      "reported_revision": 0
+    },
+    {
+      "id": "R04",
+      "side": "red",
+      "name": "第 71 侦察营",
+      "formation_id": "formation-R04",
+      "equipment": {
+        "tanks": 5,
+        "ifv": 6,
+        "infantry": 6,
+        "artillery": 0,
+        "recon": 10,
+        "anti_tank": 2
+      },
+      "cell_id": "c-554500-5614000",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 6.0,
+      "organization": 88.0,
+      "ammo": 82,
+      "fuel": 85,
+      "status": "ready",
+      "commander": {
+        "id": "commander-R04",
+        "competence": 0.65
+      },
+      "authority": "preserve",
+      "reported_revision": 0
+    },
+    {
+      "id": "R05",
+      "side": "red",
+      "name": "第 53 摩步营",
+      "formation_id": "formation-R05",
+      "equipment": {
+        "tanks": 8,
+        "ifv": 24,
+        "infantry": 10,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 5
+      },
+      "cell_id": "c-556000-5613500",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 14.0,
+      "organization": 86.0,
+      "ammo": 78,
+      "fuel": 80,
+      "status": "ready",
+      "commander": {
+        "id": "commander-R05",
+        "competence": 0.65
+      },
+      "authority": "mission",
+      "reported_revision": 0
+    },
+    {
+      "id": "R06",
+      "side": "red",
+      "name": "第 39 摩步营",
+      "formation_id": "formation-R06",
+      "equipment": {
+        "tanks": 7,
+        "ifv": 21,
+        "infantry": 8,
+        "artillery": 1,
+        "recon": 1,
+        "anti_tank": 4
+      },
+      "cell_id": "c-547000-5612000",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 10.0,
+      "organization": 90.0,
+      "ammo": 80,
+      "fuel": 82,
+      "status": "ready",
+      "commander": {
+        "id": "commander-R06",
+        "competence": 0.7
+      },
+      "authority": "mission",
+      "reported_revision": 0
+    },
+    {
+      "id": "R07",
+      "side": "red",
+      "name": "第 41 坦克营",
+      "formation_id": "formation-R07",
+      "equipment": {
+        "tanks": 25,
+        "ifv": 8,
+        "infantry": 3,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 5
+      },
+      "cell_id": "c-556000-5612500",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 16.0,
+      "organization": 88.0,
+      "ammo": 82,
+      "fuel": 84,
+      "status": "ready",
+      "commander": {
+        "id": "commander-R07",
+        "competence": 0.7
+      },
+      "authority": "mission",
+      "reported_revision": 0
+    },
+    {
+      "id": "R08",
+      "side": "red",
+      "name": "第 72 侦察营",
+      "formation_id": "formation-R08",
+      "equipment": {
+        "tanks": 5,
+        "ifv": 6,
+        "infantry": 6,
+        "artillery": 0,
+        "recon": 10,
+        "anti_tank": 2
+      },
+      "cell_id": "c-552500-5613000",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 4.0,
+      "organization": 90.0,
+      "ammo": 84,
+      "fuel": 86,
+      "status": "ready",
+      "commander": {
+        "id": "commander-R08",
+        "competence": 0.6
+      },
+      "authority": "preserve",
+      "reported_revision": 0
+    },
+    {
+      "id": "B12",
+      "side": "blue",
+      "name": "第 22 装甲营",
+      "formation_id": "formation-B12",
+      "equipment": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      },
+      "cell_id": "c-555000-5613000",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 12.0,
+      "organization": 88.0,
+      "ammo": 80,
+      "fuel": 85,
+      "status": "ready",
+      "commander": {
+        "id": "commander-B12",
+        "competence": 0.8
+      },
+      "authority": "preserve",
+      "reported_revision": 0
+    },
+    {
+      "id": "B13",
+      "side": "blue",
+      "name": "第 43 机械化营",
+      "formation_id": "formation-B13",
+      "equipment": {
+        "tanks": 9,
+        "ifv": 27,
+        "infantry": 11,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 5
+      },
+      "cell_id": "c-553500-5612000",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 16.0,
+      "organization": 84.0,
+      "ammo": 75,
+      "fuel": 80,
+      "status": "ready",
+      "commander": {
+        "id": "commander-B13",
+        "competence": 0.7
+      },
+      "authority": "preserve",
+      "reported_revision": 0
+    },
+    {
+      "id": "R12",
+      "side": "red",
+      "name": "第 43 炮兵营",
+      "formation_id": "formation-R12",
+      "equipment": {
+        "tanks": 9,
+        "ifv": 27,
+        "infantry": 11,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 5
+      },
+      "cell_id": "c-555500-5613500",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 12.0,
+      "organization": 86.0,
+      "ammo": 80,
+      "fuel": 82,
+      "status": "ready",
+      "commander": {
+        "id": "commander-R12",
+        "competence": 0.65
+      },
+      "authority": "mission",
+      "reported_revision": 0
+    },
+    {
+      "id": "R13",
+      "side": "red",
+      "name": "第 74 坦克营",
+      "formation_id": "formation-R13",
+      "equipment": {
+        "tanks": 9,
+        "ifv": 3,
+        "infantry": 1,
+        "artillery": 0,
+        "recon": 1,
+        "anti_tank": 2
+      },
+      "cell_id": "c-554500-5613500",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 32.0,
+      "organization": 70.0,
+      "ammo": 70,
+      "fuel": 70,
+      "status": "ready",
+      "commander": {
+        "id": "commander-R13",
+        "competence": 0.5
+      },
+      "authority": "mission",
+      "reported_revision": 0
+    },
+    {
+      "id": "R11",
+      "side": "red",
+      "name": "第 99 警戒连（残部）",
+      "formation_id": "formation-R11",
+      "equipment": {
+        "tanks": 1,
+        "ifv": 0,
+        "infantry": 0,
+        "artillery": 0,
+        "recon": 0,
+        "anti_tank": 0
+      },
+      "cell_id": "c-554000-5613000",
+      "ap": 4,
+      "max_ap": 4,
+      "fatigue": 35.0,
+      "organization": 50.0,
+      "ammo": 30,
+      "fuel": 40,
+      "status": "ready",
+      "commander": {
+        "id": "commander-R11",
+        "competence": 0.4
+      },
+      "authority": "preserve",
+      "reported_revision": 0
+    }
+  ],
+  "unit_profiles": {
+    "B01": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "B02": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "B03": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "B04": {
+      "mobility": "foot",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "B05": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "B06": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "B07": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "B08": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "B09": {
+      "mobility": "foot",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "R01": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "R02": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "R03": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "R04": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "R05": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "R06": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "R07": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "R08": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "B12": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "B13": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "R12": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "R13": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    },
+    "R11": {
+      "mobility": "tracked",
+      "ammo_capacity": 100,
+      "fuel_capacity": 100
+    }
+  },
+  "positions": {
+    "B01": {
+      "kind": "offroad"
+    },
+    "B02": {
+      "kind": "offroad"
+    },
+    "B03": {
+      "kind": "offroad"
+    },
+    "B04": {
+      "kind": "offroad"
+    },
+    "B05": {
+      "kind": "offroad"
+    },
+    "B06": {
+      "kind": "offroad"
+    },
+    "B07": {
+      "kind": "offroad"
+    },
+    "B08": {
+      "kind": "offroad"
+    },
+    "B09": {
+      "kind": "offroad"
+    },
+    "R01": {
+      "kind": "offroad"
+    },
+    "R02": {
+      "kind": "offroad"
+    },
+    "R03": {
+      "kind": "offroad"
+    },
+    "R04": {
+      "kind": "offroad"
+    },
+    "R05": {
+      "kind": "offroad"
+    },
+    "R06": {
+      "kind": "offroad"
+    },
+    "R07": {
+      "kind": "offroad"
+    },
+    "R08": {
+      "kind": "offroad"
+    },
+    "B12": {
+      "kind": "offroad"
+    },
+    "B13": {
+      "kind": "offroad"
+    },
+    "R12": {
+      "kind": "offroad"
+    },
+    "R13": {
+      "kind": "offroad"
+    },
+    "R11": {
+      "kind": "offroad"
+    }
+  },
+  "depots": {
+    "blue": [
+      {
+        "cell_id": "c-547500-5600000",
+        "anchor": {
+          "kind": "offroad"
+        }
+      },
+      {
+        "cell_id": "c-550000-5601000",
+        "anchor": {
+          "kind": "offroad"
+        }
+      }
+    ],
+    "red": [
+      {
+        "cell_id": "c-554000-5613000",
+        "anchor": {
+          "kind": "offroad"
+        }
+      },
+      {
+        "cell_id": "c-556000-5613500",
+        "anchor": {
+          "kind": "offroad"
+        }
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "OBJ-FULDA",
+      "cell_id": "c-547500-5600000",
+      "points": 4
+    },
+    {
+      "id": "OBJ-PETERSBERG",
+      "cell_id": "c-550000-5601000",
+      "points": 3
+    },
+    {
+      "id": "OBJ-NIESIG",
+      "cell_id": "c-548000-5603000",
+      "points": 3
+    },
+    {
+      "id": "OBJ-MARBACH",
+      "cell_id": "c-551000-5607500",
+      "points": 2
+    },
+    {
+      "id": "OBJ-HUENFELD",
+      "cell_id": "c-554000-5613000",
+      "points": 5
+    },
+    {
+      "id": "OBJ-MICHELSROMBACH",
+      "cell_id": "c-547000-5612000",
+      "points": 2
+    }
+  ],
+  "reinforcements": [
+    {
+      "phase": 1,
+      "unit": {
+        "id": "B10",
+        "side": "blue",
+        "name": "第 1-32 装甲营（增援）",
+        "formation_id": "formation-B10",
+        "equipment": {
+          "tanks": 31,
+          "ifv": 10,
+          "infantry": 4,
+          "artillery": 0,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-548000-5601000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-B10",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 1,
+      "unit": {
+        "id": "R09",
+        "side": "red",
+        "name": "第 39 摩步营（增援）",
+        "formation_id": "formation-R09",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-555500-5613000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-R09",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 2,
+      "unit": {
+        "id": "B11",
+        "side": "blue",
+        "name": "第 2-66 装甲营（增援）",
+        "formation_id": "formation-B11",
+        "equipment": {
+          "tanks": 31,
+          "ifv": 10,
+          "infantry": 4,
+          "artillery": 0,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-547500-5601000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-B11",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 2,
+      "unit": {
+        "id": "R10",
+        "side": "red",
+        "name": "第 41 坦克营（增援）",
+        "formation_id": "formation-R10",
+        "equipment": {
+          "tanks": 31,
+          "ifv": 10,
+          "infantry": 4,
+          "artillery": 0,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-556500-5612500",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-R10",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 3,
+      "unit": {
+        "id": "B14",
+        "side": "blue",
+        "name": "第 2-11 装甲营（第三波）",
+        "formation_id": "formation-B14",
+        "equipment": {
+          "tanks": 31,
+          "ifv": 10,
+          "infantry": 4,
+          "artillery": 0,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-548000-5601500",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-B14",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 3,
+      "unit": {
+        "id": "R14",
+        "side": "red",
+        "name": "第 55 摩步营（第三波）",
+        "formation_id": "formation-R14",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-556500-5613000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-R14",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 4,
+      "unit": {
+        "id": "B15",
+        "side": "blue",
+        "name": "第 3-22 机械化营（第四波）",
+        "formation_id": "formation-B15",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-547500-5600500",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-B15",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 4,
+      "unit": {
+        "id": "R15",
+        "side": "red",
+        "name": "第 77 坦克营（第四波）",
+        "formation_id": "formation-R15",
+        "equipment": {
+          "tanks": 31,
+          "ifv": 10,
+          "infantry": 4,
+          "artillery": 0,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-557000-5612000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-R15",
+          "competence": 0.7
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    }
+  ],
+  "tactical_nodes": [
+    {
+      "id": "N-FULDA",
+      "name": "富尔达",
+      "terrain": "urban",
+      "control": "blue",
+      "lon": 9.6762,
+      "lat": 50.5515,
+      "role": "NATO 后勤枢纽"
+    },
+    {
+      "id": "N-PETERSBERG",
+      "name": "彼得斯贝格",
+      "terrain": "hills",
+      "control": "blue",
+      "lon": 9.7123,
+      "lat": 50.5602,
+      "role": "NATO 前沿阵地"
+    },
+    {
+      "id": "N-RUECKERS",
+      "name": "吕克斯",
+      "terrain": "town",
+      "control": "blue",
+      "lon": 9.7433,
+      "lat": 50.6444,
+      "role": "B27 公路交叉"
+    },
+    {
+      "id": "N-HUENFELD",
+      "name": "许恩费尔德",
+      "terrain": "town",
+      "control": "red",
+      "lon": 9.7664,
+      "lat": 50.6731,
+      "role": "PACT 突破轴线"
+    },
+    {
+      "id": "N-MICHELSROMBACH",
+      "name": "米歇尔斯罗姆巴赫",
+      "terrain": "town",
+      "control": "red",
+      "lon": 9.6639,
+      "lat": 50.661,
+      "role": "西北翼掩护"
+    }
+  ],
+  "tactical_roads": []
+}

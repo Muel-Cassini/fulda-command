@@ -1,0 +1,7 @@
+{
+  "synthetic": true,
+  "source": "Project-authored integration fixture",
+  "license": "Project fixture; no external geographic data",
+  "historical_accuracy": "None",
+  "coordinate_note": "Synthetic affine centers. LOCAL fixture meters are not surveyed UTM; M1 must replace both coordinate sets together."
+}

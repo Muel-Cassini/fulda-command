@@ -1,0 +1,19 @@
+{
+  "format": "fulda-history-source-selection",
+  "version": 1,
+  "target_year": 1989,
+  "resolution_m": 4,
+  "crs": "EPSG:25832",
+  "sheets": [
+    {"sheet": 5323, "id": 989, "name": "Schlitz", "correction_year": 1986, "edition_year": 1988},
+    {"sheet": 5324, "id": 1093, "name": "Hünfeld", "correction_year": 1986, "edition_year": 1988},
+    {"sheet": 5325, "id": 947, "name": "Spahl", "correction_year": 1986, "edition_year": 1988},
+    {"sheet": 5423, "id": 157, "name": "Großenlüder", "correction_year": 1986, "edition_year": 1988},
+    {"sheet": 5424, "id": 1184, "name": "Fulda", "correction_year": 1986, "edition_year": 1989},
+    {"sheet": 5425, "id": 1097, "name": "Kleinsassen", "correction_year": 1986, "edition_year": 1988}
+  ],
+  "provider": "Hessisches Institut für Landesgeschichte / Hessisches Landesvermessungsamt Wiesbaden",
+  "map_license": "DL-DE-ZERO-2.0; verified per selected record imgData.rights",
+  "metadata_license": "CC-BY-SA-4.0",
+  "source_warning": "Correction year 1986 is distinct from publication year and timeLayer=1990. No exact 1989 aerial survey is claimed."
+}

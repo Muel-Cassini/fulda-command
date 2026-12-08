@@ -1,0 +1,23 @@
+{
+  "format": "fulda-historical-road-restoration",
+  "version": 1,
+  "snapshot_path": "dipperz-old-road-osm.json",
+  "snapshot_sha256": "7d9955b4388703babd6029cd8a4661e271a9a8dd7a3eefd4e3180bf7fe8c27a0",
+  "query": {
+    "url": "https://ovp.dresel.systems/api/interpreter",
+    "query": "[out:json][timeout:45];way[\"highway\"](50.537645296146785,9.777542892878802,50.547403283872136,9.79746376649973);(._;>;);out body;",
+    "sha256": "7d9955b4388703babd6029cd8a4661e271a9a8dd7a3eefd4e3180bf7fe8c27a0"
+  },
+  "ways": [
+    {
+      "id": 1245343151,
+      "historical_ref": "B 458 (1989)",
+      "historical_highway": "primary",
+      "name": "Former B458 west approach (historical motor road)",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1184_fulda-1986",
+      "classification": "reasonable_estimate",
+      "reason": "The surviving asphalt path follows the pre-bypass through-road in the source map. Current agricultural-only motor access is not backdated to 1989.",
+      "uncertainty": "Modern surviving geometry is a proxy; local western junction and original carriageway width are approximate."
+    }
+  ]
+}

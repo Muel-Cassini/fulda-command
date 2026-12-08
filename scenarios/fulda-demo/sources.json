@@ -1,0 +1,33 @@
+{
+  "scenario": "fulda-demo-huenfeld-1989",
+  "title": "富尔达 · 1989 · 许恩费尔德走廊（演示）",
+  "synthetic": true,
+  "map": {
+    "map_id": "fulda-huenfeld",
+    "map_version": "0.2.0-m1"
+  },
+  "purpose": "10–15 分钟现场演示：真实 M1 地图上的 M3/M4/M5/M6 闭环。",
+  "sources": [
+    {
+      "title": "ARMY_GENERAL_ROADMAP",
+      "path": "docs/ARMY_GENERAL_ROADMAP.md",
+      "use": "战役节奏、NATO 迟滞与 PACT 突破的非对称结构"
+    },
+    {
+      "title": "统一开发交接",
+      "path": "docs/统一开发交接.md",
+      "use": "v0.2 模块边界、行动/观察/Battle 契约"
+    },
+    {
+      "title": "M1 地图来源",
+      "path": "maps/fulda-huenfeld/sources.json",
+      "use": "真实地理底座、历史参考与许可登记"
+    }
+  ],
+  "assumptions": [
+    "单位番号、装备数量、疲劳、组织与目标分数是演示用合成数据。",
+    "不是 1989 年历史 OOB，也不是 WARNO 数值复刻。",
+    "战术节点只用于展示剧本编辑；本包不添加战术道路捷径。",
+    "battle_destroy_equipment=2 只在本演示剧本启用，用于展示被重创残部消灭；默认规则为 0。"
+  ]
+}

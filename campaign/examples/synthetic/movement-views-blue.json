@@ -1,0 +1,46 @@
+[
+  {
+    "format": "fulda-m3-movement-view",
+    "version": 1,
+    "map_id": "m3-demo",
+    "map_version": "0.1.0",
+    "event_id": "m3-d3e12a52a23d404bc9c3ac3b",
+    "ap_spent": 1,
+    "distance_m": 750.0,
+    "geometry": {
+      "coordinates": [
+        [
+          9.68827606123158,
+          50.561140126193976
+        ],
+        [
+          9.691805408738837,
+          50.561119214820444
+        ],
+        [
+          9.695334752052348,
+          50.56109819650314
+        ],
+        [
+          9.698864091150725,
+          50.561077071242345
+        ]
+      ],
+      "type": "LineString"
+    },
+    "revision": 1,
+    "road_edge_ids": [
+      "road-3",
+      "road-4",
+      "road-5"
+    ],
+    "side": "blue",
+    "states": [
+      "c:c-548500-5601000",
+      "r:n3",
+      "r:n4",
+      "r:n5",
+      "r:n6"
+    ]
+  }
+]

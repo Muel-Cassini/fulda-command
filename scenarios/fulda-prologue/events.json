@@ -1,0 +1,31 @@
+{
+  "events": [
+    {
+      "id": "prologue-weather",
+      "kind": "m3_weather_permille",
+      "title": "夏季雷暴锋面",
+      "description": "全战区短时强对流，机动成本上升。",
+      "duration": 1,
+      "severity": 1200,
+      "visibility": "public"
+    },
+    {
+      "id": "prologue-comms",
+      "kind": "m3_communications_permille",
+      "title": "定向电子干扰",
+      "description": "通信协调效率下降，命令与回报延迟。",
+      "duration": 1,
+      "severity": 1200,
+      "visibility": "side"
+    },
+    {
+      "id": "prologue-road",
+      "kind": "m3_road_permille",
+      "title": "桥梁检修与道路拥堵",
+      "description": "道路节点限行，轮式与履带车辆道路机动成本上升。",
+      "duration": 1,
+      "severity": 1150,
+      "visibility": "public"
+    }
+  ]
+}

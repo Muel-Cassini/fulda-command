@@ -1,0 +1,791 @@
+{
+  "format": "fulda-scenario",
+  "version": 1,
+  "id": "fulda-1989-demo",
+  "title": "富尔达 · 1989",
+  "subtitle": "冷战转热 / 架空战役",
+  "start_time": "1989-06-20T05:00:00",
+  "duration_turns": 48,
+  "turn_minutes": 60,
+  "description": "1989 年夏，紧张局势演变为中欧的常规武装冲突。双方围绕富尔达及周边通道展开争夺。你需要在有限情报、补给和通信条件下完成任务。",
+  "provenance": "受 WARNO 架空 1989 年战役背景启发。营番号、部署、能力、路网、历史边界与数值均为自建游戏参数；坐标与地形为近似示意，尚未做历史或战斗效能校准。无 WARNO 资产或数据库。",
+  "sources": [
+    {
+      "title": "WARNO 官方背景（仅用于世界观参考）",
+      "url": "https://eugensystems.com/games/warno/"
+    },
+    {
+      "title": "本地剧本作者说明",
+      "url": "",
+      "note": "地名采用近似坐标；编制、部署、事件和规则为架空。"
+    }
+  ],
+  "bounds": [
+    9.15,
+    50.37,
+    10.43,
+    51.04
+  ],
+  "nodes": [
+    {
+      "id": "alsfeld",
+      "name": "阿尔斯费尔德",
+      "lon": 9.27,
+      "lat": 50.75,
+      "terrain": "town",
+      "control": "blue"
+    },
+    {
+      "id": "lauterbach",
+      "name": "劳特巴赫",
+      "lon": 9.39,
+      "lat": 50.64,
+      "terrain": "town",
+      "control": "blue"
+    },
+    {
+      "id": "schlitz",
+      "name": "施利茨",
+      "lon": 9.56,
+      "lat": 50.67,
+      "terrain": "forest",
+      "control": "blue"
+    },
+    {
+      "id": "hersfeld",
+      "name": "巴特黑尔斯费尔德",
+      "lon": 9.71,
+      "lat": 50.87,
+      "terrain": "town",
+      "control": "blue"
+    },
+    {
+      "id": "burghaun",
+      "name": "布尔格豪恩",
+      "lon": 9.72,
+      "lat": 50.7,
+      "terrain": "forest",
+      "control": "blue"
+    },
+    {
+      "id": "hunfeld",
+      "name": "许恩费尔德",
+      "lon": 9.77,
+      "lat": 50.67,
+      "terrain": "town",
+      "control": "blue"
+    },
+    {
+      "id": "fulda",
+      "name": "富尔达",
+      "lon": 9.68,
+      "lat": 50.55,
+      "terrain": "urban",
+      "control": "blue"
+    },
+    {
+      "id": "rasdorf",
+      "name": "拉斯多夫",
+      "lon": 9.9,
+      "lat": 50.72,
+      "terrain": "hills",
+      "control": "blue"
+    },
+    {
+      "id": "tann",
+      "name": "坦恩",
+      "lon": 10.02,
+      "lat": 50.64,
+      "terrain": "hills",
+      "control": "blue"
+    },
+    {
+      "id": "hilders",
+      "name": "希尔德斯",
+      "lon": 10.0,
+      "lat": 50.57,
+      "terrain": "forest",
+      "control": "blue"
+    },
+    {
+      "id": "gersfeld",
+      "name": "格斯费尔德",
+      "lon": 9.92,
+      "lat": 50.45,
+      "terrain": "hills",
+      "control": "blue"
+    },
+    {
+      "id": "neuhof",
+      "name": "诺伊霍夫",
+      "lon": 9.62,
+      "lat": 50.45,
+      "terrain": "town",
+      "control": "blue"
+    },
+    {
+      "id": "geisa",
+      "name": "盖萨",
+      "lon": 9.95,
+      "lat": 50.71,
+      "terrain": "town",
+      "control": "red"
+    },
+    {
+      "id": "vacha",
+      "name": "瓦恰",
+      "lon": 10.02,
+      "lat": 50.83,
+      "terrain": "town",
+      "control": "red"
+    },
+    {
+      "id": "salzungen",
+      "name": "巴特萨尔宗根",
+      "lon": 10.23,
+      "lat": 50.81,
+      "terrain": "town",
+      "control": "red"
+    },
+    {
+      "id": "dermbach",
+      "name": "德尔姆巴赫",
+      "lon": 10.12,
+      "lat": 50.71,
+      "terrain": "forest",
+      "control": "red"
+    },
+    {
+      "id": "kalten",
+      "name": "卡尔滕诺德海姆",
+      "lon": 10.16,
+      "lat": 50.63,
+      "terrain": "hills",
+      "control": "red"
+    },
+    {
+      "id": "eisenach",
+      "name": "艾森纳赫",
+      "lon": 10.32,
+      "lat": 50.98,
+      "terrain": "town",
+      "control": "red"
+    }
+  ],
+  "roads": [
+    {
+      "a": "alsfeld",
+      "b": "lauterbach",
+      "quality": 0.85
+    },
+    {
+      "a": "alsfeld",
+      "b": "hersfeld",
+      "quality": 0.85
+    },
+    {
+      "a": "lauterbach",
+      "b": "schlitz",
+      "quality": 0.85
+    },
+    {
+      "a": "lauterbach",
+      "b": "fulda",
+      "quality": 0.85
+    },
+    {
+      "a": "schlitz",
+      "b": "burghaun",
+      "quality": 0.85
+    },
+    {
+      "a": "schlitz",
+      "b": "fulda",
+      "quality": 0.85
+    },
+    {
+      "a": "hersfeld",
+      "b": "burghaun",
+      "quality": 0.85
+    },
+    {
+      "a": "hersfeld",
+      "b": "vacha",
+      "quality": 0.85
+    },
+    {
+      "a": "burghaun",
+      "b": "hunfeld",
+      "quality": 0.85
+    },
+    {
+      "a": "burghaun",
+      "b": "rasdorf",
+      "quality": 0.85
+    },
+    {
+      "a": "hunfeld",
+      "b": "fulda",
+      "quality": 0.85
+    },
+    {
+      "a": "hunfeld",
+      "b": "rasdorf",
+      "quality": 0.85
+    },
+    {
+      "a": "fulda",
+      "b": "tann",
+      "quality": 0.85
+    },
+    {
+      "a": "fulda",
+      "b": "hilders",
+      "quality": 0.85
+    },
+    {
+      "a": "fulda",
+      "b": "neuhof",
+      "quality": 0.85
+    },
+    {
+      "a": "neuhof",
+      "b": "gersfeld",
+      "quality": 0.85
+    },
+    {
+      "a": "gersfeld",
+      "b": "hilders",
+      "quality": 0.85
+    },
+    {
+      "a": "hilders",
+      "b": "tann",
+      "quality": 0.85
+    },
+    {
+      "a": "tann",
+      "b": "geisa",
+      "quality": 0.85
+    },
+    {
+      "a": "tann",
+      "b": "kalten",
+      "quality": 0.85
+    },
+    {
+      "a": "rasdorf",
+      "b": "geisa",
+      "quality": 0.85
+    },
+    {
+      "a": "geisa",
+      "b": "vacha",
+      "quality": 0.85
+    },
+    {
+      "a": "geisa",
+      "b": "dermbach",
+      "quality": 0.85
+    },
+    {
+      "a": "vacha",
+      "b": "salzungen",
+      "quality": 0.85
+    },
+    {
+      "a": "salzungen",
+      "b": "dermbach",
+      "quality": 0.85
+    },
+    {
+      "a": "salzungen",
+      "b": "eisenach",
+      "quality": 0.85
+    },
+    {
+      "a": "dermbach",
+      "b": "kalten",
+      "quality": 0.85
+    },
+    {
+      "a": "kalten",
+      "b": "hilders",
+      "quality": 0.85
+    }
+  ],
+  "units": [
+    {
+      "id": "B01",
+      "name": "第 11 骑兵侦察营",
+      "side": "blue",
+      "kind": "recon",
+      "node": "rasdorf",
+      "formation": "北约第 1 战斗群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "霍夫曼",
+        "competence": 0.85,
+        "initiative": 0.7,
+        "caution": 0.6
+      },
+      "autonomy": true
+    },
+    {
+      "id": "B02",
+      "name": "第 21 装甲营",
+      "side": "blue",
+      "kind": "armor",
+      "node": "hunfeld",
+      "formation": "北约第 1 战斗群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "韦伯",
+        "competence": 0.65,
+        "initiative": 0.4,
+        "caution": 0.8
+      },
+      "autonomy": true
+    },
+    {
+      "id": "B03",
+      "name": "第 22 装甲营",
+      "side": "blue",
+      "kind": "armor",
+      "node": "fulda",
+      "formation": "北约第 1 战斗群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "米勒",
+        "competence": 0.75,
+        "initiative": 0.6,
+        "caution": 0.4
+      },
+      "autonomy": true
+    },
+    {
+      "id": "B04",
+      "name": "第 31 机械化营",
+      "side": "blue",
+      "kind": "mech",
+      "node": "tann",
+      "formation": "北约第 1 战斗群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "霍夫曼",
+        "competence": 0.85,
+        "initiative": 0.7,
+        "caution": 0.6
+      },
+      "autonomy": true
+    },
+    {
+      "id": "B05",
+      "name": "第 32 机械化营",
+      "side": "blue",
+      "kind": "mech",
+      "node": "hilders",
+      "formation": "北约第 1 战斗群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "韦伯",
+        "competence": 0.65,
+        "initiative": 0.4,
+        "caution": 0.8
+      },
+      "autonomy": true
+    },
+    {
+      "id": "B06",
+      "name": "第 41 步兵营",
+      "side": "blue",
+      "kind": "infantry",
+      "node": "hersfeld",
+      "formation": "北约第 1 战斗群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "米勒",
+        "competence": 0.75,
+        "initiative": 0.6,
+        "caution": 0.4
+      },
+      "autonomy": true
+    },
+    {
+      "id": "B07",
+      "name": "第 12 骑兵侦察营",
+      "side": "blue",
+      "kind": "recon",
+      "node": "gersfeld",
+      "formation": "北约第 1 战斗群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "霍夫曼",
+        "competence": 0.85,
+        "initiative": 0.7,
+        "caution": 0.6
+      },
+      "autonomy": true
+    },
+    {
+      "id": "B08",
+      "name": "第 23 装甲营",
+      "side": "blue",
+      "kind": "armor",
+      "node": "schlitz",
+      "formation": "北约第 1 战斗群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "韦伯",
+        "competence": 0.65,
+        "initiative": 0.4,
+        "caution": 0.8
+      },
+      "autonomy": true
+    },
+    {
+      "id": "B09",
+      "name": "第 33 机械化营",
+      "side": "blue",
+      "kind": "mech",
+      "node": "neuhof",
+      "formation": "北约第 1 战斗群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "米勒",
+        "competence": 0.75,
+        "initiative": 0.6,
+        "caution": 0.4
+      },
+      "autonomy": true
+    },
+    {
+      "id": "R01",
+      "name": "第 51 摩步营",
+      "side": "red",
+      "kind": "mech",
+      "node": "geisa",
+      "formation": "华约第 5 突击群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "沃尔科夫",
+        "competence": 0.85,
+        "initiative": 0.7,
+        "caution": 0.6
+      },
+      "autonomy": true
+    },
+    {
+      "id": "R02",
+      "name": "第 61 坦克营",
+      "side": "red",
+      "kind": "armor",
+      "node": "dermbach",
+      "formation": "华约第 5 突击群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "彼得罗夫",
+        "competence": 0.65,
+        "initiative": 0.4,
+        "caution": 0.8
+      },
+      "autonomy": true
+    },
+    {
+      "id": "R03",
+      "name": "第 62 坦克营",
+      "side": "red",
+      "kind": "armor",
+      "node": "salzungen",
+      "formation": "华约第 5 突击群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "索科洛夫",
+        "competence": 0.75,
+        "initiative": 0.6,
+        "caution": 0.4
+      },
+      "autonomy": true
+    },
+    {
+      "id": "R04",
+      "name": "第 52 摩步营",
+      "side": "red",
+      "kind": "mech",
+      "node": "kalten",
+      "formation": "华约第 5 突击群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "沃尔科夫",
+        "competence": 0.85,
+        "initiative": 0.7,
+        "caution": 0.6
+      },
+      "autonomy": true
+    },
+    {
+      "id": "R05",
+      "name": "第 71 侦察营",
+      "side": "red",
+      "kind": "recon",
+      "node": "vacha",
+      "formation": "华约第 5 突击群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "彼得罗夫",
+        "competence": 0.65,
+        "initiative": 0.4,
+        "caution": 0.8
+      },
+      "autonomy": true
+    },
+    {
+      "id": "R06",
+      "name": "第 53 摩步营",
+      "side": "red",
+      "kind": "mech",
+      "node": "salzungen",
+      "formation": "华约第 5 突击群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "索科洛夫",
+        "competence": 0.75,
+        "initiative": 0.6,
+        "caution": 0.4
+      },
+      "autonomy": true
+    },
+    {
+      "id": "R07",
+      "name": "第 63 坦克营",
+      "side": "red",
+      "kind": "armor",
+      "node": "eisenach",
+      "formation": "华约第 5 突击群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "沃尔科夫",
+        "competence": 0.85,
+        "initiative": 0.7,
+        "caution": 0.6
+      },
+      "autonomy": true
+    },
+    {
+      "id": "R08",
+      "name": "第 54 摩步营",
+      "side": "red",
+      "kind": "mech",
+      "node": "dermbach",
+      "formation": "华约第 5 突击群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "彼得罗夫",
+        "competence": 0.65,
+        "initiative": 0.4,
+        "caution": 0.8
+      },
+      "autonomy": true
+    },
+    {
+      "id": "R09",
+      "name": "第 72 侦察营",
+      "side": "red",
+      "kind": "recon",
+      "node": "kalten",
+      "formation": "华约第 5 突击群",
+      "strength": 100,
+      "ammo": 80,
+      "fuel": 85,
+      "organization": 90,
+      "fatigue": 5,
+      "commander": {
+        "name": "索科洛夫",
+        "competence": 0.75,
+        "initiative": 0.6,
+        "caution": 0.4
+      },
+      "autonomy": true
+    }
+  ],
+  "objectives": [
+    {
+      "node": "fulda",
+      "points": 4
+    },
+    {
+      "node": "hunfeld",
+      "points": 2
+    },
+    {
+      "node": "rasdorf",
+      "points": 2
+    },
+    {
+      "node": "tann",
+      "points": 2
+    },
+    {
+      "node": "hersfeld",
+      "points": 2
+    },
+    {
+      "node": "geisa",
+      "points": 2
+    }
+  ],
+  "depots": [
+    {
+      "node": "alsfeld",
+      "side": "blue",
+      "ammo": 1600,
+      "fuel": 1600
+    },
+    {
+      "node": "neuhof",
+      "side": "blue",
+      "ammo": 900,
+      "fuel": 900
+    },
+    {
+      "node": "salzungen",
+      "side": "red",
+      "ammo": 1600,
+      "fuel": 1600
+    },
+    {
+      "node": "eisenach",
+      "side": "red",
+      "ammo": 900,
+      "fuel": 900
+    }
+  ],
+  "goals": {
+    "blue": "保持富尔达及周边通道，维持部队组织与补给。",
+    "red": "取得富尔达方向关键节点，在推进中保持补给连通。"
+  },
+  "rules": {
+    "movement_kph": 18,
+    "combat_range_km": 5.5,
+    "detection_km": 16,
+    "supply_range_km": 65
+  },
+  "event_library": [
+    {
+      "id": "rain",
+      "title": "降雨锋面",
+      "kind": "weather",
+      "description": "持续降雨降低道路通行速度。",
+      "duration": 3,
+      "severity": 0.3,
+      "probability": 0.18,
+      "earliest_turn": 1,
+      "cooldown": 5,
+      "visibility": "public"
+    },
+    {
+      "id": "radio",
+      "title": "通信干扰",
+      "kind": "comms",
+      "description": "局部无线电干扰导致命令与回报延迟。",
+      "duration": 2,
+      "severity": 0.5,
+      "probability": 0.15,
+      "earliest_turn": 1,
+      "cooldown": 4,
+      "visibility": "side"
+    },
+    {
+      "id": "traffic",
+      "title": "道路拥堵",
+      "kind": "road",
+      "description": "运输车辆与军用车队争用通道，部分路段暂时降速。",
+      "duration": 2,
+      "severity": 0.4,
+      "probability": 0.14,
+      "earliest_turn": 2,
+      "cooldown": 4,
+      "visibility": "public"
+    },
+    {
+      "id": "supply",
+      "title": "补给车队抵达",
+      "kind": "supply",
+      "description": "后方车队抵达补给站，补充弹药与燃油库存。",
+      "duration": 1,
+      "severity": 0.5,
+      "probability": 0.12,
+      "earliest_turn": 3,
+      "cooldown": 5,
+      "visibility": "side"
+    }
+  ]
+}

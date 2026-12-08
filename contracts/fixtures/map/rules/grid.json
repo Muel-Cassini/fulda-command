@@ -1,0 +1,53 @@
+{
+  "cells": [
+    {
+      "id": "c-0",
+      "center_m": [
+        500,
+        500
+      ],
+      "center_wgs84": [
+        9.67,
+        50.55
+      ],
+      "terrain": "plain",
+      "elevation_m": 200,
+      "neighbors": [
+        "c-1"
+      ]
+    },
+    {
+      "id": "c-1",
+      "center_m": [
+        1500,
+        500
+      ],
+      "center_wgs84": [
+        9.68,
+        50.55
+      ],
+      "terrain": "town",
+      "elevation_m": 210,
+      "neighbors": [
+        "c-0",
+        "c-2"
+      ]
+    },
+    {
+      "id": "c-2",
+      "center_m": [
+        2500,
+        500
+      ],
+      "center_wgs84": [
+        9.69,
+        50.55
+      ],
+      "terrain": "forest",
+      "elevation_m": 220,
+      "neighbors": [
+        "c-1"
+      ]
+    }
+  ]
+}

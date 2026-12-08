@@ -1,0 +1,498 @@
+{
+  "formations": {
+    "formation-B01": {
+      "id": "formation-B01",
+      "name": "1-11 ACR（M1A1）",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 28,
+        "ifv": 9,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-B02": {
+      "id": "formation-B02",
+      "name": "3./PzBtl 143（322 车）",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-B03": {
+      "id": "formation-B03",
+      "name": "2./PzBtl 143",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 28,
+        "ifv": 9,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-B04": {
+      "id": "formation-B04",
+      "name": "1./PzBtl 143",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 26,
+        "ifv": 8,
+        "infantry": 3,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-B05": {
+      "id": "formation-B05",
+      "name": "PzGrenBtl 142",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 9,
+        "ifv": 27,
+        "infantry": 11,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-B06": {
+      "id": "formation-B06",
+      "name": "PzGrenBtl 141",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 8,
+        "ifv": 26,
+        "infantry": 10,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-B07": {
+      "id": "formation-B07",
+      "name": "3-11 ACR（M1A1）",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 28,
+        "ifv": 9,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-B08": {
+      "id": "formation-B08",
+      "name": "1-11 ACR（Fulda）",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 26,
+        "ifv": 8,
+        "infantry": 3,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-B09": {
+      "id": "formation-B09",
+      "name": "PzArtBtl 145",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-B10": {
+      "id": "formation-B10",
+      "name": "PzPiBtl 143",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 8,
+        "ifv": 22,
+        "infantry": 9,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 4
+      }
+    },
+    "formation-B11": {
+      "id": "formation-B11",
+      "name": "TACP / 营部",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 4,
+        "ifv": 5,
+        "infantry": 5,
+        "artillery": 0,
+        "recon": 8,
+        "anti_tank": 2
+      }
+    },
+    "formation-B12": {
+      "id": "formation-B12",
+      "name": "PzBtl 144",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 25,
+        "ifv": 8,
+        "infantry": 3,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-R01": {
+      "id": "formation-R01",
+      "name": "79 GTD / 1st Bn（T-80）",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R02": {
+      "id": "formation-R02",
+      "name": "79 GTD / 2nd Bn",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 29,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R03": {
+      "id": "formation-R03",
+      "name": "79 GTD / 3rd Bn",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 28,
+        "ifv": 9,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-R04": {
+      "id": "formation-R04",
+      "name": "39 GMRD / 1st Bn（BMP）",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 28,
+        "infantry": 11,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R05": {
+      "id": "formation-R05",
+      "name": "39 GMRD / 2nd Bn",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 9,
+        "ifv": 27,
+        "infantry": 11,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-R06": {
+      "id": "formation-R06",
+      "name": "57 GMRD / 1st Bn",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 9,
+        "ifv": 27,
+        "infantry": 11,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-R07": {
+      "id": "formation-R07",
+      "name": "57 GMRD / 2nd Bn",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 8,
+        "ifv": 26,
+        "infantry": 10,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-R08": {
+      "id": "formation-R08",
+      "name": "8 Gds Army / 炮兵",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R09": {
+      "id": "formation-R09",
+      "name": "OMG / 加强坦克营",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R10": {
+      "id": "formation-R10",
+      "name": "79 GTD / 侦察营",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 5,
+        "ifv": 7,
+        "infantry": 7,
+        "artillery": 0,
+        "recon": 11,
+        "anti_tank": 3
+      }
+    },
+    "formation-R11": {
+      "id": "formation-R11",
+      "name": "39 GMRD / 3rd Bn",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 8,
+        "ifv": 24,
+        "infantry": 10,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-R12": {
+      "id": "formation-R12",
+      "name": "57 GMRD / 3rd Bn",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 8,
+        "ifv": 24,
+        "infantry": 10,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 5
+      }
+    },
+    "formation-B13": {
+      "id": "formation-B13",
+      "name": "PzBtl 144（增援）",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R13": {
+      "id": "formation-R13",
+      "name": "39 GMRD（增援）",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-B14": {
+      "id": "formation-B14",
+      "name": "PzGrenBtl 141（增援）",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R14": {
+      "id": "formation-R14",
+      "name": "57 GMRD（增援）",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-B15": {
+      "id": "formation-B15",
+      "name": "PzBtl 143（补充）",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R15": {
+      "id": "formation-R15",
+      "name": "79 GTD（第二梯队）",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-B16": {
+      "id": "formation-B16",
+      "name": "3-11 ACR（增援）",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R16": {
+      "id": "formation-R16",
+      "name": "OMG（第二梯队）",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-B17": {
+      "id": "formation-B17",
+      "name": "PzArtBtl 145（增援）",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R17": {
+      "id": "formation-R17",
+      "name": "8 Gds Army（炮兵增援）",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-B18": {
+      "id": "formation-B18",
+      "name": "PzPiBtl 143（增援）",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R18": {
+      "id": "formation-R18",
+      "name": "39 GMRD（第三梯队）",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-B19": {
+      "id": "formation-B19",
+      "name": "PzGrenBtl 142（增援）",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R19": {
+      "id": "formation-R19",
+      "name": "57 GMRD（第三梯队）",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    }
+  }
+}

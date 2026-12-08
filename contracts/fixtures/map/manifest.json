@@ -1,0 +1,28 @@
+{
+  "format": "fulda-map",
+  "version": 1,
+  "map_id": "m0-synthetic",
+  "map_version": "0.1.0",
+  "synthetic": true,
+  "bounds": [
+    9.66,
+    50.54,
+    9.7,
+    50.56
+  ],
+  "geographic_crs": "EPSG:4326",
+  "rules_crs": "LOCAL:fixture-meters",
+  "vertical_datum": "Synthetic; no measured datum",
+  "cell_size_m": 1000,
+  "grid_path": "rules/grid.json",
+  "coordinate_derivation": "Synthetic affine demonstration; not geographically calibrated",
+  "terrain_codes": [
+    "plain",
+    "town",
+    "forest"
+  ],
+  "files": {
+    "sources.json": "7e42c13321b1a739476494c2c3866fd81408d6d53f5c8efa53d7df2a30453812",
+    "rules/grid.json": "6b6b3ca89e3df46fae69d1a0f4a7dbce74d20b0db579192731cdba5dc56bd665"
+  }
+}

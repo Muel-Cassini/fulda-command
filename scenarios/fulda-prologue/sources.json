@@ -1,0 +1,20 @@
+{
+  "scenario": "fulda-prologue-synthetic",
+  "synthetic": true,
+  "note": "部署从 v1 示意剧本映射到 M1 真实地理格；不是历史 OOB 或 WARNO 参数。",
+  "inherited_sources": [
+    {
+      "title": "WARNO 官方背景（仅用于世界观参考）",
+      "url": "https://eugensystems.com/games/warno/"
+    },
+    {
+      "title": "本地剧本作者说明",
+      "url": "",
+      "note": "地名采用近似坐标；编制、部署、事件和规则为架空。"
+    }
+  ],
+  "map": {
+    "map_id": "fulda-huenfeld",
+    "map_version": "0.2.0-m1"
+  }
+}

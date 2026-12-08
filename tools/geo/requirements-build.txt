@@ -1,0 +1,7 @@
+# Build tools only. The game and GeoService use Python's standard library.
+numpy==2.0.2
+pyproj==3.6.1
+rasterio==1.4.3
+shapely==2.0.7
+pillow==11.3.0
+scipy==1.13.1

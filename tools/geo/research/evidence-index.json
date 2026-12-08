@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-08",
+  "pdf_sources": [
+    {
+      "url": "https://dserver.bundestag.de/btd/17/004/1700444.pdf",
+      "sha256": "0c7d00c687dc6d0a9ce0825d18c0f6ab66078e4b97bb4edfe93579b45e1ca71b",
+      "pages_read": [
+        240
+      ],
+      "visual_pages_checked": [
+        240
+      ]
+    },
+    {
+      "url": "https://dserver.bundestag.de/btd/18/035/1803528.pdf",
+      "sha256": "69639a3770912e61e625355edb83098dbbcb8480d4748b3c072b3ed9bc29a860",
+      "pages_read": [
+        5
+      ],
+      "visual_pages_checked": [
+        5
+      ]
+    },
+    {
+      "url": "https://www.fulda.de/d67/61_Stadtplanungsamt/Stadtplanung/Bauleitplanung/Flaechennutzungsplan/FNP_2014_Begruendung_web.pdf",
+      "sha256": "765cfd4f195c317b5cc1da8c3926c266dcabbe6e89de0f2e71de1d6c5f20a143",
+      "pages_read": [
+        57,
+        58,
+        59,
+        79
+      ],
+      "visual_pages_checked": [
+        57,
+        58,
+        59,
+        79
+      ]
+    }
+  ],
+  "historical_map_catalog": "../../../maps/fulda-huenfeld/historical/sources.json",
+  "inspection": "All six geographic review zones viewed; 13 crossing cards inspected. Twelve mapped source-era crossings, one later Dipperz bypass crossing. No engineering load ratings inferred.",
+  "raster_rights": "DL-DE-ZERO-2.0, HIL / Hessisches Landesvermessungsamt; cropped, annotated; metadata CC-BY-SA-4.0",
+  "retrieval_limitations": [
+    "Huenfeld municipal brochure download timed out; replaced by actual official TK25 evidence",
+    "Haune design-engineer page had a certificate error; indexed project description and reproduced October 1989 operator brochure recorded as limited corroboration, not a fully downloaded source"
+  ],
+  "crossing_cards": [
+    "crossing-review-01-12.png",
+    "crossing-review-13-negative.png"
+  ]
+}

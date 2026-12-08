@@ -1,0 +1,230 @@
+{
+  "format": "fulda-crossing-review",
+  "version": 1,
+  "target_year": 1989,
+  "records": [
+    {
+      "id": "crossing-review-01",
+      "ref": "B 27",
+      "position_m": [
+        553328.43,
+        5614458.39
+      ],
+      "source_way_ids": [
+        "osm-w757888053"
+      ],
+      "classification": "confirmed_source",
+      "observation": "road-water crossing drawn on 1986-corrected TK25",
+      "target_year_status": "reasonable_estimate",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1093_huenfeld-1986",
+      "engineering_status": "unknown; no military load rating or bridge age certification",
+      "uncertainty": "Review establishes mapped road/crossing continuity at 1:25000, not the date or capacity of the present-day bridge structure."
+    },
+    {
+      "id": "crossing-review-02",
+      "ref": "A 7",
+      "position_m": [
+        547883.53,
+        5612202.3
+      ],
+      "source_way_ids": [
+        "osm-w146530272"
+      ],
+      "classification": "confirmed_source",
+      "observation": "road-water crossing drawn on 1986-corrected TK25",
+      "target_year_status": "reasonable_estimate",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1093_huenfeld-1986",
+      "engineering_status": "unknown; no military load rating or bridge age certification",
+      "uncertainty": "Review establishes mapped road/crossing continuity at 1:25000, not the date or capacity of the present-day bridge structure."
+    },
+    {
+      "id": "crossing-review-03",
+      "ref": "A 7",
+      "position_m": [
+        547878.9,
+        5612161.97
+      ],
+      "source_way_ids": [
+        "osm-w146530266"
+      ],
+      "classification": "confirmed_source",
+      "observation": "road-water crossing drawn on 1986-corrected TK25",
+      "target_year_status": "reasonable_estimate",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1093_huenfeld-1986",
+      "engineering_status": "unknown; no military load rating or bridge age certification",
+      "uncertainty": "Review establishes mapped road/crossing continuity at 1:25000, not the date or capacity of the present-day bridge structure."
+    },
+    {
+      "id": "crossing-review-04",
+      "ref": "B 27",
+      "position_m": [
+        553038.64,
+        5611167.9
+      ],
+      "source_way_ids": [
+        "osm-w909687587"
+      ],
+      "classification": "confirmed_source",
+      "observation": "road-water crossing drawn on 1986-corrected TK25",
+      "target_year_status": "reasonable_estimate",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1093_huenfeld-1986",
+      "engineering_status": "unknown; no military load rating or bridge age certification",
+      "uncertainty": "Review establishes mapped road/crossing continuity at 1:25000, not the date or capacity of the present-day bridge structure."
+    },
+    {
+      "id": "crossing-review-05",
+      "ref": "B 27",
+      "position_m": [
+        552703.26,
+        5610448.19
+      ],
+      "source_way_ids": [
+        "osm-w93482580"
+      ],
+      "classification": "confirmed_source",
+      "observation": "road-water crossing drawn on 1986-corrected TK25",
+      "target_year_status": "reasonable_estimate",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1093_huenfeld-1986",
+      "engineering_status": "unknown; no military load rating or bridge age certification",
+      "uncertainty": "Review establishes mapped road/crossing continuity at 1:25000, not the date or capacity of the present-day bridge structure."
+    },
+    {
+      "id": "crossing-review-06",
+      "ref": "B 27",
+      "position_m": [
+        552595.65,
+        5610331.02
+      ],
+      "source_way_ids": [
+        "osm-w93482582"
+      ],
+      "classification": "confirmed_source",
+      "observation": "road-water crossing drawn on 1986-corrected TK25",
+      "target_year_status": "reasonable_estimate",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1093_huenfeld-1986",
+      "engineering_status": "unknown; no military load rating or bridge age certification",
+      "uncertainty": "Review establishes mapped road/crossing continuity at 1:25000, not the date or capacity of the present-day bridge structure."
+    },
+    {
+      "id": "crossing-review-07",
+      "ref": "B 27",
+      "position_m": [
+        552179.32,
+        5609208.48
+      ],
+      "source_way_ids": [
+        "osm-w176620680"
+      ],
+      "classification": "confirmed_source",
+      "observation": "road-water crossing drawn on 1986-corrected TK25",
+      "target_year_status": "reasonable_estimate",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1093_huenfeld-1986",
+      "engineering_status": "unknown; no military load rating or bridge age certification",
+      "uncertainty": "Review establishes mapped road/crossing continuity at 1:25000, not the date or capacity of the present-day bridge structure."
+    },
+    {
+      "id": "crossing-review-08",
+      "ref": "B 27",
+      "position_m": [
+        551909.1,
+        5608827.52
+      ],
+      "source_way_ids": [
+        "osm-w93440809"
+      ],
+      "classification": "confirmed_source",
+      "observation": "road-water crossing drawn on 1986-corrected TK25",
+      "target_year_status": "reasonable_estimate",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1093_huenfeld-1986",
+      "engineering_status": "unknown; no military load rating or bridge age certification",
+      "uncertainty": "Review establishes mapped road/crossing continuity at 1:25000, not the date or capacity of the present-day bridge structure."
+    },
+    {
+      "id": "crossing-review-09",
+      "ref": "B 27",
+      "position_m": [
+        551659.07,
+        5607607.87
+      ],
+      "source_way_ids": [
+        "osm-w154449714"
+      ],
+      "classification": "confirmed_source",
+      "observation": "road-water crossing drawn on 1986-corrected TK25",
+      "target_year_status": "reasonable_estimate",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1093_huenfeld-1986",
+      "engineering_status": "unknown; no military load rating or bridge age certification",
+      "uncertainty": "Review establishes mapped road/crossing continuity at 1:25000, not the date or capacity of the present-day bridge structure."
+    },
+    {
+      "id": "crossing-review-10",
+      "ref": "B 254",
+      "position_m": [
+        547006.76,
+        5600254.41
+      ],
+      "source_way_ids": [
+        "osm-w348723227",
+        "osm-w348723228"
+      ],
+      "classification": "confirmed_source",
+      "observation": "road-water crossing drawn on 1986-corrected TK25",
+      "target_year_status": "reasonable_estimate",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1184_fulda-1986",
+      "engineering_status": "unknown; no military load rating or bridge age certification",
+      "uncertainty": "Review establishes mapped road/crossing continuity at 1:25000, not the date or capacity of the present-day bridge structure."
+    },
+    {
+      "id": "crossing-review-11",
+      "ref": "B 254",
+      "position_m": [
+        547282.49,
+        5599725.21
+      ],
+      "source_way_ids": [
+        "osm-w41906720"
+      ],
+      "classification": "confirmed_source",
+      "observation": "road-water crossing drawn on 1986-corrected TK25",
+      "target_year_status": "reasonable_estimate",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1184_fulda-1986",
+      "engineering_status": "unknown; no military load rating or bridge age certification",
+      "uncertainty": "Review establishes mapped road/crossing continuity at 1:25000, not the date or capacity of the present-day bridge structure."
+    },
+    {
+      "id": "crossing-review-12",
+      "ref": "B 254",
+      "position_m": [
+        547282.84,
+        5599715.26
+      ],
+      "source_way_ids": [
+        "osm-w41906719"
+      ],
+      "classification": "confirmed_source",
+      "observation": "road-water crossing drawn on 1986-corrected TK25",
+      "target_year_status": "reasonable_estimate",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1184_fulda-1986",
+      "engineering_status": "unknown; no military load rating or bridge age certification",
+      "uncertainty": "Review establishes mapped road/crossing continuity at 1:25000, not the date or capacity of the present-day bridge structure."
+    },
+    {
+      "id": "crossing-review-13",
+      "ref": "B 458",
+      "position_m": [
+        557656.3,
+        5598468.93
+      ],
+      "source_way_ids": [
+        "osm-w308520082"
+      ],
+      "classification": "confirmed_source",
+      "observation": "modern crossing lies on the later Dipperz bypass, absent on source-era alignment",
+      "target_year_status": "confirmed_absent",
+      "source": "https://lagis.hessen.de/de/orte/topografische-karten/alle-eintraege/1184_fulda-1986",
+      "engineering_status": "unknown; no military load rating or bridge age certification",
+      "uncertainty": "Review establishes mapped road/crossing continuity at 1:25000, not the date or capacity of the present-day bridge structure.",
+      "date_source": "https://dserver.bundestag.de/btd/18/035/1803528.pdf#page=5"
+    }
+  ]
+}

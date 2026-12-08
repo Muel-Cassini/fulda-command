@@ -1,0 +1,23 @@
+{
+  "ammo": 100,
+  "ap": 4,
+  "authority": "none",
+  "cell_id": "c-0",
+  "commander": {
+    "competence": 0.5,
+    "id": "blue-commander"
+  },
+  "equipment": {
+    "fixture-vehicle": 10
+  },
+  "fatigue": 0,
+  "formation_id": "blue-formation-01",
+  "fuel": 100,
+  "id": "blue-bn-01",
+  "max_ap": 4,
+  "name": "blue fixture battalion",
+  "organization": 100,
+  "reported_revision": 0,
+  "side": "blue",
+  "status": "ready"
+}

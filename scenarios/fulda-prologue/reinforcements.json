@@ -1,0 +1,82 @@
+{
+  "reinforcements": [
+    {
+      "phase": 2,
+      "unit": {
+        "id": "blue-reinforcement-1",
+        "side": "blue",
+        "name": "北约增援营",
+        "formation_id": "formation-blue-reinforcement-1",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-543500-5615000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-blue-reinforcement-1",
+          "competence": 0.65
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    },
+    {
+      "phase": 2,
+      "unit": {
+        "id": "red-reinforcement-1",
+        "side": "red",
+        "name": "华约增援营",
+        "formation_id": "formation-red-reinforcement-1",
+        "equipment": {
+          "tanks": 10,
+          "ifv": 30,
+          "infantry": 12,
+          "artillery": 2,
+          "recon": 2,
+          "anti_tank": 6
+        },
+        "cell_id": "c-558000-5615000",
+        "ap": 4,
+        "max_ap": 4,
+        "fatigue": 0.0,
+        "organization": 95.0,
+        "ammo": 100,
+        "fuel": 100,
+        "status": "ready",
+        "commander": {
+          "id": "commander-red-reinforcement-1",
+          "competence": 0.65
+        },
+        "authority": "preserve",
+        "reported_revision": 0
+      },
+      "profile": {
+        "mobility": "tracked",
+        "ammo_capacity": 100,
+        "fuel_capacity": 100
+      },
+      "anchor": {
+        "kind": "offroad"
+      }
+    }
+  ]
+}

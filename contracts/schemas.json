@@ -1,0 +1,2350 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "urn:fulda:contracts:0.2.0-m0.1",
+ "$defs": {
+  "ID": {
+   "type": "string",
+   "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,95}$",
+   "maxLength": 96,
+   "minLength": 1
+  },
+  "Clock": {
+   "type": "object",
+   "properties": {
+    "day": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 10000
+    },
+    "phase_index": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "active_side": {
+     "type": "string",
+     "enum": [
+      "blue",
+      "red"
+     ]
+    }
+   },
+   "required": [
+    "day",
+    "phase_index",
+    "active_side"
+   ],
+   "additionalProperties": false
+  },
+  "Unit": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/ID"
+    },
+    "side": {
+     "type": "string",
+     "enum": [
+      "blue",
+      "red"
+     ]
+    },
+    "name": {
+     "type": "string",
+     "maxLength": 200,
+     "minLength": 0
+    },
+    "formation_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "equipment": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000
+     }
+    },
+    "cell_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "ap": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000
+    },
+    "max_ap": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000
+    },
+    "fatigue": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "organization": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "ammo": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "fuel": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "status": {
+     "type": "string",
+     "enum": [
+      "ready",
+      "disordered",
+      "retreating",
+      "destroyed"
+     ]
+    },
+    "commander": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "$ref": "#/$defs/ID"
+      },
+      "competence": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      }
+     },
+     "required": [
+      "id",
+      "competence"
+     ],
+     "additionalProperties": false
+    },
+    "authority": {
+     "type": "string",
+     "enum": [
+      "none",
+      "preserve",
+      "mission"
+     ]
+    },
+    "reported_revision": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    }
+   },
+   "required": [
+    "id",
+    "side",
+    "name",
+    "formation_id",
+    "equipment",
+    "cell_id",
+    "ap",
+    "max_ap",
+    "fatigue",
+    "organization",
+    "ammo",
+    "fuel",
+    "status",
+    "commander",
+    "authority",
+    "reported_revision"
+   ],
+   "additionalProperties": false
+  },
+  "Contact": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/ID"
+    },
+    "position": {
+     "type": "array",
+     "items": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "uncertainty_m": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "reported_revision": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    }
+   },
+   "required": [
+    "id",
+    "position",
+    "uncertainty_m",
+    "reported_revision"
+   ],
+   "additionalProperties": false
+  },
+  "GameEvent": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/ID"
+    },
+    "kind": {
+     "$ref": "#/$defs/ID"
+    },
+    "clock": {
+     "$ref": "#/$defs/Clock"
+    },
+    "scope": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ID"
+     },
+     "minItems": 0,
+     "maxItems": 10000
+    },
+    "visibility": {
+     "type": "string",
+     "enum": [
+      "public",
+      "blue",
+      "red"
+     ]
+    },
+    "release_revision": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "expires_phase": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "effects": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "number",
+      "minimum": -1000000,
+      "maximum": 1000000
+     }
+    },
+    "caused_by": {
+     "$ref": "#/$defs/ID"
+    },
+    "summary": {
+     "type": "string",
+     "maxLength": 1000,
+     "minLength": 0
+    }
+   },
+   "required": [
+    "id",
+    "kind",
+    "clock",
+    "scope",
+    "visibility",
+    "release_revision",
+    "expires_phase",
+    "effects",
+    "caused_by",
+    "summary"
+   ],
+   "additionalProperties": false
+  },
+  "Deviation": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/ID"
+    },
+    "command_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "intent": {
+     "type": "string",
+     "maxLength": 1000,
+     "minLength": 0
+    },
+    "actual_action": {
+     "$ref": "#/$defs/ID"
+    },
+    "reason_code": {
+     "$ref": "#/$defs/ID"
+    },
+    "known_contact_ids": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ID"
+     },
+     "minItems": 0,
+     "maxItems": 10000
+    },
+    "communications": {
+     "type": "string",
+     "enum": [
+      "connected",
+      "delayed",
+      "lost"
+     ]
+    },
+    "authority": {
+     "type": "string",
+     "enum": [
+      "none",
+      "preserve",
+      "mission"
+     ]
+    },
+    "ap_delta": {
+     "type": "integer",
+     "minimum": -1000,
+     "maximum": 1000
+    },
+    "minutes_delta": {
+     "type": "integer",
+     "minimum": -100000,
+     "maximum": 100000
+    },
+    "resource_delta": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "integer",
+      "minimum": -1000000,
+      "maximum": 1000000
+     }
+    },
+    "report_revision": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "report_delay_minutes": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100000
+    }
+   },
+   "required": [
+    "id",
+    "command_id",
+    "intent",
+    "actual_action",
+    "reason_code",
+    "known_contact_ids",
+    "communications",
+    "authority",
+    "ap_delta",
+    "minutes_delta",
+    "resource_delta",
+    "report_revision"
+   ],
+   "additionalProperties": false
+  },
+  "Battle": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/ID"
+    },
+    "cell_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "reason": {
+     "type": "string",
+     "maxLength": 1000,
+     "minLength": 0
+    },
+    "status": {
+     "type": "string",
+     "enum": [
+      "preparing",
+      "submitted",
+      "locked",
+      "resolved"
+     ]
+    },
+    "forces": {
+     "type": "object",
+     "properties": {
+      "blue": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/ID"
+       },
+       "minItems": 0,
+       "maxItems": 10000
+      },
+      "red": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/ID"
+       },
+       "minItems": 0,
+       "maxItems": 10000
+      }
+     },
+     "required": [
+      "blue",
+      "red"
+     ],
+     "additionalProperties": false
+    },
+    "support": {
+     "type": "object",
+     "properties": {
+      "blue": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/ID"
+       },
+       "minItems": 0,
+       "maxItems": 10000
+      },
+      "red": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/ID"
+       },
+       "minItems": 0,
+       "maxItems": 10000
+      }
+     },
+     "required": [
+      "blue",
+      "red"
+     ],
+     "additionalProperties": false
+    },
+    "submitted": {
+     "type": "object",
+     "properties": {
+      "blue": {
+       "type": "boolean"
+      },
+      "red": {
+       "type": "boolean"
+      }
+     },
+     "required": [
+      "blue",
+      "red"
+     ],
+     "additionalProperties": false
+    },
+    "seed": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 2147483647
+    },
+    "ruleset_version": {
+     "$ref": "#/$defs/ID"
+    },
+    "adjudication": {
+     "type": "object",
+     "properties": {
+      "modifier": {
+       "type": "number",
+       "minimum": -0.1,
+       "maximum": 0.1
+      },
+      "reason": {
+       "type": "string",
+       "maxLength": 1000,
+       "minLength": 0
+      },
+      "side": {
+       "type": "string",
+       "enum": [
+        "blue",
+        "red",
+        ""
+       ]
+      },
+      "case": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "modifier",
+      "reason"
+     ],
+     "additionalProperties": false
+    },
+    "result": {
+     "type": "object",
+     "properties": {
+      "winner": {
+       "type": "string",
+       "enum": [
+        "blue",
+        "red",
+        "draw",
+        "pending"
+       ]
+      },
+      "losses": {
+       "type": "object",
+       "properties": {
+        "blue": {
+         "type": "object",
+         "additionalProperties": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+         }
+        },
+        "red": {
+         "type": "object",
+         "additionalProperties": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+         }
+        }
+       },
+       "required": [
+        "blue",
+        "red"
+       ],
+       "additionalProperties": false
+      },
+      "power": {
+       "type": "object",
+       "properties": {
+        "blue": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1000000
+        },
+        "red": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1000000
+        }
+       },
+       "required": [
+        "blue",
+        "red"
+       ],
+       "additionalProperties": false
+      },
+      "stances": {
+       "type": "object",
+       "properties": {
+        "blue": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         },
+         "maxItems": 10000
+        },
+        "red": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         },
+         "maxItems": 10000
+        }
+       },
+       "required": [
+        "blue",
+        "red"
+       ],
+       "additionalProperties": false
+      },
+      "snapshots": {
+       "type": "object",
+       "properties": {
+        "before": {
+         "type": "object",
+         "additionalProperties": {
+          "$ref": "#/$defs/BattleSnapshot"
+         }
+        },
+        "after": {
+         "type": "object",
+         "additionalProperties": {
+          "$ref": "#/$defs/BattleSnapshot"
+         }
+        }
+       },
+       "required": [
+        "before",
+        "after"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "winner",
+      "losses"
+     ],
+     "additionalProperties": false
+    },
+    "artillery": {
+     "type": "object",
+     "properties": {
+      "blue": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/ID"
+       },
+       "minItems": 0,
+       "maxItems": 10000
+      },
+      "red": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/ID"
+       },
+       "minItems": 0,
+       "maxItems": 10000
+      }
+     },
+     "required": [
+      "blue",
+      "red"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "id",
+    "cell_id",
+    "reason",
+    "status",
+    "forces",
+    "support",
+    "submitted",
+    "seed",
+    "ruleset_version",
+    "adjudication",
+    "result"
+   ],
+   "additionalProperties": false
+  },
+  "BattleView": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/ID"
+    },
+    "cell_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "status": {
+     "type": "string",
+     "enum": [
+      "preparing",
+      "submitted",
+      "locked",
+      "resolved"
+     ]
+    },
+    "own_forces": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ID"
+     },
+     "minItems": 0,
+     "maxItems": 10000
+    },
+    "own_support": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ID"
+     },
+     "minItems": 0,
+     "maxItems": 10000
+    },
+    "own_submitted": {
+     "type": "boolean"
+    },
+    "enemy_submitted": {
+     "type": "boolean"
+    },
+    "winner": {
+     "type": "string",
+     "enum": [
+      "blue",
+      "red",
+      "draw",
+      "pending"
+     ]
+    },
+    "losses": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000
+      }
+     }
+    },
+    "own_units": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "$ref": "#/$defs/ID"
+       },
+       "organization": {
+        "type": "number"
+       },
+       "fatigue": {
+        "type": "number"
+       },
+       "ammo": {
+        "type": "integer"
+       },
+       "status": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id",
+       "organization",
+       "fatigue",
+       "ammo",
+       "status"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 0,
+     "maxItems": 100
+    },
+    "adjudication": {
+     "type": "object",
+     "properties": {
+      "modifier": {
+       "type": "number",
+       "minimum": -1,
+       "maximum": 1
+      },
+      "reason": {
+       "type": "string"
+      },
+      "side": {
+       "type": "string",
+       "enum": [
+        "blue",
+        "red",
+        ""
+       ]
+      },
+      "case": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "modifier",
+      "reason"
+     ],
+     "additionalProperties": false
+    },
+    "own_artillery": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ID"
+     },
+     "minItems": 0,
+     "maxItems": 10000
+    },
+    "destroyed": {
+     "type": "object",
+     "properties": {
+      "blue": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 10000
+      },
+      "red": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 10000
+      }
+     },
+     "required": [
+      "blue",
+      "red"
+     ],
+     "additionalProperties": false
+    },
+    "snapshots": {
+     "type": "object",
+     "properties": {
+      "before": {
+       "type": "object",
+       "additionalProperties": {
+        "$ref": "#/$defs/BattleSnapshot"
+       }
+      },
+      "after": {
+       "type": "object",
+       "additionalProperties": {
+        "$ref": "#/$defs/BattleSnapshot"
+       }
+      }
+     },
+     "required": [
+      "before",
+      "after"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "id",
+    "cell_id",
+    "status",
+    "own_forces",
+    "own_support",
+    "own_submitted",
+    "enemy_submitted"
+   ],
+   "additionalProperties": false
+  },
+  "Action": {
+   "type": "object",
+   "properties": {
+    "command_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "expected_revision": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "kind": {
+     "type": "string",
+     "enum": [
+      "move",
+      "defend",
+      "recon",
+      "resupply",
+      "hold",
+      "prepare_battle",
+      "submit_force",
+      "end_side"
+     ]
+    },
+    "unit_ids": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ID"
+     },
+     "minItems": 0,
+     "maxItems": 80,
+     "uniqueItems": true
+    },
+    "target": {
+     "type": "object",
+     "properties": {
+      "cell_id": {
+       "$ref": "#/$defs/ID"
+      },
+      "battle_id": {
+       "$ref": "#/$defs/ID"
+      }
+     },
+     "required": [],
+     "additionalProperties": false
+    },
+    "constraints": {
+     "type": "object",
+     "properties": {
+      "reserve_ap": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000
+      },
+      "support_ids": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/ID"
+       },
+       "minItems": 0,
+       "maxItems": 80,
+       "uniqueItems": true
+      },
+      "artillery_ids": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/ID"
+       },
+       "minItems": 0,
+       "maxItems": 80,
+       "uniqueItems": true
+      }
+     },
+     "required": [],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "command_id",
+    "expected_revision",
+    "kind",
+    "unit_ids"
+   ],
+   "additionalProperties": false
+  },
+  "Actor": {
+   "type": "object",
+   "properties": {
+    "side": {
+     "type": "string",
+     "enum": [
+      "blue",
+      "red"
+     ]
+    },
+    "mode": {
+     "type": "string",
+     "enum": [
+      "manual",
+      "advisor",
+      "intent",
+      "spectator"
+     ]
+    },
+    "role": {
+     "type": "string",
+     "enum": [
+      "player",
+      "rules_ai",
+      "model_ai"
+     ]
+    }
+   },
+   "required": [
+    "side",
+    "mode",
+    "role"
+   ],
+   "additionalProperties": false
+  },
+  "Preview": {
+   "type": "object",
+   "properties": {
+    "command_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "revision": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "executable": {
+     "type": "boolean"
+    },
+    "estimated_ap": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000
+    },
+    "route": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ID"
+     },
+     "minItems": 0,
+     "maxItems": 10000
+    },
+    "known_risks": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "maxLength": 1000,
+      "minLength": 0
+     },
+     "minItems": 0,
+     "maxItems": 10000
+    },
+    "requires_approval": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "command_id",
+    "revision",
+    "executable",
+    "estimated_ap",
+    "route",
+    "known_risks",
+    "requires_approval"
+   ],
+   "additionalProperties": false
+  },
+  "ActionResult": {
+   "type": "object",
+   "properties": {
+    "ok": {
+     "const": true,
+     "type": "boolean"
+    },
+    "command_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "revision": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "status": {
+     "type": "string",
+     "enum": [
+      "executed",
+      "queued",
+      "not_executed"
+     ]
+    },
+    "events": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/GameEvent"
+     },
+     "minItems": 0,
+     "maxItems": 10000
+    }
+   },
+   "required": [
+    "ok",
+    "command_id",
+    "revision",
+    "status",
+    "events"
+   ],
+   "additionalProperties": false
+  },
+  "Observation": {
+   "type": "object",
+   "properties": {
+    "contract_version": {
+     "const": "0.2.0-m0.1",
+     "type": "string"
+    },
+    "revision": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "map_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "map_version": {
+     "$ref": "#/$defs/ID"
+    },
+    "ruleset_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "ruleset_version": {
+     "$ref": "#/$defs/ID"
+    },
+    "clock": {
+     "$ref": "#/$defs/Clock"
+    },
+    "observer_side": {
+     "type": "string",
+     "enum": [
+      "blue",
+      "red",
+      "global"
+     ]
+    },
+    "units": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Unit"
+     },
+     "minItems": 0,
+     "maxItems": 1000
+    },
+    "contacts": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Contact"
+     },
+     "minItems": 0,
+     "maxItems": 1000
+    },
+    "control": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string",
+      "enum": [
+       "blue",
+       "red",
+       "neutral",
+       "unknown"
+      ]
+     }
+    },
+    "events": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/GameEvent"
+     },
+     "minItems": 0,
+     "maxItems": 10000
+    },
+    "capabilities": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ID"
+     },
+     "minItems": 0,
+     "maxItems": 10000
+    },
+    "integration_status": {
+     "type": "string",
+     "enum": [
+      "synthetic-fixture",
+      "integrated"
+     ]
+    },
+    "rules": {
+     "$ref": "#/$defs/Rules"
+    },
+    "deviations": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Deviation"
+     },
+     "maxItems": 10000
+    },
+    "objectives": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "$ref": "#/$defs/ID"
+       },
+       "cell_id": {
+        "$ref": "#/$defs/ID"
+       },
+       "points": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 1000
+       },
+       "control": {
+        "type": "string",
+        "enum": [
+         "blue",
+         "red",
+         "neutral",
+         "unknown"
+        ]
+       }
+      },
+      "required": [
+       "id",
+       "cell_id",
+       "points",
+       "control"
+      ],
+      "additionalProperties": false
+     },
+     "maxItems": 100
+    },
+    "depots": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "side": {
+        "type": "string",
+        "enum": [
+         "blue",
+         "red"
+        ]
+       },
+       "cell_id": {
+        "$ref": "#/$defs/ID"
+       }
+      },
+      "required": [
+       "side",
+       "cell_id"
+      ],
+      "additionalProperties": false
+     },
+     "maxItems": 100
+    }
+   },
+   "required": [
+    "contract_version",
+    "revision",
+    "map_id",
+    "map_version",
+    "ruleset_id",
+    "ruleset_version",
+    "clock",
+    "observer_side",
+    "units",
+    "contacts",
+    "control",
+    "events",
+    "capabilities",
+    "integration_status",
+    "rules",
+    "deviations"
+   ],
+   "additionalProperties": false
+  },
+  "Frame": {
+   "type": "object",
+   "properties": {
+    "revision": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "blue": {
+     "$ref": "#/$defs/Observation"
+    },
+    "red": {
+     "$ref": "#/$defs/Observation"
+    },
+    "global": {
+     "$ref": "#/$defs/Observation"
+    }
+   },
+   "required": [
+    "revision",
+    "blue",
+    "red"
+   ],
+   "additionalProperties": false
+  },
+  "Receipt": {
+   "type": "object",
+   "properties": {
+    "command_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "fingerprint": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "side": {
+     "type": "string",
+     "enum": [
+      "blue",
+      "red"
+     ]
+    },
+    "result": {
+     "$ref": "#/$defs/ActionResult"
+    }
+   },
+   "required": [
+    "command_id",
+    "fingerprint",
+    "side",
+    "result"
+   ],
+   "additionalProperties": false
+  },
+  "World": {
+   "type": "object",
+   "properties": {
+    "contract_version": {
+     "const": "0.2.0-m0.1",
+     "type": "string"
+    },
+    "seed": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 2147483647
+    },
+    "revision": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "map_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "map_version": {
+     "$ref": "#/$defs/ID"
+    },
+    "ruleset_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "ruleset_version": {
+     "$ref": "#/$defs/ID"
+    },
+    "clock": {
+     "$ref": "#/$defs/Clock"
+    },
+    "units": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Unit"
+     },
+     "minItems": 1,
+     "maxItems": 1000
+    },
+    "reports": {
+     "type": "object",
+     "properties": {
+      "blue": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Unit"
+       },
+       "minItems": 0,
+       "maxItems": 1000
+      },
+      "red": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Unit"
+       },
+       "minItems": 0,
+       "maxItems": 1000
+      }
+     },
+     "required": [
+      "blue",
+      "red"
+     ],
+     "additionalProperties": false
+    },
+    "contacts": {
+     "type": "object",
+     "properties": {
+      "blue": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Contact"
+       },
+       "minItems": 0,
+       "maxItems": 1000
+      },
+      "red": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Contact"
+       },
+       "minItems": 0,
+       "maxItems": 1000
+      }
+     },
+     "required": [
+      "blue",
+      "red"
+     ],
+     "additionalProperties": false
+    },
+    "control": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string",
+      "enum": [
+       "blue",
+       "red",
+       "neutral"
+      ]
+     }
+    },
+    "known_control": {
+     "type": "object",
+     "properties": {
+      "blue": {
+       "type": "object",
+       "additionalProperties": {
+        "type": "string",
+        "enum": [
+         "blue",
+         "red",
+         "neutral",
+         "unknown"
+        ]
+       }
+      },
+      "red": {
+       "type": "object",
+       "additionalProperties": {
+        "type": "string",
+        "enum": [
+         "blue",
+         "red",
+         "neutral",
+         "unknown"
+        ]
+       }
+      }
+     },
+     "required": [
+      "blue",
+      "red"
+     ],
+     "additionalProperties": false
+    },
+    "pending_commands": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Action"
+     },
+     "minItems": 0,
+     "maxItems": 10000
+    },
+    "battles": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Battle"
+     },
+     "minItems": 0,
+     "maxItems": 10000
+    },
+    "events": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/GameEvent"
+     },
+     "minItems": 0,
+     "maxItems": 10000
+    },
+    "deviations": {
+     "type": "object",
+     "properties": {
+      "blue": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Deviation"
+       },
+       "minItems": 0,
+       "maxItems": 10000
+      },
+      "red": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Deviation"
+       },
+       "minItems": 0,
+       "maxItems": 10000
+      }
+     },
+     "required": [
+      "blue",
+      "red"
+     ],
+     "additionalProperties": false
+    },
+    "stocks": {
+     "type": "object",
+     "properties": {
+      "blue": {
+       "type": "object",
+       "properties": {
+        "ammo": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000
+        },
+        "fuel": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000
+        }
+       },
+       "required": [
+        "ammo",
+        "fuel"
+       ],
+       "additionalProperties": false
+      },
+      "red": {
+       "type": "object",
+       "properties": {
+        "ammo": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000
+        },
+        "fuel": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 1000000
+        }
+       },
+       "required": [
+        "ammo",
+        "fuel"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "blue",
+      "red"
+     ],
+     "additionalProperties": false
+    },
+    "scores": {
+     "type": "object",
+     "properties": {
+      "blue": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000
+      },
+      "red": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 1000000
+      }
+     },
+     "required": [
+      "blue",
+      "red"
+     ],
+     "additionalProperties": false
+    },
+    "commands": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Receipt"
+     },
+     "minItems": 0,
+     "maxItems": 2000
+    },
+    "history": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Frame"
+     },
+     "minItems": 0,
+     "maxItems": 2001
+    },
+    "rules": {
+     "$ref": "#/$defs/Rules"
+    }
+   },
+   "required": [
+    "contract_version",
+    "seed",
+    "revision",
+    "map_id",
+    "map_version",
+    "ruleset_id",
+    "ruleset_version",
+    "clock",
+    "units",
+    "reports",
+    "contacts",
+    "control",
+    "known_control",
+    "pending_commands",
+    "battles",
+    "events",
+    "deviations",
+    "stocks",
+    "scores",
+    "commands",
+    "history",
+    "rules"
+   ],
+   "additionalProperties": false
+  },
+  "Rules": {
+   "type": "object",
+   "properties": {
+    "phases": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "maxLength": 200,
+      "minLength": 0
+     },
+     "minItems": 1,
+     "maxItems": 12
+    },
+    "phase_minutes": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 1440
+    },
+    "ap_budget": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 1000
+    },
+    "hold_ap": {
+     "const": 1,
+     "type": "integer"
+    },
+    "ap_charge_at": {
+     "const": "execution",
+     "type": "string"
+    }
+   },
+   "required": [
+    "phases",
+    "phase_minutes",
+    "ap_budget",
+    "hold_ap",
+    "ap_charge_at"
+   ],
+   "additionalProperties": false
+  },
+  "Scenario": {
+   "type": "object",
+   "properties": {
+    "format": {
+     "const": "fulda-scenario",
+     "type": "string"
+    },
+    "version": {
+     "const": 2,
+     "type": "integer"
+    },
+    "contract_version": {
+     "const": "0.2.0-m0.1",
+     "type": "string"
+    },
+    "id": {
+     "$ref": "#/$defs/ID"
+    },
+    "title": {
+     "type": "string",
+     "maxLength": 200,
+     "minLength": 0
+    },
+    "description": {
+     "type": "string",
+     "maxLength": 2000,
+     "minLength": 0
+    },
+    "synthetic": {
+     "const": true,
+     "type": "boolean"
+    },
+    "map_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "map_version": {
+     "$ref": "#/$defs/ID"
+    },
+    "ruleset_id": {
+     "const": "m0-fixture",
+     "type": "string"
+    },
+    "ruleset_version": {
+     "const": "0.1.0",
+     "type": "string"
+    },
+    "seed": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 2147483647
+    },
+    "rules": {
+     "$ref": "#/$defs/Rules"
+    },
+    "units": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Unit"
+     },
+     "minItems": 1,
+     "maxItems": 1000
+    }
+   },
+   "required": [
+    "format",
+    "version",
+    "contract_version",
+    "id",
+    "title",
+    "description",
+    "synthetic",
+    "map_id",
+    "map_version",
+    "ruleset_id",
+    "ruleset_version",
+    "seed",
+    "rules",
+    "units"
+   ],
+   "additionalProperties": false
+  },
+  "Save": {
+   "type": "object",
+   "properties": {
+    "format": {
+     "const": "fulda-save",
+     "type": "string"
+    },
+    "version": {
+     "const": 2,
+     "type": "integer"
+    },
+    "scenario": {
+     "$ref": "#/$defs/Scenario"
+    },
+    "world": {
+     "$ref": "#/$defs/World"
+    }
+   },
+   "required": [
+    "format",
+    "version",
+    "scenario",
+    "world"
+   ],
+   "additionalProperties": false
+  },
+  "MapManifest": {
+   "type": "object",
+   "properties": {
+    "format": {
+     "const": "fulda-map",
+     "type": "string"
+    },
+    "version": {
+     "const": 1,
+     "type": "integer"
+    },
+    "map_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "map_version": {
+     "$ref": "#/$defs/ID"
+    },
+    "synthetic": {
+     "type": "boolean"
+    },
+    "bounds": {
+     "type": "array",
+     "items": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180
+     },
+     "minItems": 4,
+     "maxItems": 4
+    },
+    "geographic_crs": {
+     "const": "EPSG:4326",
+     "type": "string"
+    },
+    "rules_crs": {
+     "type": "string",
+     "enum": [
+      "EPSG:32632",
+      "LOCAL:fixture-meters"
+     ]
+    },
+    "vertical_datum": {
+     "type": "string",
+     "maxLength": 200,
+     "minLength": 0
+    },
+    "cell_size_m": {
+     "type": "number",
+     "minimum": 1,
+     "maximum": 10000
+    },
+    "grid_path": {
+     "type": "string",
+     "maxLength": 200,
+     "minLength": 0
+    },
+    "coordinate_derivation": {
+     "type": "string",
+     "maxLength": 1000,
+     "minLength": 0
+    },
+    "terrain_codes": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "plain",
+       "forest",
+       "town",
+       "urban",
+       "hills",
+       "water"
+      ]
+     },
+     "minItems": 1,
+     "maxItems": 6,
+     "uniqueItems": true
+    },
+    "files": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     }
+    }
+   },
+   "required": [
+    "format",
+    "version",
+    "map_id",
+    "map_version",
+    "synthetic",
+    "bounds",
+    "geographic_crs",
+    "rules_crs",
+    "vertical_datum",
+    "cell_size_m",
+    "grid_path",
+    "coordinate_derivation",
+    "terrain_codes",
+    "files"
+   ],
+   "additionalProperties": false
+  },
+  "Cell": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/ID"
+    },
+    "center_m": {
+     "type": "array",
+     "items": {
+      "type": "number",
+      "minimum": -10000000,
+      "maximum": 10000000
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "center_wgs84": {
+     "type": "array",
+     "items": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "terrain": {
+     "type": "string",
+     "enum": [
+      "plain",
+      "forest",
+      "town",
+      "urban",
+      "hills",
+      "water"
+     ]
+    },
+    "elevation_m": {
+     "type": "number",
+     "minimum": -500,
+     "maximum": 10000
+    },
+    "neighbors": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ID"
+     },
+     "minItems": 0,
+     "maxItems": 8,
+     "uniqueItems": true
+    }
+   },
+   "required": [
+    "id",
+    "center_m",
+    "center_wgs84",
+    "terrain",
+    "elevation_m",
+    "neighbors"
+   ],
+   "additionalProperties": false
+  },
+  "Grid": {
+   "type": "object",
+   "properties": {
+    "cells": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Cell"
+     },
+     "minItems": 1,
+     "maxItems": 100000
+    }
+   },
+   "required": [
+    "cells"
+   ],
+   "additionalProperties": false
+  },
+  "MutationOutcome": {
+   "type": "object",
+   "properties": {
+    "status": {
+     "type": "string",
+     "enum": [
+      "executed",
+      "queued",
+      "not_executed"
+     ]
+    },
+    "events": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/GameEvent"
+     },
+     "maxItems": 10000
+    }
+   },
+   "required": [
+    "status",
+    "events"
+   ],
+   "additionalProperties": false
+  },
+  "GridIndex": {
+   "type": "object",
+   "properties": {
+    "version": {
+     "type": "integer",
+     "const": 1
+    },
+    "map_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "map_version": {
+     "$ref": "#/$defs/ID"
+    },
+    "format": {
+     "type": "string",
+     "const": "fulda-grid-index"
+    },
+    "extent_m": {
+     "type": "array",
+     "items": {
+      "type": "number",
+      "minimum": -10000000,
+      "maximum": 10000000
+     },
+     "minItems": 4,
+     "maxItems": 4
+    },
+    "cell_size_m": {
+     "type": "number",
+     "minimum": 1,
+     "maximum": 10000
+    },
+    "river_cells": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ID"
+     },
+     "minItems": 0,
+     "maxItems": 1000000
+    },
+    "terrain_details": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "object",
+      "properties": {
+       "slope_deg": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 90
+       },
+       "major_river_cell": {
+        "type": "boolean"
+       },
+       "historical_status": {
+        "type": "string",
+        "maxLength": 2000
+       }
+      },
+      "required": [
+       "slope_deg",
+       "major_river_cell",
+       "historical_status"
+      ],
+      "additionalProperties": true
+     }
+    }
+   },
+   "required": [
+    "version",
+    "map_id",
+    "map_version",
+    "extent_m",
+    "cell_size_m",
+    "river_cells",
+    "terrain_details"
+   ],
+   "additionalProperties": true
+  },
+  "RoadNode": {
+   "type": "object",
+   "properties": {
+    "position_m": {
+     "type": "array",
+     "items": {
+      "type": "number",
+      "minimum": -10000000,
+      "maximum": 10000000
+     },
+     "minItems": 2,
+     "maxItems": 2
+    }
+   },
+   "required": [
+    "position_m"
+   ],
+   "additionalProperties": true
+  },
+  "RoadEdge": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/ID"
+    },
+    "from_node": {
+     "$ref": "#/$defs/ID"
+    },
+    "to_node": {
+     "$ref": "#/$defs/ID"
+    },
+    "cell_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "length_m": {
+     "type": "number",
+     "minimum": 1e-06,
+     "maximum": 1000000
+    },
+    "direction": {
+     "type": "string",
+     "enum": [
+      "both",
+      "forward",
+      "backward"
+     ]
+    },
+    "passable": {
+     "type": "boolean"
+    },
+    "blocked_reasons": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "maxLength": 2000
+     },
+     "minItems": 0,
+     "maxItems": 1000000
+    },
+    "historical_visible": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "id",
+    "from_node",
+    "to_node",
+    "cell_id",
+    "length_m",
+    "direction",
+    "passable",
+    "blocked_reasons"
+   ],
+   "additionalProperties": true
+  },
+  "RoadTopology": {
+   "type": "object",
+   "properties": {
+    "version": {
+     "type": "integer",
+     "const": 1
+    },
+    "map_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "map_version": {
+     "$ref": "#/$defs/ID"
+    },
+    "format": {
+     "type": "string",
+     "const": "fulda-road-topology"
+    },
+    "nodes": {
+     "type": "object",
+     "additionalProperties": {
+      "$ref": "#/$defs/RoadNode"
+     }
+    },
+    "edges": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/RoadEdge"
+     },
+     "minItems": 0,
+     "maxItems": 1000000
+    }
+   },
+   "required": [
+    "version",
+    "map_id",
+    "map_version",
+    "nodes",
+    "edges"
+   ],
+   "additionalProperties": true
+  },
+  "HistoricalImage": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/ID"
+    },
+    "type": {
+     "type": "string",
+     "const": "image"
+    },
+    "url": {
+     "type": "string",
+     "maxLength": 2000
+    },
+    "width": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 4096
+    },
+    "height": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 4096
+    },
+    "coordinates": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {
+       "type": "number",
+       "minimum": -180,
+       "maximum": 180
+      },
+      "minItems": 2,
+      "maxItems": 2
+     },
+     "minItems": 4,
+     "maxItems": 4
+    }
+   },
+   "required": [
+    "id",
+    "type",
+    "url",
+    "width",
+    "height",
+    "coordinates"
+   ],
+   "additionalProperties": false
+  },
+  "HistoricalRasterSource": {
+   "type": "object",
+   "properties": {
+    "format": {
+     "type": "string",
+     "const": "fulda-historical-raster"
+    },
+    "version": {
+     "type": "integer",
+     "const": 1
+    },
+    "images": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/HistoricalImage"
+     },
+     "minItems": 1,
+     "maxItems": 100
+    },
+    "geometry_correction_year": {
+     "type": "integer",
+     "minimum": 1800,
+     "maximum": 2100
+    },
+    "edition_years": {
+     "type": "array",
+     "items": {
+      "type": "integer",
+      "minimum": 1800,
+      "maximum": 2100
+     },
+     "minItems": 1,
+     "maxItems": 100
+    },
+    "target_year": {
+     "type": "integer",
+     "minimum": 1800,
+     "maximum": 2100
+    },
+    "exact_1989_survey": {
+     "type": "boolean"
+    },
+    "attribution": {
+     "type": "string",
+     "maxLength": 2000
+    }
+   },
+   "required": [
+    "format",
+    "version",
+    "images",
+    "geometry_correction_year",
+    "edition_years",
+    "target_year",
+    "exact_1989_survey",
+    "attribution"
+   ],
+   "additionalProperties": true
+  },
+  "MapSummary": {
+   "type": "object",
+   "properties": {
+    "map_id": {
+     "$ref": "#/$defs/ID"
+    },
+    "map_version": {
+     "$ref": "#/$defs/ID"
+    },
+    "synthetic": {
+     "type": "boolean"
+    },
+    "bounds": {
+     "type": "array",
+     "items": {
+      "type": "number",
+      "minimum": -180,
+      "maximum": 180
+     },
+     "minItems": 4,
+     "maxItems": 4
+    },
+    "cell_size_m": {
+     "type": "number",
+     "minimum": 1,
+     "maximum": 10000
+    },
+    "rules_crs": {
+     "type": "string",
+     "enum": [
+      "EPSG:32632",
+      "LOCAL:fixture-meters"
+     ]
+    },
+    "asset_base": {
+     "type": "string",
+     "maxLength": 2000
+    },
+    "geo_available": {
+     "type": "boolean"
+    },
+    "campaign_ready": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "map_id",
+    "map_version",
+    "synthetic",
+    "bounds",
+    "cell_size_m",
+    "rules_crs",
+    "asset_base",
+    "geo_available",
+    "campaign_ready"
+   ],
+   "additionalProperties": false
+  },
+  "BattleSnapshot": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/ID"
+    },
+    "side": {
+     "type": "string",
+     "enum": [
+      "blue",
+      "red"
+     ]
+    },
+    "role": {
+     "type": "string",
+     "enum": [
+      "forces",
+      "support",
+      "artillery"
+     ]
+    },
+    "equipment": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "organization": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1000
+    },
+    "fatigue": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1000
+    },
+    "ammo": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 1000000
+    },
+    "status": {
+     "type": "string",
+     "enum": [
+      "ready",
+      "disordered",
+      "retreating",
+      "destroyed"
+     ]
+    }
+   },
+   "required": [
+    "id",
+    "side",
+    "role",
+    "equipment",
+    "organization",
+    "fatigue",
+    "ammo",
+    "status"
+   ],
+   "additionalProperties": false
+  }
+ }
+}

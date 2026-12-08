@@ -1,0 +1,93 @@
+{
+  "rules": {
+    "phases": [
+      "morning",
+      "afternoon",
+      "evening"
+    ],
+    "phase_minutes": 240,
+    "ap_budget": 4,
+    "hold_ap": 1,
+    "ap_charge_at": "execution"
+  },
+  "profile": {
+    "side_order": [
+      "blue",
+      "red"
+    ],
+    "rates_milli_ap_per_km": {
+      "tracked": {
+        "road": 500,
+        "offroad": 1600
+      },
+      "wheeled": {
+        "road": 400,
+        "offroad": 2200
+      },
+      "foot": {
+        "road": 1400,
+        "offroad": 1800
+      }
+    },
+    "terrain_permille": {
+      "plain": 1000,
+      "forest": 1600,
+      "town": 1400,
+      "urban": 1800,
+      "hills": 1500,
+      "water": 0
+    },
+    "max_slope_deg": {
+      "tracked": 35,
+      "wheeled": 22,
+      "foot": 45
+    },
+    "slope_permille_per_degree": 20,
+    "fatigue_permille_per_point": 4,
+    "weather_by_phase": {},
+    "communications_permille": 1000,
+    "zoc_min_organization": 25,
+    "zoc_max_fatigue": 85,
+    "disengage_ap": 1,
+    "contact_probe_ap": 1,
+    "battle_ap": 1,
+    "battle_range_cells": 2,
+    "battle_support_cells": 2,
+    "battle_artillery_cells": 3,
+    "battle_main_ap": 1,
+    "battle_support_ap": 1,
+    "battle_artillery_ap": 1,
+    "battle_max_fatigue": 90,
+    "battle_min_organization": 20,
+    "battle_min_ammo": 5,
+    "battle_support_power_permille": 180,
+    "battle_artillery_power_permille": 320,
+    "command_delay_minutes": 20,
+    "battle_loss_permille": 140,
+    "battle_destroy_equipment": 2,
+    "battle_retreat_organization": 12,
+    "fuel_per_move_ap": {
+      "tracked": 5,
+      "wheeled": 4,
+      "foot": 0
+    },
+    "move_fatigue_per_ap": 3,
+    "resupply_ap": 1,
+    "defend_ap": 1,
+    "recon_ap": 1,
+    "recon_radius_cells": 2,
+    "rest_fatigue_recovery": 16,
+    "reserve_fatigue_recovery": 8,
+    "active_fatigue_recovery": 2,
+    "rest_organization_recovery": 12,
+    "reserve_organization_recovery": 6,
+    "active_organization_recovery": 2,
+    "recovery_supply_required": true,
+    "supply_through_neutral": true,
+    "retreat_ap_limit": 3,
+    "retreat_fatigue": 12,
+    "retreat_organization_loss": 15,
+    "score_to_win": 60,
+    "max_phases": 6
+  }
+}

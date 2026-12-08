@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0F1415">
+  <meta name="description" content="富尔达指挥所：1989 冷战战役兵棋，本地运行，规则 AI 与可选模型接口。">
+  <title>富尔达指挥所 v1 兼容入口 // FULDA COMMAND</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/legacy.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">跳到主内容</a>
+  <div class="crt-overlay" aria-hidden="true"></div>
+
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12 19 6"/><path d="M12 3v2M21 12h-2M12 21v-2M3 12h2"/></symbol>
+      <symbol id="i-history" viewBox="0 0 24 24"><path d="M4 5v5h5"/><path d="M4.7 10a8 8 0 1 1 .8 6.8"/><path d="M12 7.5V12l3 2"/></symbol>
+      <symbol id="i-analytics" viewBox="0 0 24 24"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 17v-5M12 17V8M16 17v-8M20 17V6"/></symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24"><path d="M5 4h9l5 5v11H5z"/><path d="M14 4v5h5"/><path d="M8 14h6M8 17h4"/></symbol>
+      <symbol id="i-tune" viewBox="0 0 24 24"><path d="M4 7h7M15 7h5M4 17h5M13 17h7"/><circle cx="13" cy="7" r="2"/><circle cx="11" cy="17" r="2"/></symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h7l2 2h9v11H3z"/><path d="M3 10h18"/></symbol>
+      <symbol id="i-memory" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></symbol>
+      <symbol id="i-forward" viewBox="0 0 24 24"><path d="M5 5v14l8-7zM14 5v14l6-7z"/></symbol>
+      <symbol id="i-public" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-5"/></symbol>
+      <symbol id="i-triangle" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/></symbol>
+      <symbol id="i-warning" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 9v5M12 17.5v.2"/></symbol>
+      <symbol id="i-error" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 8l8 8M16 8l-8 8"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24"><path d="M4 16v4h16v-4"/><path d="M12 16V4M7 9l5-5 5 5"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M4 16v4h16v-4"/><path d="M12 4v12M7 11l5 5 5-5"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h4v14H7zM14 5h4v14h-4z"/></symbol>
+      <symbol id="i-replay" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4h-4"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+      <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></symbol>
+      <symbol id="i-crosshair" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 18l9 5 9-5"/></symbol>
+      <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.6 2.6 0 1 1 3.5 2.4c-.8.3-1 1-1 1.8v.3M12 17.2v.2"/></symbol>
+      <symbol id="i-radio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 16.2a6 6 0 0 0 0-8.4"/><path d="M4.9 4.9a10 10 0 0 0 0 14.2M19.1 19.1a10 10 0 0 0 0-14.2"/></symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12"/><path d="M16 8V4H4v12h4"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5"/><path d="M4 17v-5h5"/><path d="M6 9a7 7 0 0 1 11.5-1.5L20 12M4 12l2.5 4.5A7 7 0 0 0 18 15"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/><path d="M10 11v5M14 11v5"/></symbol>
+      <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.5 1.5"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1.5-1.5"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h10v10H3zM13 10h4l4 4v2h-8z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+      <symbol id="i-sensor" viewBox="0 0 24 24"><path d="M12 20v-6"/><circle cx="12" cy="11" r="2"/><path d="M7.5 7a6.5 6.5 0 0 1 9 0M5 4.5a10 10 0 0 1 14 0"/></symbol>
+      <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16"/><path d="M7 9l3 3-3 3M13 15h4"/></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+      <symbol id="i-map" viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h5"/></symbol>
+      <symbol id="i-flag" viewBox="0 0 24 24"><path d="M6 21V3"/><path d="M6 4h12l-2 4 2 4H6"/></symbol>
+      <symbol id="i-seed" viewBox="0 0 24 24"><path d="M12 3v18M7 7h10M7 17h10"/><circle cx="12" cy="7" r="2"/><circle cx="12" cy="17" r="2"/></symbol>
+      <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17"/><path d="M9 4V2h6v2M8 9h8M8 13h8M8 17h5"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="topbar">
+    <button class="brand-block" type="button" data-nav="live" aria-label="返回实时推演">
+      <span class="brand-icon"><svg><use href="#i-radar"></use></svg></span>
+      <span class="brand-text">
+        <span class="brand-title" id="viewTitle">FULDA COMMAND // 富尔达指挥所</span>
+        <span class="brand-sub" id="viewSubtitle">1989 FULDA-HUENFELD · SCHEMATIC GRID · LOCAL SESSION</span>
+      </span>
+    </button>
+
+    <div class="topbar-metrics">
+      <div class="metric">
+        <span class="metric-label">TURN / CLOCK</span>
+        <strong class="metric-value" id="headerClock">T00 · --:--Z</strong>
+      </div>
+      <div class="metric">
+        <span class="metric-label">SECTOR SCORE</span>
+        <strong class="metric-value" id="headerScore"><span class="nato">NATO --</span><span class="dim"> : </span><span class="pact">-- PACT</span></strong>
+      </div>
+    </div>
+
+    <div class="perspective" id="perspectiveTabs" hidden>
+      <span class="metric-label perspective-label">INTEL</span>
+      <div class="segmented" role="tablist" aria-label="情报视角">
+        <button type="button" role="tab" data-view="all" aria-selected="true"><svg><use href="#i-public"></use></svg>全局</button>
+        <button type="button" role="tab" data-view="blue" aria-selected="false"><svg><use href="#i-shield"></use></svg>北约</button>
+        <button type="button" role="tab" data-view="red" aria-selected="false"><svg><use href="#i-triangle"></use></svg>华约</button>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <span class="badge badge-muted" id="difficultyChip">标准 · 有限自主</span>
+      <span class="badge badge-primary" id="apiChip">规则 AI · OFFLINE</span>
+      <button type="button" class="btn" id="reportsBtn"><svg><use href="#i-clipboard"></use></svg><span>战报</span></button>
+      <button type="button" class="btn" id="filesBtn"><svg><use href="#i-folder"></use></svg><span>剧本与存档</span></button>
+      <button type="button" class="btn" id="aiBtn"><svg><use href="#i-memory"></use></svg><span>规则 AI</span></button>
+      <button type="button" class="icon-btn" id="helpBtn" aria-label="使用说明"><svg><use href="#i-help"></use></svg></button>
+      <button type="button" class="btn btn-primary" id="advanceBtn"><svg><use href="#i-forward"></use></svg><span>推进回合 (+60M)</span></button>
+    </div>
+  </header>
+
+  <nav class="mainnav" id="mainNav" aria-label="主视图切换">
+    <button type="button" data-nav="live" class="nav-btn" aria-current="page"><svg><use href="#i-radar"></use></svg><span>实时推演</span></button>
+    <button type="button" data-nav="replay" class="nav-btn"><svg><use href="#i-history"></use></svg><span>历史回放</span></button>
+    <button type="button" data-nav="assessment" class="nav-btn"><svg><use href="#i-analytics"></use></svg><span>结算大屏</span></button>
+    <button type="button" data-nav="editor" class="nav-btn"><svg><use href="#i-edit"></use></svg><span>剧本编辑</span></button>
+    <button type="button" data-nav="settings" class="nav-btn"><svg><use href="#i-tune"></use></svg><span>总体设置</span></button>
+    <span class="nav-spacer"></span>
+    <span class="nav-status" id="navStatus"><span class="status-dot"></span><span>LOCAL · 127.0.0.1</span></span>
+  <a class="nav-status" href="/" style="text-decoration:none;color:var(--primary)">返回 v0.2 →</a>
+  </nav>
+
+  <div class="auto-banner" id="autoBanner" hidden>
+    <span class="auto-banner-icon"><svg><use href="#i-refresh"></use></svg></span>
+    <strong>自动推进运行中</strong>
+    <span id="autoBannerDetail">每 3 回合重新规划 · 相机与回放不消耗 token</span>
+    <span class="spacer"></span>
+    <button type="button" class="btn btn-danger btn-small" id="autoStopBtn"><svg><use href="#i-pause"></use></svg><span>暂停自动推进</span></button>
+  </div>
+
+  <div id="mainContent" class="main-content" tabindex="-1">
+    <section class="view" id="view-live" aria-labelledby="viewTitle">
+      <div class="workspace live-workspace">
+        <aside class="panel dock" aria-label="作战指挥面板">
+          <div class="mode-tabs" id="modeTabs" role="tablist" aria-label="指挥模式">
+            <button type="button" role="tab" data-mode="manual" aria-selected="true">直接指挥</button>
+            <button type="button" role="tab" data-mode="advisor" aria-selected="false">参谋辅助</button>
+            <button type="button" role="tab" data-mode="intent" aria-selected="false">意图指挥</button>
+            <button type="button" role="tab" data-mode="spectator" aria-selected="false">AI 对战</button>
+          </div>
+          <div class="dock-body" id="modePanel"></div>
+          <div class="dock-foot" id="dockFoot">
+            <span class="status-dot"></span><span id="saveStatus">自动存档已就绪</span>
+            <span class="spacer"></span><span id="tokenUsage" class="mono">0 tokens</span>
+          </div>
+        </aside>
+
+        <main class="map-stage" aria-label="战区态势地图">
+          <div class="map-strip">
+            <div class="map-strip-left">
+              <span class="mono primary" id="mapTheater">THEATER: FULDA-HUENFELD</span>
+              <span class="strip-sep">|</span>
+              <span class="mono dim" id="mapMeta">-- NODES / -- ROADS</span>
+              <span class="strip-sep">|</span>
+              <span class="mono dim" id="mapSeed">SEED #--</span>
+            </div>
+            <div class="map-strip-right">
+              <span class="badge badge-primary" id="weatherBadge">WEATHER: CLEAR</span>
+              <span class="badge badge-warning" id="commsBadge" hidden>ECM: PACT</span>
+            </div>
+          </div>
+          <div class="map-well" id="mapWell">
+            <svg id="tacticalMap" class="tactical-map" viewBox="0 0 1000 700" role="img" aria-label="富尔达战区态势矢量地图"></svg>
+            <div class="map-tools" aria-label="地图工具">
+              <button type="button" class="icon-btn" data-map-action="zoom-in" aria-label="放大地图" title="放大"><svg><use href="#i-plus"></use></svg></button>
+              <button type="button" class="icon-btn" data-map-action="zoom-out" aria-label="缩小地图" title="缩小"><svg><use href="#i-minus"></use></svg></button>
+              <button type="button" class="icon-btn" data-map-action="reset" aria-label="复位地图" title="复位"><svg><use href="#i-crosshair"></use></svg></button>
+              <button type="button" class="icon-btn" data-map-action="supply" aria-label="显示补给站" aria-pressed="false" title="补给站"><svg><use href="#i-truck"></use></svg></button>
+              <button type="button" class="icon-btn" data-map-action="sensors" aria-label="显示侦察范围" aria-pressed="false" title="侦察范围"><svg><use href="#i-sensor"></use></svg></button>
+            </div>
+            <div class="map-compass" aria-hidden="true">N<span>↑</span></div>
+            <div class="map-legend" aria-label="地图图例">
+              <span><i class="lg-rect"></i>北约</span>
+              <span><i class="lg-tri"></i>华约</span>
+              <span><i class="lg-diamond"></i>关键目标</span>
+              <span><i class="lg-dash"></i>接触 / 误差</span>
+              <span class="legend-note">SCHEMATIC GRID · 示意地形</span>
+            </div>
+            <div class="map-status" id="mapStatus"><span class="status-dot"></span><span>态势图已同步</span></div>
+          </div>
+          <div class="timeline-bar">
+            <div class="timeline-left">
+              <button type="button" class="btn btn-secondary btn-small" id="replayBtn"><svg><use href="#i-replay"></use></svg><span>回放模式</span></button>
+              <span class="mono primary" id="liveFrameLabel">LIVE · T00</span>
+              <span class="mono dim" id="liveFrameDetail">当前态势</span>
+            </div>
+            <div class="timeline-range">
+              <span class="mono dim">T00</span>
+              <input id="timelineSlider" type="range" min="0" max="0" value="0" aria-label="回放时间轴">
+              <span class="mono dim" id="timelineEnd">T00</span>
+            </div>
+            <div class="timeline-right">
+              <span class="mono dim" id="mapCoord">N50°39' E09°47'</span>
+            </div>
+          </div>
+        </main>
+
+        <aside class="panel right-rail" aria-label="遥测与执行偏差">
+          <section class="rail-section" id="unitInspector"></section>
+          <section class="rail-section" id="deviationPanel"></section>
+          <section class="rail-section" id="objectivePanel"></section>
+          <section class="rail-section rail-grow" id="directorPanel"></section>
+        </aside>
+      </div>
+    </section>
+
+    <section class="view" id="view-replay" hidden aria-labelledby="viewTitle">
+      <div class="replay-toolbar">
+        <div class="timeline-left">
+          <button type="button" class="btn btn-small" id="replayPrev"><svg><use href="#i-chevron-left"></use></svg><span>上一回合</span></button>
+          <button type="button" class="btn btn-secondary btn-small" id="replayPlay"><svg><use href="#i-play"></use></svg><span>自动回放</span></button>
+          <button type="button" class="btn btn-small" id="replayNext"><span>下一回合</span><svg><use href="#i-chevron-right"></use></svg></button>
+          <span class="badge badge-warning">只读回放 · 不重算 AI</span>
+        </div>
+        <div class="turn-pills" id="replayPills" role="group" aria-label="历史回合节点"></div>
+        <div class="replay-actions">
+          <span class="mono primary" id="replayFrameClock">T00 · --:--Z</span>
+          <button type="button" class="btn btn-small" id="replayExportBtn"><svg><use href="#i-download"></use></svg><span>导出战报 JSON</span></button>
+          <button type="button" class="btn btn-primary btn-small" data-nav="live"><svg><use href="#i-arrow-right"></use></svg><span>返回实时推演</span></button>
+        </div>
+      </div>
+      <div class="workspace replay-workspace">
+        <aside class="panel replay-chronology" aria-label="历史日志">
+          <div class="section-head"><h2 id="replayLogTitle">T00 节点日志</h2><span class="mono dim" id="replayLogWindow">--</span></div>
+          <div id="replayLogs" class="scroll-list"></div>
+        </aside>
+        <main class="map-stage panel replay-stage" aria-label="历史态势地图">
+          <div class="map-strip">
+            <span class="mono primary" id="replayMapTitle">FRAME SNAPSHOT</span>
+            <span class="mono dim" id="replayMapMeta">确定性回放 · 不调用模型</span>
+          </div>
+          <div class="map-well" id="replayMapWell">
+            <svg id="replayMap" class="tactical-map" viewBox="0 0 1000 700" role="img" aria-label="历史态势回放地图"></svg>
+            <div class="map-status" id="replayMapStatus"><span class="status-dot"></span><span>历史态势已读取</span></div>
+          </div>
+          <div class="replay-matrix" id="replayMatrix"></div>
+        </main>
+        <aside class="panel replay-audit" id="replayAudit" aria-label="交战裁决审计"></aside>
+      </div>
+    </section>
+
+    <section class="view" id="view-assessment" hidden aria-labelledby="viewTitle">
+      <div class="assessment-head">
+        <div>
+          <h2 id="assessmentTitle">战役综合评估</h2>
+          <p id="assessmentSubtitle" class="dim">规则计算 · 不回写历史 · 不调用模型</p>
+        </div>
+        <div class="assessment-actions">
+          <span class="badge badge-primary" id="assessmentVerdictBadge">进行中</span>
+          <button type="button" class="btn" id="assessmentExportBtn"><svg><use href="#i-download"></use></svg><span>导出完整评估存档</span></button>
+          <button type="button" class="btn btn-primary" data-nav="replay"><svg><use href="#i-replay"></use></svg><span>进入战报回放</span></button>
+        </div>
+      </div>
+      <div class="kpi-strip" id="assessmentKpis"></div>
+      <div class="assessment-grid">
+        <div class="assessment-main panel">
+          <section class="chart-section">
+            <div class="section-head">
+              <div>
+                <h2>积分与战力演化曲线</h2>
+                <p class="dim">实线为累计控制积分；虚线为战力留存。仅读取已保存的历史帧。</p>
+              </div>
+              <div class="legend-inline"><span class="nato">■ NATO</span><span class="pact">■ PACT</span></div>
+            </div>
+            <div class="chart-box"><svg id="scoreChart" viewBox="0 0 760 300" role="img" aria-label="积分与战力演化曲线"></svg></div>
+          </section>
+          <section class="chart-section">
+            <div class="section-head"><h2>关键地域控制与计分审计</h2><span class="mono dim">OBJECTIVE AUDIT</span></div>
+            <div id="objectiveAudit" class="table-wrap"></div>
+          </section>
+          <section class="chart-section">
+            <div class="section-head"><h2>事件、裁决与通信时间线</h2><span class="mono dim">DIRECTOR LOG</span></div>
+            <div id="assessmentTimeline" class="timeline-list"></div>
+          </section>
+        </div>
+        <aside class="assessment-side">
+          <section class="panel chart-section">
+            <div class="section-head"><h2>多维度指挥效能雷达</h2><span class="mono dim">5-AXIS</span></div>
+            <div class="radar-box"><svg id="radarChart" viewBox="0 0 420 250" role="img" aria-label="五维指挥效能雷达图"></svg></div>
+          </section>
+          <section class="panel chart-section">
+            <div class="section-head"><h2>作战单位战损与消耗</h2><span class="mono dim">OOB</span></div>
+            <div id="unitSummary" class="table-wrap compact"></div>
+          </section>
+          <section class="panel chart-section">
+            <div class="section-head"><h2>参谋评估摘要</h2><span class="mono dim">RULE STAFF</span></div>
+            <div id="staffVerdict" class="staff-verdict"></div>
+          </section>
+        </aside>
+      </div>
+    </section>
+
+    <section class="view" id="view-editor" hidden aria-labelledby="viewTitle">
+      <div class="editor-toolbar">
+        <div class="editor-stats">
+          <div><span class="metric-label">SCHEMA CHECK</span><strong id="editorSchemaState" class="mono primary">未校验</strong></div>
+          <div><span class="metric-label">THEATER</span><strong id="editorStats" class="mono">--</strong></div>
+          <div><span class="metric-label">DURATION</span><strong id="editorDuration" class="mono">--</strong></div>
+        </div>
+        <div class="editor-actions">
+          <button type="button" class="btn" id="editorImportBtn"><svg><use href="#i-upload"></use></svg><span>导入 JSON</span></button>
+          <input id="editorFile" type="file" accept=".json,application/json" hidden>
+          <button type="button" class="btn" id="editorExportBtn"><svg><use href="#i-download"></use></svg><span>导出剧本 JSON</span></button>
+          <button type="button" class="btn" id="editorValidateBtn"><svg><use href="#i-check"></use></svg><span>校验剧本</span></button>
+          <button type="button" class="btn btn-primary" id="editorStartBtn"><svg><use href="#i-play"></use></svg><span>校验并启动推演</span></button>
+        </div>
+      </div>
+      <div class="editor-grid">
+        <aside class="panel editor-meta" aria-label="剧本元数据">
+          <div class="section-head"><h2>基础元数据与规则参数</h2><span class="mono dim">FULDA-SCENARIO V1</span></div>
+          <div id="editorMetaForm" class="form-stack"></div>
+          <button type="button" class="btn btn-small" id="editorResetBtn"><svg><use href="#i-refresh"></use></svg><span>载入内置剧本</span></button>
+        </aside>
+        <div class="editor-center">
+          <section class="panel editor-section">
+            <div class="section-head"><h2>战术节点与路网</h2><button type="button" class="btn btn-small" id="editorAddNode"><svg><use href="#i-plus"></use></svg><span>新增节点</span></button></div>
+            <div id="editorNodes" class="table-wrap"></div>
+            <details class="editor-details" open>
+              <summary>道路连接 <span id="editorRoadCount" class="mono dim">--</span><button type="button" class="btn btn-small" id="editorAddRoad"><svg><use href="#i-plus"></use></svg><span>新增道路</span></button></summary>
+              <div id="editorRoads" class="table-wrap compact"></div>
+            </details>
+          </section>
+          <section class="panel editor-section">
+            <div class="section-head"><h2>初始编制与授权</h2><button type="button" class="btn btn-small" id="editorAddUnit"><svg><use href="#i-plus"></use></svg><span>添加单位</span></button></div>
+            <div id="editorUnits" class="table-wrap"></div>
+          </section>
+          <div class="editor-split">
+            <section class="panel editor-section">
+              <div class="section-head"><h2>计分目标</h2><button type="button" class="btn btn-small" id="editorAddObjective"><svg><use href="#i-plus"></use></svg><span>新增目标</span></button></div>
+              <div id="editorObjectives" class="table-wrap compact"></div>
+            </section>
+            <section class="panel editor-section">
+              <div class="section-head"><h2>补给站</h2><button type="button" class="btn btn-small" id="editorAddDepot"><svg><use href="#i-plus"></use></svg><span>新增补给站</span></button></div>
+              <div id="editorDepots" class="table-wrap compact"></div>
+            </section>
+          </div>
+        </div>
+        <aside class="panel editor-side" aria-label="事件与 JSON">
+          <section class="editor-side-section">
+            <div class="section-head"><h2>事件库</h2><button type="button" class="btn btn-small" id="editorAddEvent"><svg><use href="#i-plus"></use></svg><span>新增事件</span></button></div>
+            <div id="editorEvents" class="event-editor-list"></div>
+          </section>
+          <section class="editor-side-section editor-json-section">
+            <div class="section-head"><h2>JSON 预览 / 高级编辑</h2><span class="mono dim" id="editorJsonState">SYNCED</span></div>
+            <textarea id="editorJson" class="json-editor" spellcheck="false" aria-label="剧本 JSON"></textarea>
+            <div class="editor-json-actions">
+              <button type="button" class="btn btn-small" id="editorFormatJson"><svg><use href="#i-terminal"></use></svg><span>格式化</span></button>
+              <button type="button" class="btn btn-small btn-secondary" id="editorApplyJson"><svg><use href="#i-check"></use></svg><span>应用 JSON 到表单</span></button>
+            </div>
+          </section>
+          <section class="validation-box" id="editorValidation" aria-live="polite"></section>
+        </aside>
+      </div>
+    </section>
+
+    <section class="view" id="view-settings" hidden aria-labelledby="viewTitle">
+      <div class="settings-head">
+        <div><h2>推演设置、规则 AI 与本地数据</h2><p class="dim">设置只影响后续回合；相机、回放和查看编制不消耗 token。</p></div>
+        <div class="settings-actions">
+          <button type="button" class="btn" id="settingsResetBtn"><svg><use href="#i-refresh"></use></svg><span>恢复当前设置</span></button>
+          <button type="button" class="btn btn-primary" id="settingsSaveBtn"><svg><use href="#i-check"></use></svg><span>保存设置并返回</span></button>
+        </div>
+      </div>
+      <div class="settings-grid">
+        <section class="panel settings-section">
+          <div class="section-head"><h2>推演难度、有限自主权与随机种子</h2><span class="mono dim">FAIRNESS VERIFIED</span></div>
+          <div class="form-block">
+            <span class="field-label">战役难度预设（不隐藏增加敌方伤害）</span>
+            <div class="difficulty-grid" id="settingsDifficulty">
+              <button type="button" data-diff="training"><b>教学</b><span>高容错 · 提示更多</span></button>
+              <button type="button" data-diff="standard"><b>标准</b><span>完整迷雾与延迟</span></button>
+              <button type="button" data-diff="hard"><b>困难</b><span>高频干扰与摩擦</span></button>
+            </div>
+          </div>
+          <div class="form-block">
+            <label class="field"><span class="field-label">玩家阵营</span>
+              <select id="settingsSide"><option value="blue">北约 NATO</option><option value="red">华约 WARSAW PACT</option></select>
+            </label>
+            <label class="field"><span class="field-label">默认指挥模式</span>
+              <select id="settingsMode"><option value="manual">直接指挥</option><option value="advisor">参谋辅助</option><option value="intent">意图指挥</option><option value="spectator">AI 对战 / 观战</option></select>
+            </label>
+          </div>
+          <div class="toggle-box">
+            <label class="toggle-line"><span><b>部队有限自主权开关</b><small>仅在意图 / 观战模式下，允许严重缺弹缺油单位按保全命令转入整补。</small></span><input type="checkbox" id="settingsAutonomy"></label>
+            <div class="range-block">
+              <div class="range-head"><span class="field-label">随机事件触发强度</span><output id="settingsRateValue" class="mono pact">0.70</output></div>
+              <input id="settingsEventRate" type="range" min="0" max="2" step="0.1" value="0.7">
+              <p class="micro">0 为关闭自动事件；导演手动注入仍可使用。</p>
+            </div>
+          </div>
+          <div class="seed-box">
+            <div class="range-head"><span class="field-label">规则随机种子（RULES SEED）</span><span class="mono dim">SQLITE AUTO-SAVE</span></div>
+            <div class="seed-row"><input id="settingsSeed" class="mono" type="text" readonly aria-label="规则随机种子"><span class="badge badge-muted">开局固定</span></div>
+            <p class="micro">种子控制规则随机过程；模型输出不受种子控制。存档保存实际输出与每回合结果。</p>
+          </div>
+        </section>
+
+        <section class="panel settings-section">
+          <div class="section-head"><h2>规则 AI 模型接口</h2><span class="badge badge-primary">SESSION MEMORY ONLY</span></div>
+          <div id="settingsAiSummary" class="ai-summary"></div>
+          <div class="ai-policy">
+            <span class="field-label pact">安全与回退策略</span>
+            <p class="micro">Key 只保存在本机服务的浏览器会话内存，不写入 SQLite、剧本、存档、前端 localStorage 或日志。超时、拒绝、非法输出或预算耗尽时自动回退到本地规则引擎，并在战报中记录原因。</p>
+          </div>
+          <div class="form-block">
+            <span class="field-label">本局调用统计</span>
+            <div id="settingsUsage" class="usage-grid"></div>
+          </div>
+          <button type="button" class="btn btn-secondary" id="settingsAiBtn"><svg><use href="#i-memory"></use></svg><span>配置模型接口</span></button>
+        </section>
+
+        <section class="panel settings-section">
+          <div class="section-head"><h2>当前战役与本地数据</h2><span class="mono dim">LOCAL FIRST</span></div>
+          <div id="settingsCampaign" class="campaign-summary"></div>
+          <div class="form-block">
+            <span class="field-label">数据操作</span>
+            <div class="button-grid">
+              <button type="button" class="btn" id="settingsExportSave"><svg><use href="#i-download"></use></svg><span>导出完整存档</span></button>
+              <button type="button" class="btn" id="settingsExportScenario"><svg><use href="#i-file"></use></svg><span>导出当前剧本</span></button>
+              <button type="button" class="btn" id="settingsImportBtn"><svg><use href="#i-upload"></use></svg><span>导入剧本 / 存档</span></button>
+              <button type="button" class="btn btn-danger" id="settingsNewBtn"><svg><use href="#i-refresh"></use></svg><span>重新开始示例战役</span></button>
+            </div>
+            <input id="settingsImportFile" type="file" accept=".json,application/json" hidden>
+          </div>
+          <p class="micro">存档自动写入 .runtime/campaign.sqlite3；导入会替换当前战役。导出文件不含 API Key。</p>
+        </section>
+
+        <section class="panel settings-section">
+          <div class="section-head"><h2>关于本版本与边界</h2><span class="mono dim">V0.2 / LOCAL PROTOTYPE</span></div>
+          <div class="about-copy">
+            <p>这是本地网页战役兵棋原型。地图、编制、部署和战斗数值为自建示意参数，尚未完成历史与效能校准；没有复制 WARNO 的游戏资产或数据库。</p>
+            <p>当前 v1 规则采用 60 分钟回合、10 分钟子步，双方沿近似路网行动，局部交战自动结算。v0.2 的真实地理、行动点与控制区模块已在仓库中独立验证，主界面仍以 v1 闭环为稳定入口。</p>
+            <p>支持 OpenAI 兼容 Chat Completions 接口。未配置模型也可完整游玩。模型决策需要你的服务、Key 和可用模型；接口调用可能产生供应商费用。</p>
+          </div>
+          <button type="button" class="btn" id="settingsHelpBtn"><svg><use href="#i-help"></use></svg><span>打开战地手册</span></button>
+        </section>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="loading" id="loading" hidden><span class="spinner"></span><span id="loadingText">正在结算…</span></div>
+
+  <dialog id="reportsDialog" class="dialog dialog-wide">
+    <div class="dialog-head"><div><span class="eyebrow">OPERATIONS DESK</span><h2>战报、执行偏差与战区事件</h2></div><button type="button" class="icon-btn" data-close-dialog aria-label="关闭"><svg><use href="#i-close"></use></svg></button></div>
+    <div class="dialog-tabs" id="reportTabs">
+      <button type="button" data-report-tab="reports" aria-selected="true">战报</button>
+      <button type="button" data-report-tab="deviations" aria-selected="false">执行偏差</button>
+      <button type="button" data-report-tab="events" aria-selected="false">战区事件</button>
+      <button type="button" data-report-tab="adjudications" aria-selected="false">混合裁决</button>
+    </div>
+    <div class="dialog-body scroll-list" id="reportsBody"></div>
+  </dialog>
+
+  <dialog id="aiDialog" class="dialog">
+    <form id="aiForm">
+      <div class="dialog-head"><div><span class="eyebrow">MODEL CONNECTION</span><h2>规则 AI 接口配置</h2></div><button type="button" class="icon-btn" data-close-dialog aria-label="关闭"><svg><use href="#i-close"></use></svg></button></div>
+      <p class="dialog-lead">Key 仅保留在本机服务会话内存，不写入 SQLite、剧本、存档或 localStorage。支持 OpenAI 兼容 Chat Completions 接口。</p>
+      <div class="form-stack">
+        <div class="provider-grid" id="aiProviders">
+          <button type="button" data-provider="deepseek">DeepSeek</button>
+          <button type="button" data-provider="openai">OpenAI</button>
+          <button type="button" data-provider="openrouter">OpenRouter</button>
+          <button type="button" data-provider="ollama">Ollama 本机</button>
+          <button type="button" data-provider="custom">自定义</button>
+        </div>
+        <label class="toggle-line"><span><b>启用模型决策</b><small>关闭时仍可使用离线规则 AI 与参谋建议。</small></span><input type="checkbox" id="aiEnabled"></label>
+        <label class="field"><span class="field-label">API BASE URL</span><input id="aiBaseUrl" type="url" required placeholder="https://api.deepseek.com/v1"></label>
+        <div class="form-row">
+          <label class="field"><span class="field-label">MODEL ID</span><input id="aiModel" type="text" required placeholder="填写账号可用的模型 ID" autocomplete="off"></label>
+          <label class="field"><span class="field-label">单局最大调用次数</span><input id="aiCallLimit" type="number" min="1" max="2000" value="120"></label>
+        </div>
+        <label class="field"><span class="field-label">API KEY（Ollama 可留空 · 不落盘）</span><input id="aiKey" type="password" autocomplete="off" placeholder="未配置"></label>
+        <label class="toggle-line compact"><span><b>清除已保存的 Key</b></span><input type="checkbox" id="aiClearKey"></label>
+        <div class="notice" id="aiUsage"></div>
+      </div>
+      <div class="dialog-actions">
+        <button type="button" class="btn" data-close-dialog>取消</button>
+        <button type="button" class="btn btn-secondary" id="aiTestBtn">保存并测试连接</button>
+        <button type="submit" class="btn btn-primary">保存设置</button>
+      </div>
+      <p class="micro">测试和模型调用可能产生供应商费用。失败会明确记录并回退到规则方案。</p>
+    </form>
+  </dialog>
+
+  <dialog id="filesDialog" class="dialog dialog-wide">
+    <div class="dialog-head"><div><span class="eyebrow">SCENARIO LIBRARY</span><h2>剧本与战役存档</h2></div><button type="button" class="icon-btn" data-close-dialog aria-label="关闭"><svg><use href="#i-close"></use></svg></button></div>
+    <div id="filesSummary" class="campaign-card"></div>
+    <div class="file-grid">
+      <button type="button" class="file-card" id="exportScenarioBtn"><svg><use href="#i-download"></use></svg><b>导出剧本</b><span>初始部署、规则与事件库；可编辑 JSON</span></button>
+      <button type="button" class="file-card" id="exportSaveBtn"><svg><use href="#i-download"></use></svg><b>导出战役存档</b><span>当前局面、完整日志与回放帧；不含 Key</span></button>
+      <button type="button" class="file-card" id="openEditorBtn"><svg><use href="#i-edit"></use></svg><b>打开剧本编辑器</b><span>复制、编辑并校验新剧本</span></button>
+      <button type="button" class="file-card danger" id="newCampaignBtn"><svg><use href="#i-refresh"></use></svg><b>重新开始示例战役</b><span>替换当前战役；建议先导出存档</span></button>
+    </div>
+    <label class="upload-zone">
+      <input id="importFile" type="file" accept=".json,application/json">
+      <svg><use href="#i-upload"></use></svg>
+      <b>导入剧本或存档</b>
+      <span>选择本应用导出的 JSON，最大 25 MB。导入校验失败不会替换当前战役。</span>
+    </label>
+    <div class="dialog-actions"><button type="button" class="btn" data-close-dialog>关闭</button></div>
+  </dialog>
+
+  <dialog id="eventDialog" class="dialog dialog-wide">
+    <div class="dialog-head"><div><span class="eyebrow">EVENT DIRECTOR</span><h2>事件导演与混合裁决</h2></div><button type="button" class="icon-btn" data-close-dialog aria-label="关闭"><svg><use href="#i-close"></use></svg></button></div>
+    <div id="eventActive" class="active-events"></div>
+    <form id="eventForm" class="form-stack">
+      <div class="form-row">
+        <label class="field"><span class="field-label">事件类型</span><select id="eventKind"><option value="weather">天气：降低行军速度</option><option value="comms">通信：延迟命令和报告</option><option value="road">道路：降低路网通行</option><option value="supply">补给：增加后方库存</option><option value="friction">摩擦：降低组织恢复</option></select></label>
+        <label class="field"><span class="field-label">影响方</span><select id="eventSide"><option value="blue">北约</option><option value="red">华约</option></select></label>
+      </div>
+      <label class="field"><span class="field-label">事件名称</span><input id="eventTitle" maxlength="100" required value="局部通信干扰"></label>
+      <label class="field"><span class="field-label">说明</span><textarea id="eventDescription" rows="2" placeholder="描述事件背景与影响…"></textarea></label>
+      <div class="form-row three">
+        <label class="field"><span class="field-label">持续回合</span><input id="eventDuration" type="number" min="1" max="12" value="2"></label>
+        <label class="field"><span class="field-label">强度（0–0.6）</span><input id="eventSeverity" type="number" min="0" max="0.6" step="0.1" value="0.3"></label>
+        <label class="field"><span class="field-label">公告范围</span><select id="eventVisibility"><option value="side">仅影响方</option><option value="public">双方</option></select></label>
+      </div>
+      <div class="dialog-actions"><button type="button" class="btn btn-secondary" id="generateEventBtn">生成一个事件</button><button type="submit" class="btn btn-primary">注入下一结算节点</button></div>
+    </form>
+    <div class="adjudication-box">
+      <div class="section-head"><h2>特殊情况 · 混合裁决</h2><span class="mono dim">±10% MAX</span></div>
+      <p class="micro">规则计算基础损失。模型只能对下一回合本方损失系数提出最多 ±10% 修正，并记录依据；未配置模型时不可用。</p>
+      <textarea id="caseText" rows="2" placeholder="描述规则未覆盖、希望裁判审查的特殊情况…"></textarea>
+      <div class="dialog-actions"><span id="adjudicationHint" class="micro">需要先配置模型接口。</span><button type="button" class="btn btn-secondary" id="adjudicateBtn" disabled>请求 AI 裁决</button></div>
+    </div>
+  </dialog>
+
+  <dialog id="helpDialog" class="dialog dialog-wide">
+    <div class="dialog-head"><div><span class="eyebrow">FIELD MANUAL / 01</span><h2>欢迎来到指挥所</h2></div><button type="button" class="icon-btn" data-close-dialog aria-label="关闭"><svg><use href="#i-close"></use></svg></button></div>
+    <div class="help-grid">
+      <article><span class="help-num">01</span><h3>选部队，选地域</h3><p>点击左侧部队或地图军标；点击地名选择目标，也可在命令栏选择。Shift 或复选框支持多选。</p></article>
+      <article><span class="help-num">02</span><h3>下达任务，再推进时间</h3><p>命令需要传达到部队；通信中断期间沿用已收到的命令。每回合默认 60 分钟，内部按 10 分钟节点结算。</p></article>
+      <article><span class="help-num">03</span><h3>切换你的角色</h3><p>直接调动、让参谋建议、下达模糊意图，或观察双方 AI。四种模式共用同一套规则与阵营视图。</p></article>
+      <article><span class="help-num">04</span><h3>查看执行依据</h3><p>值班台的执行偏差显示延迟、自主调整和物理条件影响。失联部队只显示最后送达的回报。</p></article>
+      <article><span class="help-num">05</span><h3>留意持续消耗</h3><p>战力是抽象点数，燃油和弹药从库存扣除；整补能恢复物资与组织，不能凭空恢复战力。</p></article>
+      <article><span class="help-num">06</span><h3>保留实验记录</h3><p>剧本与存档可导出；回放不调用模型。模型输出不受规则种子控制，但实际结果会写入存档。</p></article>
+    </div>
+    <div class="notice">这是可运行的游戏原型。地图为近似示意，编制、部署和战斗参数为架空且尚未校准。内置剧本不需要联网；不会自动搜索互联网或导入 WARNO 游戏文件。</div>
+    <div class="dialog-actions"><button type="button" class="btn btn-primary" data-close-dialog>进入战区 →</button></div>
+  </dialog>
+
+  <dialog id="errorDialog" class="dialog dialog-error">
+    <div class="dialog-head error-head"><div><span class="eyebrow">OPERATION ERROR</span><h2 id="errorTitle">系统异常告警</h2></div><span class="badge badge-error" id="errorCode">ERR_UNKNOWN</span><button type="button" class="icon-btn" data-close-dialog aria-label="关闭"><svg><use href="#i-close"></use></svg></button></div>
+    <div class="dialog-body">
+      <p id="errorMessage" class="error-message"></p>
+      <div class="diagnostic"><div class="section-head"><span class="mono dim">DIAGNOSTIC PAYLOAD</span><span class="mono pact" id="errorMode">FALLBACK ACTIVE</span></div><pre id="errorDiagnostics"></pre></div>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-small" id="errorCopy"><svg><use href="#i-copy"></use></svg><span>复制错误详情</span></button>
+        <span class="spacer"></span>
+        <button type="button" class="btn btn-secondary" id="errorAi"><svg><use href="#i-memory"></use></svg><span>检查 AI 配置</span></button>
+        <button type="button" class="btn btn-primary" data-close-dialog id="errorClose">采用规则方案并继续</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="importErrorDialog" class="dialog dialog-wide dialog-error">
+    <div class="dialog-head error-head"><div><span class="eyebrow">IMPORT REJECTED</span><h2>剧本导入校验失败</h2></div><span class="badge badge-error" id="importErrorCount">0 ERRORS</span><button type="button" class="icon-btn" data-close-dialog aria-label="关闭"><svg><use href="#i-close"></use></svg></button></div>
+    <div class="error-banner"><svg><use href="#i-error"></use></svg><span id="importErrorSummary">导入校验未通过；当前战役状态与 SQLite 存档保持完整。</span></div>
+    <div class="import-error-grid">
+      <div>
+        <div class="section-head"><h2>校验失败明细</h2><span class="mono dim">VALIDATION REPORT</span></div>
+        <div id="importErrorTable" class="table-wrap"></div>
+        <div id="importErrorChecklist" class="check-grid"></div>
+      </div>
+      <div>
+        <div class="section-head"><h2>原始 JSON 片段</h2><span class="mono dim">READ ONLY</span></div>
+        <pre id="importErrorJson" class="json-readout"></pre>
+      </div>
+    </div>
+    <div class="dialog-actions">
+      <button type="button" class="btn" id="importErrorRetry"><svg><use href="#i-upload"></use></svg><span>重新选择 JSON</span></button>
+      <span class="spacer"></span>
+      <button type="button" class="btn btn-primary" data-close-dialog><svg><use href="#i-arrow-right"></use></svg><span>保留当前战役并返回</span></button>
+    </div>
+  </dialog>
+
+  <dialog id="confirmDialog" class="dialog">
+    <div class="dialog-head"><div><span class="eyebrow">CONFIRM</span><h2 id="confirmTitle">确认操作</h2></div><button type="button" class="icon-btn" data-close-dialog aria-label="关闭"><svg><use href="#i-close"></use></svg></button></div>
+    <p id="confirmMessage" class="dialog-lead"></p>
+    <div class="dialog-actions"><button type="button" class="btn" data-close-dialog>取消</button><button type="button" class="btn btn-danger" id="confirmOk">确认</button></div>
+  </dialog>
+</body>
+</html>

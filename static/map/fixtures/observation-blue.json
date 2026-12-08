@@ -1,0 +1,63 @@
+{
+  "contract_version": "0.2.0-m0.1",
+  "revision": 0,
+  "map_id": "m0-synthetic",
+  "map_version": "0.1.0",
+  "ruleset_id": "m0-fixture",
+  "ruleset_version": "0.1.0",
+  "rules": {
+    "ap_budget": 4,
+    "ap_charge_at": "execution",
+    "hold_ap": 1,
+    "phase_minutes": 240,
+    "phases": [
+      "morning",
+      "afternoon",
+      "evening"
+    ]
+  },
+  "clock": {
+    "active_side": "blue",
+    "day": 1,
+    "phase_index": 0
+  },
+  "observer_side": "blue",
+  "units": [
+    {
+      "ammo": 100,
+      "ap": 4,
+      "authority": "none",
+      "cell_id": "c-0",
+      "commander": {
+        "competence": 0.5,
+        "id": "blue-commander"
+      },
+      "equipment": {
+        "fixture-vehicle": 10
+      },
+      "fatigue": 0,
+      "formation_id": "blue-formation-01",
+      "fuel": 100,
+      "id": "blue-bn-01",
+      "max_ap": 4,
+      "name": "blue fixture battalion",
+      "organization": 100,
+      "reported_revision": 0,
+      "side": "blue",
+      "status": "ready"
+    }
+  ],
+  "contacts": [],
+  "control": {
+    "c-0": "neutral",
+    "c-1": "neutral",
+    "c-2": "neutral"
+  },
+  "events": [],
+  "deviations": [],
+  "capabilities": [
+    "fixture:hold",
+    "fixture:end_side"
+  ],
+  "integration_status": "synthetic-fixture"
+}

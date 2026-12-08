@@ -1,0 +1,35 @@
+{
+  "id": "battle-fixture",
+  "cell_id": "c-1",
+  "reason": "Contract fixture only",
+  "status": "preparing",
+  "forces": {
+    "blue": [
+      "blue-bn-01"
+    ],
+    "red": [
+      "red-bn-01"
+    ]
+  },
+  "support": {
+    "blue": [],
+    "red": []
+  },
+  "submitted": {
+    "blue": false,
+    "red": false
+  },
+  "seed": 1989,
+  "ruleset_version": "0.1.0",
+  "adjudication": {
+    "modifier": 0,
+    "reason": "No AI adjudication"
+  },
+  "result": {
+    "winner": "pending",
+    "losses": {
+      "blue": {},
+      "red": {}
+    }
+  }
+}

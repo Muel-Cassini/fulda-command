@@ -1,0 +1,238 @@
+{
+  "formations": {
+    "formation-B01": {
+      "id": "formation-B01",
+      "name": "第 11 骑兵侦察营",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 6,
+        "ifv": 8,
+        "infantry": 8,
+        "artillery": 0,
+        "recon": 12,
+        "anti_tank": 3
+      }
+    },
+    "formation-B02": {
+      "id": "formation-B02",
+      "name": "第 21 装甲营",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-B03": {
+      "id": "formation-B03",
+      "name": "第 22 装甲营",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-B04": {
+      "id": "formation-B04",
+      "name": "第 31 机械化营",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-B05": {
+      "id": "formation-B05",
+      "name": "第 32 机械化营",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-B06": {
+      "id": "formation-B06",
+      "name": "第 41 步兵营",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 0,
+        "ifv": 6,
+        "infantry": 40,
+        "artillery": 2,
+        "recon": 1,
+        "anti_tank": 8
+      }
+    },
+    "formation-B07": {
+      "id": "formation-B07",
+      "name": "第 12 骑兵侦察营",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 6,
+        "ifv": 8,
+        "infantry": 8,
+        "artillery": 0,
+        "recon": 12,
+        "anti_tank": 3
+      }
+    },
+    "formation-B08": {
+      "id": "formation-B08",
+      "name": "第 23 装甲营",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-B09": {
+      "id": "formation-B09",
+      "name": "第 33 机械化营",
+      "side": "blue",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R01": {
+      "id": "formation-R01",
+      "name": "第 51 摩步营",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R02": {
+      "id": "formation-R02",
+      "name": "第 61 坦克营",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R03": {
+      "id": "formation-R03",
+      "name": "第 62 坦克营",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R04": {
+      "id": "formation-R04",
+      "name": "第 52 摩步营",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R05": {
+      "id": "formation-R05",
+      "name": "第 71 侦察营",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 6,
+        "ifv": 8,
+        "infantry": 8,
+        "artillery": 0,
+        "recon": 12,
+        "anti_tank": 3
+      }
+    },
+    "formation-R06": {
+      "id": "formation-R06",
+      "name": "第 53 摩步营",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R07": {
+      "id": "formation-R07",
+      "name": "第 63 坦克营",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 31,
+        "ifv": 10,
+        "infantry": 4,
+        "artillery": 0,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R08": {
+      "id": "formation-R08",
+      "name": "第 54 摩步营",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 10,
+        "ifv": 30,
+        "infantry": 12,
+        "artillery": 2,
+        "recon": 2,
+        "anti_tank": 6
+      }
+    },
+    "formation-R09": {
+      "id": "formation-R09",
+      "name": "第 72 侦察营",
+      "side": "red",
+      "equipment_template": {
+        "tanks": 6,
+        "ifv": 8,
+        "infantry": 8,
+        "artillery": 0,
+        "recon": 12,
+        "anti_tank": 3
+      }
+    }
+  }
+}

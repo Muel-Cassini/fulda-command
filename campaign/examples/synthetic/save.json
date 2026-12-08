@@ -1,0 +1,3047 @@
+{
+  "campaign": {
+    "activity": {
+      "blue-1": [],
+      "blue-reinforcement": [],
+      "blue-reserve": [],
+      "red-1": [],
+      "red-reserve": []
+    },
+    "battle_results_applied": {},
+    "movements": {
+      "m3-d3e12a52a23d404bc9c3ac3b": {
+        "ap_spent": 1,
+        "distance_m": 750.0,
+        "geometry": {
+          "coordinates": [
+            [
+              9.68827606123158,
+              50.561140126193976
+            ],
+            [
+              9.691805408738837,
+              50.561119214820444
+            ],
+            [
+              9.695334752052348,
+              50.56109819650314
+            ],
+            [
+              9.698864091150725,
+              50.561077071242345
+            ]
+          ],
+          "type": "LineString"
+        },
+        "revision": 1,
+        "road_edge_ids": [
+          "road-3",
+          "road-4",
+          "road-5"
+        ],
+        "side": "blue",
+        "states": [
+          "c:c-548500-5601000",
+          "r:n3",
+          "r:n4",
+          "r:n5",
+          "r:n6"
+        ]
+      }
+    },
+    "phase_started": 1,
+    "positions": {
+      "blue-1": {
+        "kind": "road",
+        "node_id": "n6"
+      },
+      "blue-reinforcement": {
+        "kind": "offroad"
+      },
+      "blue-reserve": {
+        "kind": "offroad"
+      },
+      "red-1": {
+        "kind": "offroad"
+      },
+      "red-reserve": {
+        "kind": "offroad"
+      }
+    },
+    "reinforcements_arrived": [
+      "blue-reinforcement"
+    ],
+    "reported_positions": {
+      "blue-1": {
+        "kind": "road",
+        "node_id": "n6"
+      },
+      "blue-reinforcement": {
+        "kind": "offroad"
+      },
+      "blue-reserve": {
+        "kind": "offroad"
+      },
+      "red-1": {
+        "kind": "offroad"
+      },
+      "red-reserve": {
+        "kind": "offroad"
+      }
+    },
+    "stances": {
+      "blue-1": "ready",
+      "blue-reinforcement": "ready",
+      "blue-reserve": "ready",
+      "red-1": "ready",
+      "red-reserve": "ready"
+    },
+    "unit_profiles": {
+      "blue-1": {
+        "ammo_capacity": 100,
+        "fuel_capacity": 100,
+        "mobility": "tracked"
+      },
+      "blue-reinforcement": {
+        "ammo_capacity": 100,
+        "fuel_capacity": 100,
+        "mobility": "tracked"
+      },
+      "blue-reserve": {
+        "ammo_capacity": 100,
+        "fuel_capacity": 100,
+        "mobility": "tracked"
+      },
+      "red-1": {
+        "ammo_capacity": 100,
+        "fuel_capacity": 100,
+        "mobility": "tracked"
+      },
+      "red-reserve": {
+        "ammo_capacity": 100,
+        "fuel_capacity": 100,
+        "mobility": "tracked"
+      }
+    },
+    "victory": {
+      "reason": "",
+      "winner": "pending"
+    }
+  },
+  "format": "fulda-m3-save",
+  "scenario": {
+    "depots": {
+      "blue": [
+        {
+          "anchor": {
+            "kind": "offroad"
+          },
+          "cell_id": "c-548000-5600000"
+        }
+      ],
+      "red": [
+        {
+          "anchor": {
+            "kind": "offroad"
+          },
+          "cell_id": "c-551000-5602000"
+        }
+      ]
+    },
+    "format": "fulda-m3-scenario",
+    "id": "m3-both-sides-demo",
+    "map_id": "m3-demo",
+    "map_version": "0.1.0",
+    "objectives": [
+      {
+        "cell_id": "c-549500-5601000",
+        "id": "bridge",
+        "points": 2
+      }
+    ],
+    "positions": {
+      "blue-1": {
+        "kind": "offroad"
+      },
+      "blue-reserve": {
+        "kind": "offroad"
+      },
+      "red-1": {
+        "kind": "offroad"
+      },
+      "red-reserve": {
+        "kind": "offroad"
+      }
+    },
+    "profile": {
+      "active_fatigue_recovery": 2,
+      "active_organization_recovery": 2,
+      "communications_permille": 1000,
+      "contact_probe_ap": 1,
+      "defend_ap": 1,
+      "disengage_ap": 1,
+      "fatigue_permille_per_point": 4,
+      "fuel_per_move_ap": {
+        "foot": 0,
+        "tracked": 5,
+        "wheeled": 4
+      },
+      "max_phases": 12,
+      "max_slope_deg": {
+        "foot": 45,
+        "tracked": 35,
+        "wheeled": 22
+      },
+      "move_fatigue_per_ap": 3,
+      "rates_milli_ap_per_km": {
+        "foot": {
+          "offroad": 1800,
+          "road": 1400
+        },
+        "tracked": {
+          "offroad": 1600,
+          "road": 500
+        },
+        "wheeled": {
+          "offroad": 2200,
+          "road": 400
+        }
+      },
+      "recon_ap": 1,
+      "recon_radius_cells": 2,
+      "recovery_supply_required": true,
+      "reserve_fatigue_recovery": 8,
+      "reserve_organization_recovery": 6,
+      "rest_fatigue_recovery": 16,
+      "rest_organization_recovery": 12,
+      "resupply_ap": 1,
+      "retreat_ap_limit": 3,
+      "retreat_fatigue": 12,
+      "retreat_organization_loss": 15,
+      "score_to_win": 20,
+      "side_order": [
+        "blue",
+        "red"
+      ],
+      "slope_permille_per_degree": 20,
+      "supply_through_neutral": true,
+      "terrain_permille": {
+        "forest": 1600,
+        "hills": 1500,
+        "plain": 1000,
+        "town": 1400,
+        "urban": 1800,
+        "water": 0
+      },
+      "weather_by_phase": {},
+      "zoc_max_fatigue": 85,
+      "zoc_min_organization": 25
+    },
+    "reinforcements": [
+      {
+        "anchor": {
+          "kind": "offroad"
+        },
+        "phase": 1,
+        "profile": {
+          "ammo_capacity": 100,
+          "fuel_capacity": 100,
+          "mobility": "tracked"
+        },
+        "unit": {
+          "ammo": 100,
+          "ap": 4,
+          "authority": "none",
+          "cell_id": "c-548000-5600500",
+          "commander": {
+            "competence": 0.5,
+            "id": "commander-blue-reinforcement"
+          },
+          "equipment": {
+            "fixture-vehicle": 10
+          },
+          "fatigue": 0,
+          "formation_id": "formation-blue-reinforcement",
+          "fuel": 100,
+          "id": "blue-reinforcement",
+          "max_ap": 4,
+          "name": "合成增援营",
+          "organization": 100,
+          "reported_revision": 0,
+          "side": "blue",
+          "status": "ready"
+        }
+      }
+    ],
+    "rules": {
+      "ap_budget": 4,
+      "ap_charge_at": "execution",
+      "hold_ap": 1,
+      "phase_minutes": 240,
+      "phases": [
+        "morning",
+        "afternoon",
+        "evening"
+      ]
+    },
+    "seed": 1989,
+    "synthetic": true,
+    "title": "M3 双方阶段合成验收",
+    "unit_profiles": {
+      "blue-1": {
+        "ammo_capacity": 100,
+        "fuel_capacity": 100,
+        "mobility": "tracked"
+      },
+      "blue-reserve": {
+        "ammo_capacity": 100,
+        "fuel_capacity": 100,
+        "mobility": "tracked"
+      },
+      "red-1": {
+        "ammo_capacity": 100,
+        "fuel_capacity": 100,
+        "mobility": "tracked"
+      },
+      "red-reserve": {
+        "ammo_capacity": 100,
+        "fuel_capacity": 100,
+        "mobility": "tracked"
+      }
+    },
+    "units": [
+      {
+        "ammo": 100,
+        "ap": 4,
+        "authority": "none",
+        "cell_id": "c-548500-5601000",
+        "commander": {
+          "competence": 0.5,
+          "id": "commander-blue-1"
+        },
+        "equipment": {
+          "fixture-vehicle": 10
+        },
+        "fatigue": 50,
+        "formation_id": "formation-blue-1",
+        "fuel": 100,
+        "id": "blue-1",
+        "max_ap": 4,
+        "name": "blue-1",
+        "organization": 65,
+        "reported_revision": 0,
+        "side": "blue",
+        "status": "ready"
+      },
+      {
+        "ammo": 100,
+        "ap": 4,
+        "authority": "none",
+        "cell_id": "c-548000-5600000",
+        "commander": {
+          "competence": 0.5,
+          "id": "commander-blue-reserve"
+        },
+        "equipment": {
+          "fixture-vehicle": 10
+        },
+        "fatigue": 50,
+        "formation_id": "formation-blue-reserve",
+        "fuel": 100,
+        "id": "blue-reserve",
+        "max_ap": 4,
+        "name": "blue-reserve",
+        "organization": 65,
+        "reported_revision": 0,
+        "side": "blue",
+        "status": "ready"
+      },
+      {
+        "ammo": 100,
+        "ap": 4,
+        "authority": "none",
+        "cell_id": "c-550500-5601000",
+        "commander": {
+          "competence": 0.5,
+          "id": "commander-red-1"
+        },
+        "equipment": {
+          "fixture-vehicle": 10
+        },
+        "fatigue": 50,
+        "formation_id": "formation-red-1",
+        "fuel": 100,
+        "id": "red-1",
+        "max_ap": 4,
+        "name": "red-1",
+        "organization": 65,
+        "reported_revision": 0,
+        "side": "red",
+        "status": "ready"
+      },
+      {
+        "ammo": 100,
+        "ap": 4,
+        "authority": "none",
+        "cell_id": "c-551000-5602000",
+        "commander": {
+          "competence": 0.5,
+          "id": "commander-red-reserve"
+        },
+        "equipment": {
+          "fixture-vehicle": 10
+        },
+        "fatigue": 50,
+        "formation_id": "formation-red-reserve",
+        "fuel": 100,
+        "id": "red-reserve",
+        "max_ap": 4,
+        "name": "red-reserve",
+        "organization": 65,
+        "reported_revision": 0,
+        "side": "red",
+        "status": "ready"
+      }
+    ],
+    "version": 1
+  },
+  "version": 1,
+  "world": {
+    "battles": [],
+    "clock": {
+      "active_side": "blue",
+      "day": 1,
+      "phase_index": 1
+    },
+    "commands": [
+      {
+        "command_id": "demo-0",
+        "fingerprint": "34d1db19999987c54b83d3765bb16488c3e37129e489ed2f13cb21f1e498a122",
+        "result": {
+          "command_id": "demo-0",
+          "events": [
+            {
+              "caused_by": "demo-0",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1,
+                "distance_m": 750.0
+              },
+              "expires_phase": 1,
+              "id": "m3-d3e12a52a23d404bc9c3ac3b",
+              "kind": "move",
+              "release_revision": 1,
+              "scope": [
+                "c-548500-5601000",
+                "c-549500-5601000"
+              ],
+              "summary": "机动已完成",
+              "visibility": "blue"
+            }
+          ],
+          "ok": true,
+          "revision": 1,
+          "status": "executed"
+        },
+        "side": "blue"
+      },
+      {
+        "command_id": "demo-1",
+        "fingerprint": "dde00e588d37d6310b6e251ad1f8e7c5bcb06511d72b23c93892c2e1fc8492ce",
+        "result": {
+          "command_id": "demo-1",
+          "events": [
+            {
+              "caused_by": "demo-1",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1
+              },
+              "expires_phase": 1,
+              "id": "m3-0da4d470b60d91f8b7c42454",
+              "kind": "hold",
+              "release_revision": 2,
+              "scope": [
+                "c-548000-5600000"
+              ],
+              "summary": "部队开始休整",
+              "visibility": "blue"
+            }
+          ],
+          "ok": true,
+          "revision": 2,
+          "status": "executed"
+        },
+        "side": "blue"
+      },
+      {
+        "command_id": "demo-2",
+        "fingerprint": "54f588df315796da1d9932e186cad4b1064cc58093450a8c8b8bf041fd69a7f3",
+        "result": {
+          "command_id": "demo-2",
+          "events": [
+            {
+              "caused_by": "demo-2",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {},
+              "expires_phase": 1,
+              "id": "m3-9e03c1a9c48260e64eba2105",
+              "kind": "phase",
+              "release_revision": 3,
+              "scope": [],
+              "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+              "visibility": "public"
+            }
+          ],
+          "ok": true,
+          "revision": 3,
+          "status": "executed"
+        },
+        "side": "blue"
+      },
+      {
+        "command_id": "demo-3",
+        "fingerprint": "fa5acbecfaa8ba26dd618dbeacee079c0a8a6207d231acdd63e4c48b55ea7158",
+        "result": {
+          "command_id": "demo-3",
+          "events": [
+            {
+              "caused_by": "demo-3",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1
+              },
+              "expires_phase": 1,
+              "id": "m3-70047e72a8e93b8a490c4286",
+              "kind": "defend",
+              "release_revision": 4,
+              "scope": [
+                "c-550500-5601000"
+              ],
+              "summary": "部队进入防御阵地",
+              "visibility": "red"
+            }
+          ],
+          "ok": true,
+          "revision": 4,
+          "status": "executed"
+        },
+        "side": "red"
+      },
+      {
+        "command_id": "demo-4",
+        "fingerprint": "f2bafbd636bf717b5edbd94a4eda58a8967c6a95dde466a218cab38db1802c07",
+        "result": {
+          "command_id": "demo-4",
+          "events": [
+            {
+              "caused_by": "demo-4",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1
+              },
+              "expires_phase": 1,
+              "id": "m3-cd8442f0022fa201964ef3b9",
+              "kind": "hold",
+              "release_revision": 5,
+              "scope": [
+                "c-551000-5602000"
+              ],
+              "summary": "部队开始休整",
+              "visibility": "red"
+            }
+          ],
+          "ok": true,
+          "revision": 5,
+          "status": "executed"
+        },
+        "side": "red"
+      },
+      {
+        "command_id": "demo-5",
+        "fingerprint": "f4b4ab31fe5008a6f577c23f1c6b4aae5599ce4da4b0558a14dc28716c0a7124",
+        "result": {
+          "command_id": "demo-5",
+          "events": [
+            {
+              "caused_by": "demo-5",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 1
+              },
+              "effects": {},
+              "expires_phase": 2,
+              "id": "m3-f189ce98fad21b5b6faf63ed",
+              "kind": "phase",
+              "release_revision": 6,
+              "scope": [],
+              "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+              "visibility": "public"
+            }
+          ],
+          "ok": true,
+          "revision": 6,
+          "status": "executed"
+        },
+        "side": "red"
+      }
+    ],
+    "contacts": {
+      "blue": [],
+      "red": []
+    },
+    "contract_version": "0.2.0-m0.1",
+    "control": {
+      "c-548000-5600000": "blue",
+      "c-548000-5600500": "blue",
+      "c-548000-5601000": "neutral",
+      "c-548000-5601500": "neutral",
+      "c-548000-5602000": "neutral",
+      "c-548500-5600000": "neutral",
+      "c-548500-5600500": "neutral",
+      "c-548500-5601000": "blue",
+      "c-548500-5601500": "neutral",
+      "c-548500-5602000": "neutral",
+      "c-549000-5600000": "neutral",
+      "c-549000-5600500": "neutral",
+      "c-549000-5601000": "blue",
+      "c-549000-5601500": "neutral",
+      "c-549000-5602000": "neutral",
+      "c-549500-5600000": "neutral",
+      "c-549500-5600500": "neutral",
+      "c-549500-5601000": "blue",
+      "c-549500-5601500": "neutral",
+      "c-549500-5602000": "neutral",
+      "c-550000-5600000": "neutral",
+      "c-550000-5600500": "neutral",
+      "c-550000-5601000": "neutral",
+      "c-550000-5601500": "neutral",
+      "c-550000-5602000": "neutral",
+      "c-550500-5600000": "neutral",
+      "c-550500-5600500": "neutral",
+      "c-550500-5601000": "red",
+      "c-550500-5601500": "neutral",
+      "c-550500-5602000": "neutral",
+      "c-551000-5600000": "neutral",
+      "c-551000-5600500": "neutral",
+      "c-551000-5601000": "neutral",
+      "c-551000-5601500": "neutral",
+      "c-551000-5602000": "red"
+    },
+    "deviations": {
+      "blue": [],
+      "red": []
+    },
+    "events": [
+      {
+        "caused_by": "demo-0",
+        "clock": {
+          "active_side": "blue",
+          "day": 1,
+          "phase_index": 0
+        },
+        "effects": {
+          "ap_spent": 1,
+          "distance_m": 750.0
+        },
+        "expires_phase": 1,
+        "id": "m3-d3e12a52a23d404bc9c3ac3b",
+        "kind": "move",
+        "release_revision": 1,
+        "scope": [
+          "c-548500-5601000",
+          "c-549500-5601000"
+        ],
+        "summary": "机动已完成",
+        "visibility": "blue"
+      },
+      {
+        "caused_by": "demo-1",
+        "clock": {
+          "active_side": "blue",
+          "day": 1,
+          "phase_index": 0
+        },
+        "effects": {
+          "ap_spent": 1
+        },
+        "expires_phase": 1,
+        "id": "m3-0da4d470b60d91f8b7c42454",
+        "kind": "hold",
+        "release_revision": 2,
+        "scope": [
+          "c-548000-5600000"
+        ],
+        "summary": "部队开始休整",
+        "visibility": "blue"
+      },
+      {
+        "caused_by": "demo-2",
+        "clock": {
+          "active_side": "red",
+          "day": 1,
+          "phase_index": 0
+        },
+        "effects": {},
+        "expires_phase": 1,
+        "id": "m3-9e03c1a9c48260e64eba2105",
+        "kind": "phase",
+        "release_revision": 3,
+        "scope": [],
+        "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+        "visibility": "public"
+      },
+      {
+        "caused_by": "demo-3",
+        "clock": {
+          "active_side": "red",
+          "day": 1,
+          "phase_index": 0
+        },
+        "effects": {
+          "ap_spent": 1
+        },
+        "expires_phase": 1,
+        "id": "m3-70047e72a8e93b8a490c4286",
+        "kind": "defend",
+        "release_revision": 4,
+        "scope": [
+          "c-550500-5601000"
+        ],
+        "summary": "部队进入防御阵地",
+        "visibility": "red"
+      },
+      {
+        "caused_by": "demo-4",
+        "clock": {
+          "active_side": "red",
+          "day": 1,
+          "phase_index": 0
+        },
+        "effects": {
+          "ap_spent": 1
+        },
+        "expires_phase": 1,
+        "id": "m3-cd8442f0022fa201964ef3b9",
+        "kind": "hold",
+        "release_revision": 5,
+        "scope": [
+          "c-551000-5602000"
+        ],
+        "summary": "部队开始休整",
+        "visibility": "red"
+      },
+      {
+        "caused_by": "demo-5",
+        "clock": {
+          "active_side": "red",
+          "day": 1,
+          "phase_index": 0
+        },
+        "effects": {
+          "points": 2
+        },
+        "expires_phase": 1,
+        "id": "m3-2580668c4b1f192577bffbe4",
+        "kind": "objective",
+        "release_revision": 6,
+        "scope": [
+          "c-549500-5601000"
+        ],
+        "summary": "本阶段目标得分",
+        "visibility": "blue"
+      },
+      {
+        "caused_by": "demo-5",
+        "clock": {
+          "active_side": "blue",
+          "day": 1,
+          "phase_index": 1
+        },
+        "effects": {},
+        "expires_phase": 2,
+        "id": "m3-877b777b05632e3382c75e7c",
+        "kind": "reinforcement_arrived",
+        "release_revision": 6,
+        "scope": [
+          "c-548000-5600500"
+        ],
+        "summary": "增援到达",
+        "visibility": "blue"
+      },
+      {
+        "caused_by": "demo-5",
+        "clock": {
+          "active_side": "blue",
+          "day": 1,
+          "phase_index": 1
+        },
+        "effects": {},
+        "expires_phase": 2,
+        "id": "m3-f189ce98fad21b5b6faf63ed",
+        "kind": "phase",
+        "release_revision": 6,
+        "scope": [],
+        "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+        "visibility": "public"
+      }
+    ],
+    "history": [
+      {
+        "blue": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "blue",
+            "day": 1,
+            "phase_index": 0
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-548000-5600000": "blue",
+            "c-548000-5600500": "neutral",
+            "c-548000-5601000": "neutral",
+            "c-548500-5600000": "neutral",
+            "c-548500-5600500": "neutral",
+            "c-548500-5601000": "blue",
+            "c-548500-5601500": "neutral",
+            "c-549000-5601000": "neutral"
+          },
+          "deviations": [],
+          "events": [],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "blue",
+          "revision": 0,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-548500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-blue-1",
+              "fuel": 100,
+              "id": "blue-1",
+              "max_ap": 4,
+              "name": "blue-1",
+              "organization": 65,
+              "reported_revision": 0,
+              "side": "blue",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-548000-5600000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-blue-reserve",
+              "fuel": 100,
+              "id": "blue-reserve",
+              "max_ap": 4,
+              "name": "blue-reserve",
+              "organization": 65,
+              "reported_revision": 0,
+              "side": "blue",
+              "status": "ready"
+            }
+          ]
+        },
+        "red": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "blue",
+            "day": 1,
+            "phase_index": 0
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-550000-5601000": "neutral",
+            "c-550500-5600500": "neutral",
+            "c-550500-5601000": "red",
+            "c-550500-5601500": "neutral",
+            "c-550500-5602000": "neutral",
+            "c-551000-5601000": "neutral",
+            "c-551000-5601500": "neutral",
+            "c-551000-5602000": "red"
+          },
+          "deviations": [],
+          "events": [],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "red",
+          "revision": 0,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-550500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-red-1",
+              "fuel": 100,
+              "id": "red-1",
+              "max_ap": 4,
+              "name": "red-1",
+              "organization": 65,
+              "reported_revision": 0,
+              "side": "red",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-551000-5602000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-red-reserve",
+              "fuel": 100,
+              "id": "red-reserve",
+              "max_ap": 4,
+              "name": "red-reserve",
+              "organization": 65,
+              "reported_revision": 0,
+              "side": "red",
+              "status": "ready"
+            }
+          ]
+        },
+        "revision": 0
+      },
+      {
+        "blue": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "blue",
+            "day": 1,
+            "phase_index": 0
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-548000-5600000": "blue",
+            "c-548000-5600500": "neutral",
+            "c-548000-5601000": "neutral",
+            "c-548500-5600000": "neutral",
+            "c-548500-5600500": "neutral",
+            "c-548500-5601000": "blue",
+            "c-548500-5601500": "neutral",
+            "c-549000-5601000": "blue",
+            "c-549500-5600500": "neutral",
+            "c-549500-5601000": "blue",
+            "c-549500-5601500": "neutral",
+            "c-550000-5601000": "neutral"
+          },
+          "deviations": [],
+          "events": [
+            {
+              "caused_by": "demo-0",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1,
+                "distance_m": 750.0
+              },
+              "expires_phase": 1,
+              "id": "m3-d3e12a52a23d404bc9c3ac3b",
+              "kind": "move",
+              "release_revision": 1,
+              "scope": [
+                "c-548500-5601000",
+                "c-549500-5601000"
+              ],
+              "summary": "机动已完成",
+              "visibility": "blue"
+            }
+          ],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "blue",
+          "revision": 1,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 3,
+              "authority": "none",
+              "cell_id": "c-549500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 53,
+              "formation_id": "formation-blue-1",
+              "fuel": 95,
+              "id": "blue-1",
+              "max_ap": 4,
+              "name": "blue-1",
+              "organization": 65,
+              "reported_revision": 1,
+              "side": "blue",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-548000-5600000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-blue-reserve",
+              "fuel": 100,
+              "id": "blue-reserve",
+              "max_ap": 4,
+              "name": "blue-reserve",
+              "organization": 65,
+              "reported_revision": 1,
+              "side": "blue",
+              "status": "ready"
+            }
+          ]
+        },
+        "red": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "blue",
+            "day": 1,
+            "phase_index": 0
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-550000-5601000": "neutral",
+            "c-550500-5600500": "neutral",
+            "c-550500-5601000": "red",
+            "c-550500-5601500": "neutral",
+            "c-550500-5602000": "neutral",
+            "c-551000-5601000": "neutral",
+            "c-551000-5601500": "neutral",
+            "c-551000-5602000": "red"
+          },
+          "deviations": [],
+          "events": [],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "red",
+          "revision": 1,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-550500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-red-1",
+              "fuel": 100,
+              "id": "red-1",
+              "max_ap": 4,
+              "name": "red-1",
+              "organization": 65,
+              "reported_revision": 0,
+              "side": "red",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-551000-5602000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-red-reserve",
+              "fuel": 100,
+              "id": "red-reserve",
+              "max_ap": 4,
+              "name": "red-reserve",
+              "organization": 65,
+              "reported_revision": 0,
+              "side": "red",
+              "status": "ready"
+            }
+          ]
+        },
+        "revision": 1
+      },
+      {
+        "blue": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "blue",
+            "day": 1,
+            "phase_index": 0
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-548000-5600000": "blue",
+            "c-548000-5600500": "neutral",
+            "c-548000-5601000": "neutral",
+            "c-548500-5600000": "neutral",
+            "c-548500-5600500": "neutral",
+            "c-548500-5601000": "blue",
+            "c-548500-5601500": "neutral",
+            "c-549000-5601000": "blue",
+            "c-549500-5600500": "neutral",
+            "c-549500-5601000": "blue",
+            "c-549500-5601500": "neutral",
+            "c-550000-5601000": "neutral"
+          },
+          "deviations": [],
+          "events": [
+            {
+              "caused_by": "demo-0",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1,
+                "distance_m": 750.0
+              },
+              "expires_phase": 1,
+              "id": "m3-d3e12a52a23d404bc9c3ac3b",
+              "kind": "move",
+              "release_revision": 1,
+              "scope": [
+                "c-548500-5601000",
+                "c-549500-5601000"
+              ],
+              "summary": "机动已完成",
+              "visibility": "blue"
+            },
+            {
+              "caused_by": "demo-1",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1
+              },
+              "expires_phase": 1,
+              "id": "m3-0da4d470b60d91f8b7c42454",
+              "kind": "hold",
+              "release_revision": 2,
+              "scope": [
+                "c-548000-5600000"
+              ],
+              "summary": "部队开始休整",
+              "visibility": "blue"
+            }
+          ],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "blue",
+          "revision": 2,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 3,
+              "authority": "none",
+              "cell_id": "c-549500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 53,
+              "formation_id": "formation-blue-1",
+              "fuel": 95,
+              "id": "blue-1",
+              "max_ap": 4,
+              "name": "blue-1",
+              "organization": 65,
+              "reported_revision": 2,
+              "side": "blue",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 3,
+              "authority": "none",
+              "cell_id": "c-548000-5600000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-blue-reserve",
+              "fuel": 100,
+              "id": "blue-reserve",
+              "max_ap": 4,
+              "name": "blue-reserve",
+              "organization": 65,
+              "reported_revision": 2,
+              "side": "blue",
+              "status": "ready"
+            }
+          ]
+        },
+        "red": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "blue",
+            "day": 1,
+            "phase_index": 0
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-550000-5601000": "neutral",
+            "c-550500-5600500": "neutral",
+            "c-550500-5601000": "red",
+            "c-550500-5601500": "neutral",
+            "c-550500-5602000": "neutral",
+            "c-551000-5601000": "neutral",
+            "c-551000-5601500": "neutral",
+            "c-551000-5602000": "red"
+          },
+          "deviations": [],
+          "events": [],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "red",
+          "revision": 2,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-550500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-red-1",
+              "fuel": 100,
+              "id": "red-1",
+              "max_ap": 4,
+              "name": "red-1",
+              "organization": 65,
+              "reported_revision": 0,
+              "side": "red",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-551000-5602000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-red-reserve",
+              "fuel": 100,
+              "id": "red-reserve",
+              "max_ap": 4,
+              "name": "red-reserve",
+              "organization": 65,
+              "reported_revision": 0,
+              "side": "red",
+              "status": "ready"
+            }
+          ]
+        },
+        "revision": 2
+      },
+      {
+        "blue": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "red",
+            "day": 1,
+            "phase_index": 0
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-548000-5600000": "blue",
+            "c-548000-5600500": "neutral",
+            "c-548000-5601000": "neutral",
+            "c-548500-5600000": "neutral",
+            "c-548500-5600500": "neutral",
+            "c-548500-5601000": "blue",
+            "c-548500-5601500": "neutral",
+            "c-549000-5601000": "blue",
+            "c-549500-5600500": "neutral",
+            "c-549500-5601000": "blue",
+            "c-549500-5601500": "neutral",
+            "c-550000-5601000": "neutral"
+          },
+          "deviations": [],
+          "events": [
+            {
+              "caused_by": "demo-0",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1,
+                "distance_m": 750.0
+              },
+              "expires_phase": 1,
+              "id": "m3-d3e12a52a23d404bc9c3ac3b",
+              "kind": "move",
+              "release_revision": 1,
+              "scope": [
+                "c-548500-5601000",
+                "c-549500-5601000"
+              ],
+              "summary": "机动已完成",
+              "visibility": "blue"
+            },
+            {
+              "caused_by": "demo-1",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1
+              },
+              "expires_phase": 1,
+              "id": "m3-0da4d470b60d91f8b7c42454",
+              "kind": "hold",
+              "release_revision": 2,
+              "scope": [
+                "c-548000-5600000"
+              ],
+              "summary": "部队开始休整",
+              "visibility": "blue"
+            },
+            {
+              "caused_by": "demo-2",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {},
+              "expires_phase": 1,
+              "id": "m3-9e03c1a9c48260e64eba2105",
+              "kind": "phase",
+              "release_revision": 3,
+              "scope": [],
+              "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+              "visibility": "public"
+            }
+          ],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "blue",
+          "revision": 3,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 3,
+              "authority": "none",
+              "cell_id": "c-549500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 53,
+              "formation_id": "formation-blue-1",
+              "fuel": 95,
+              "id": "blue-1",
+              "max_ap": 4,
+              "name": "blue-1",
+              "organization": 65,
+              "reported_revision": 3,
+              "side": "blue",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 3,
+              "authority": "none",
+              "cell_id": "c-548000-5600000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-blue-reserve",
+              "fuel": 100,
+              "id": "blue-reserve",
+              "max_ap": 4,
+              "name": "blue-reserve",
+              "organization": 65,
+              "reported_revision": 3,
+              "side": "blue",
+              "status": "ready"
+            }
+          ]
+        },
+        "red": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "red",
+            "day": 1,
+            "phase_index": 0
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-550000-5601000": "neutral",
+            "c-550500-5600500": "neutral",
+            "c-550500-5601000": "red",
+            "c-550500-5601500": "neutral",
+            "c-550500-5602000": "neutral",
+            "c-551000-5601000": "neutral",
+            "c-551000-5601500": "neutral",
+            "c-551000-5602000": "red"
+          },
+          "deviations": [],
+          "events": [
+            {
+              "caused_by": "demo-2",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {},
+              "expires_phase": 1,
+              "id": "m3-9e03c1a9c48260e64eba2105",
+              "kind": "phase",
+              "release_revision": 3,
+              "scope": [],
+              "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+              "visibility": "public"
+            }
+          ],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "red",
+          "revision": 3,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-550500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-red-1",
+              "fuel": 100,
+              "id": "red-1",
+              "max_ap": 4,
+              "name": "red-1",
+              "organization": 65,
+              "reported_revision": 3,
+              "side": "red",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-551000-5602000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-red-reserve",
+              "fuel": 100,
+              "id": "red-reserve",
+              "max_ap": 4,
+              "name": "red-reserve",
+              "organization": 65,
+              "reported_revision": 3,
+              "side": "red",
+              "status": "ready"
+            }
+          ]
+        },
+        "revision": 3
+      },
+      {
+        "blue": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "red",
+            "day": 1,
+            "phase_index": 0
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-548000-5600000": "blue",
+            "c-548000-5600500": "neutral",
+            "c-548000-5601000": "neutral",
+            "c-548500-5600000": "neutral",
+            "c-548500-5600500": "neutral",
+            "c-548500-5601000": "blue",
+            "c-548500-5601500": "neutral",
+            "c-549000-5601000": "blue",
+            "c-549500-5600500": "neutral",
+            "c-549500-5601000": "blue",
+            "c-549500-5601500": "neutral",
+            "c-550000-5601000": "neutral"
+          },
+          "deviations": [],
+          "events": [
+            {
+              "caused_by": "demo-0",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1,
+                "distance_m": 750.0
+              },
+              "expires_phase": 1,
+              "id": "m3-d3e12a52a23d404bc9c3ac3b",
+              "kind": "move",
+              "release_revision": 1,
+              "scope": [
+                "c-548500-5601000",
+                "c-549500-5601000"
+              ],
+              "summary": "机动已完成",
+              "visibility": "blue"
+            },
+            {
+              "caused_by": "demo-1",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1
+              },
+              "expires_phase": 1,
+              "id": "m3-0da4d470b60d91f8b7c42454",
+              "kind": "hold",
+              "release_revision": 2,
+              "scope": [
+                "c-548000-5600000"
+              ],
+              "summary": "部队开始休整",
+              "visibility": "blue"
+            },
+            {
+              "caused_by": "demo-2",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {},
+              "expires_phase": 1,
+              "id": "m3-9e03c1a9c48260e64eba2105",
+              "kind": "phase",
+              "release_revision": 3,
+              "scope": [],
+              "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+              "visibility": "public"
+            }
+          ],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "blue",
+          "revision": 4,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 3,
+              "authority": "none",
+              "cell_id": "c-549500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 53,
+              "formation_id": "formation-blue-1",
+              "fuel": 95,
+              "id": "blue-1",
+              "max_ap": 4,
+              "name": "blue-1",
+              "organization": 65,
+              "reported_revision": 3,
+              "side": "blue",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 3,
+              "authority": "none",
+              "cell_id": "c-548000-5600000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-blue-reserve",
+              "fuel": 100,
+              "id": "blue-reserve",
+              "max_ap": 4,
+              "name": "blue-reserve",
+              "organization": 65,
+              "reported_revision": 3,
+              "side": "blue",
+              "status": "ready"
+            }
+          ]
+        },
+        "red": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "red",
+            "day": 1,
+            "phase_index": 0
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-550000-5601000": "neutral",
+            "c-550500-5600500": "neutral",
+            "c-550500-5601000": "red",
+            "c-550500-5601500": "neutral",
+            "c-550500-5602000": "neutral",
+            "c-551000-5601000": "neutral",
+            "c-551000-5601500": "neutral",
+            "c-551000-5602000": "red"
+          },
+          "deviations": [],
+          "events": [
+            {
+              "caused_by": "demo-2",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {},
+              "expires_phase": 1,
+              "id": "m3-9e03c1a9c48260e64eba2105",
+              "kind": "phase",
+              "release_revision": 3,
+              "scope": [],
+              "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+              "visibility": "public"
+            },
+            {
+              "caused_by": "demo-3",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1
+              },
+              "expires_phase": 1,
+              "id": "m3-70047e72a8e93b8a490c4286",
+              "kind": "defend",
+              "release_revision": 4,
+              "scope": [
+                "c-550500-5601000"
+              ],
+              "summary": "部队进入防御阵地",
+              "visibility": "red"
+            }
+          ],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "red",
+          "revision": 4,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 3,
+              "authority": "none",
+              "cell_id": "c-550500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-red-1",
+              "fuel": 100,
+              "id": "red-1",
+              "max_ap": 4,
+              "name": "red-1",
+              "organization": 65,
+              "reported_revision": 4,
+              "side": "red",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-551000-5602000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-red-reserve",
+              "fuel": 100,
+              "id": "red-reserve",
+              "max_ap": 4,
+              "name": "red-reserve",
+              "organization": 65,
+              "reported_revision": 4,
+              "side": "red",
+              "status": "ready"
+            }
+          ]
+        },
+        "revision": 4
+      },
+      {
+        "blue": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "red",
+            "day": 1,
+            "phase_index": 0
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-548000-5600000": "blue",
+            "c-548000-5600500": "neutral",
+            "c-548000-5601000": "neutral",
+            "c-548500-5600000": "neutral",
+            "c-548500-5600500": "neutral",
+            "c-548500-5601000": "blue",
+            "c-548500-5601500": "neutral",
+            "c-549000-5601000": "blue",
+            "c-549500-5600500": "neutral",
+            "c-549500-5601000": "blue",
+            "c-549500-5601500": "neutral",
+            "c-550000-5601000": "neutral"
+          },
+          "deviations": [],
+          "events": [
+            {
+              "caused_by": "demo-0",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1,
+                "distance_m": 750.0
+              },
+              "expires_phase": 1,
+              "id": "m3-d3e12a52a23d404bc9c3ac3b",
+              "kind": "move",
+              "release_revision": 1,
+              "scope": [
+                "c-548500-5601000",
+                "c-549500-5601000"
+              ],
+              "summary": "机动已完成",
+              "visibility": "blue"
+            },
+            {
+              "caused_by": "demo-1",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1
+              },
+              "expires_phase": 1,
+              "id": "m3-0da4d470b60d91f8b7c42454",
+              "kind": "hold",
+              "release_revision": 2,
+              "scope": [
+                "c-548000-5600000"
+              ],
+              "summary": "部队开始休整",
+              "visibility": "blue"
+            },
+            {
+              "caused_by": "demo-2",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {},
+              "expires_phase": 1,
+              "id": "m3-9e03c1a9c48260e64eba2105",
+              "kind": "phase",
+              "release_revision": 3,
+              "scope": [],
+              "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+              "visibility": "public"
+            }
+          ],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "blue",
+          "revision": 5,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 3,
+              "authority": "none",
+              "cell_id": "c-549500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 53,
+              "formation_id": "formation-blue-1",
+              "fuel": 95,
+              "id": "blue-1",
+              "max_ap": 4,
+              "name": "blue-1",
+              "organization": 65,
+              "reported_revision": 3,
+              "side": "blue",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 3,
+              "authority": "none",
+              "cell_id": "c-548000-5600000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-blue-reserve",
+              "fuel": 100,
+              "id": "blue-reserve",
+              "max_ap": 4,
+              "name": "blue-reserve",
+              "organization": 65,
+              "reported_revision": 3,
+              "side": "blue",
+              "status": "ready"
+            }
+          ]
+        },
+        "red": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "red",
+            "day": 1,
+            "phase_index": 0
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-550000-5601000": "neutral",
+            "c-550500-5600500": "neutral",
+            "c-550500-5601000": "red",
+            "c-550500-5601500": "neutral",
+            "c-550500-5602000": "neutral",
+            "c-551000-5601000": "neutral",
+            "c-551000-5601500": "neutral",
+            "c-551000-5602000": "red"
+          },
+          "deviations": [],
+          "events": [
+            {
+              "caused_by": "demo-2",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {},
+              "expires_phase": 1,
+              "id": "m3-9e03c1a9c48260e64eba2105",
+              "kind": "phase",
+              "release_revision": 3,
+              "scope": [],
+              "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+              "visibility": "public"
+            },
+            {
+              "caused_by": "demo-3",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1
+              },
+              "expires_phase": 1,
+              "id": "m3-70047e72a8e93b8a490c4286",
+              "kind": "defend",
+              "release_revision": 4,
+              "scope": [
+                "c-550500-5601000"
+              ],
+              "summary": "部队进入防御阵地",
+              "visibility": "red"
+            },
+            {
+              "caused_by": "demo-4",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1
+              },
+              "expires_phase": 1,
+              "id": "m3-cd8442f0022fa201964ef3b9",
+              "kind": "hold",
+              "release_revision": 5,
+              "scope": [
+                "c-551000-5602000"
+              ],
+              "summary": "部队开始休整",
+              "visibility": "red"
+            }
+          ],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "red",
+          "revision": 5,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 3,
+              "authority": "none",
+              "cell_id": "c-550500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-red-1",
+              "fuel": 100,
+              "id": "red-1",
+              "max_ap": 4,
+              "name": "red-1",
+              "organization": 65,
+              "reported_revision": 5,
+              "side": "red",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 3,
+              "authority": "none",
+              "cell_id": "c-551000-5602000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 50,
+              "formation_id": "formation-red-reserve",
+              "fuel": 100,
+              "id": "red-reserve",
+              "max_ap": 4,
+              "name": "red-reserve",
+              "organization": 65,
+              "reported_revision": 5,
+              "side": "red",
+              "status": "ready"
+            }
+          ]
+        },
+        "revision": 5
+      },
+      {
+        "blue": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "blue",
+            "day": 1,
+            "phase_index": 1
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-548000-5600000": "blue",
+            "c-548000-5600500": "blue",
+            "c-548000-5601000": "neutral",
+            "c-548500-5600000": "neutral",
+            "c-548500-5600500": "neutral",
+            "c-548500-5601000": "blue",
+            "c-548500-5601500": "neutral",
+            "c-549000-5601000": "blue",
+            "c-549500-5600500": "neutral",
+            "c-549500-5601000": "blue",
+            "c-549500-5601500": "neutral",
+            "c-550000-5601000": "neutral"
+          },
+          "deviations": [],
+          "events": [
+            {
+              "caused_by": "demo-0",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1,
+                "distance_m": 750.0
+              },
+              "expires_phase": 1,
+              "id": "m3-d3e12a52a23d404bc9c3ac3b",
+              "kind": "move",
+              "release_revision": 1,
+              "scope": [
+                "c-548500-5601000",
+                "c-549500-5601000"
+              ],
+              "summary": "机动已完成",
+              "visibility": "blue"
+            },
+            {
+              "caused_by": "demo-1",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1
+              },
+              "expires_phase": 1,
+              "id": "m3-0da4d470b60d91f8b7c42454",
+              "kind": "hold",
+              "release_revision": 2,
+              "scope": [
+                "c-548000-5600000"
+              ],
+              "summary": "部队开始休整",
+              "visibility": "blue"
+            },
+            {
+              "caused_by": "demo-2",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {},
+              "expires_phase": 1,
+              "id": "m3-9e03c1a9c48260e64eba2105",
+              "kind": "phase",
+              "release_revision": 3,
+              "scope": [],
+              "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+              "visibility": "public"
+            },
+            {
+              "caused_by": "demo-5",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "points": 2
+              },
+              "expires_phase": 1,
+              "id": "m3-2580668c4b1f192577bffbe4",
+              "kind": "objective",
+              "release_revision": 6,
+              "scope": [
+                "c-549500-5601000"
+              ],
+              "summary": "本阶段目标得分",
+              "visibility": "blue"
+            },
+            {
+              "caused_by": "demo-5",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 1
+              },
+              "effects": {},
+              "expires_phase": 2,
+              "id": "m3-877b777b05632e3382c75e7c",
+              "kind": "reinforcement_arrived",
+              "release_revision": 6,
+              "scope": [
+                "c-548000-5600500"
+              ],
+              "summary": "增援到达",
+              "visibility": "blue"
+            },
+            {
+              "caused_by": "demo-5",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 1
+              },
+              "effects": {},
+              "expires_phase": 2,
+              "id": "m3-f189ce98fad21b5b6faf63ed",
+              "kind": "phase",
+              "release_revision": 6,
+              "scope": [],
+              "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+              "visibility": "public"
+            }
+          ],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "blue",
+          "revision": 6,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-549500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 51,
+              "formation_id": "formation-blue-1",
+              "fuel": 95,
+              "id": "blue-1",
+              "max_ap": 4,
+              "name": "blue-1",
+              "organization": 67,
+              "reported_revision": 6,
+              "side": "blue",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-548000-5600000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 34,
+              "formation_id": "formation-blue-reserve",
+              "fuel": 100,
+              "id": "blue-reserve",
+              "max_ap": 4,
+              "name": "blue-reserve",
+              "organization": 77,
+              "reported_revision": 6,
+              "side": "blue",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-548000-5600500",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-blue-reinforcement"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 0,
+              "formation_id": "formation-blue-reinforcement",
+              "fuel": 100,
+              "id": "blue-reinforcement",
+              "max_ap": 4,
+              "name": "合成增援营",
+              "organization": 100,
+              "reported_revision": 6,
+              "side": "blue",
+              "status": "ready"
+            }
+          ]
+        },
+        "red": {
+          "capabilities": [
+            "m3:move",
+            "m3:hold",
+            "m3:defend",
+            "m3:recon",
+            "m3:resupply",
+            "m3:end_side"
+          ],
+          "clock": {
+            "active_side": "blue",
+            "day": 1,
+            "phase_index": 1
+          },
+          "contacts": [],
+          "contract_version": "0.2.0-m0.1",
+          "control": {
+            "c-550000-5601000": "neutral",
+            "c-550500-5600500": "neutral",
+            "c-550500-5601000": "red",
+            "c-550500-5601500": "neutral",
+            "c-550500-5602000": "neutral",
+            "c-551000-5601000": "neutral",
+            "c-551000-5601500": "neutral",
+            "c-551000-5602000": "red"
+          },
+          "deviations": [],
+          "events": [
+            {
+              "caused_by": "demo-2",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {},
+              "expires_phase": 1,
+              "id": "m3-9e03c1a9c48260e64eba2105",
+              "kind": "phase",
+              "release_revision": 3,
+              "scope": [],
+              "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+              "visibility": "public"
+            },
+            {
+              "caused_by": "demo-3",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1
+              },
+              "expires_phase": 1,
+              "id": "m3-70047e72a8e93b8a490c4286",
+              "kind": "defend",
+              "release_revision": 4,
+              "scope": [
+                "c-550500-5601000"
+              ],
+              "summary": "部队进入防御阵地",
+              "visibility": "red"
+            },
+            {
+              "caused_by": "demo-4",
+              "clock": {
+                "active_side": "red",
+                "day": 1,
+                "phase_index": 0
+              },
+              "effects": {
+                "ap_spent": 1
+              },
+              "expires_phase": 1,
+              "id": "m3-cd8442f0022fa201964ef3b9",
+              "kind": "hold",
+              "release_revision": 5,
+              "scope": [
+                "c-551000-5602000"
+              ],
+              "summary": "部队开始休整",
+              "visibility": "red"
+            },
+            {
+              "caused_by": "demo-5",
+              "clock": {
+                "active_side": "blue",
+                "day": 1,
+                "phase_index": 1
+              },
+              "effects": {},
+              "expires_phase": 2,
+              "id": "m3-f189ce98fad21b5b6faf63ed",
+              "kind": "phase",
+              "release_revision": 6,
+              "scope": [],
+              "summary": "行动方交接；模拟时间只随双方阶段结束而推进",
+              "visibility": "public"
+            }
+          ],
+          "integration_status": "synthetic-fixture",
+          "map_id": "m3-demo",
+          "map_version": "0.1.0",
+          "observer_side": "red",
+          "revision": 6,
+          "rules": {
+            "ap_budget": 4,
+            "ap_charge_at": "execution",
+            "hold_ap": 1,
+            "phase_minutes": 240,
+            "phases": [
+              "morning",
+              "afternoon",
+              "evening"
+            ]
+          },
+          "ruleset_id": "m3-campaign",
+          "ruleset_version": "0.1.0-m3",
+          "units": [
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-550500-5601000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-1"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 48,
+              "formation_id": "formation-red-1",
+              "fuel": 100,
+              "id": "red-1",
+              "max_ap": 4,
+              "name": "red-1",
+              "organization": 67,
+              "reported_revision": 6,
+              "side": "red",
+              "status": "ready"
+            },
+            {
+              "ammo": 100,
+              "ap": 4,
+              "authority": "none",
+              "cell_id": "c-551000-5602000",
+              "commander": {
+                "competence": 0.5,
+                "id": "commander-red-reserve"
+              },
+              "equipment": {
+                "fixture-vehicle": 10
+              },
+              "fatigue": 34,
+              "formation_id": "formation-red-reserve",
+              "fuel": 100,
+              "id": "red-reserve",
+              "max_ap": 4,
+              "name": "red-reserve",
+              "organization": 77,
+              "reported_revision": 6,
+              "side": "red",
+              "status": "ready"
+            }
+          ]
+        },
+        "revision": 6
+      }
+    ],
+    "known_control": {
+      "blue": {
+        "c-548000-5600000": "blue",
+        "c-548000-5600500": "blue",
+        "c-548000-5601000": "neutral",
+        "c-548500-5600000": "neutral",
+        "c-548500-5600500": "neutral",
+        "c-548500-5601000": "blue",
+        "c-548500-5601500": "neutral",
+        "c-549000-5601000": "blue",
+        "c-549500-5600500": "neutral",
+        "c-549500-5601000": "blue",
+        "c-549500-5601500": "neutral",
+        "c-550000-5601000": "neutral"
+      },
+      "red": {
+        "c-550000-5601000": "neutral",
+        "c-550500-5600500": "neutral",
+        "c-550500-5601000": "red",
+        "c-550500-5601500": "neutral",
+        "c-550500-5602000": "neutral",
+        "c-551000-5601000": "neutral",
+        "c-551000-5601500": "neutral",
+        "c-551000-5602000": "red"
+      }
+    },
+    "map_id": "m3-demo",
+    "map_version": "0.1.0",
+    "pending_commands": [],
+    "reports": {
+      "blue": [
+        {
+          "ammo": 100,
+          "ap": 4,
+          "authority": "none",
+          "cell_id": "c-549500-5601000",
+          "commander": {
+            "competence": 0.5,
+            "id": "commander-blue-1"
+          },
+          "equipment": {
+            "fixture-vehicle": 10
+          },
+          "fatigue": 51,
+          "formation_id": "formation-blue-1",
+          "fuel": 95,
+          "id": "blue-1",
+          "max_ap": 4,
+          "name": "blue-1",
+          "organization": 67,
+          "reported_revision": 6,
+          "side": "blue",
+          "status": "ready"
+        },
+        {
+          "ammo": 100,
+          "ap": 4,
+          "authority": "none",
+          "cell_id": "c-548000-5600000",
+          "commander": {
+            "competence": 0.5,
+            "id": "commander-blue-reserve"
+          },
+          "equipment": {
+            "fixture-vehicle": 10
+          },
+          "fatigue": 34,
+          "formation_id": "formation-blue-reserve",
+          "fuel": 100,
+          "id": "blue-reserve",
+          "max_ap": 4,
+          "name": "blue-reserve",
+          "organization": 77,
+          "reported_revision": 6,
+          "side": "blue",
+          "status": "ready"
+        },
+        {
+          "ammo": 100,
+          "ap": 4,
+          "authority": "none",
+          "cell_id": "c-548000-5600500",
+          "commander": {
+            "competence": 0.5,
+            "id": "commander-blue-reinforcement"
+          },
+          "equipment": {
+            "fixture-vehicle": 10
+          },
+          "fatigue": 0,
+          "formation_id": "formation-blue-reinforcement",
+          "fuel": 100,
+          "id": "blue-reinforcement",
+          "max_ap": 4,
+          "name": "合成增援营",
+          "organization": 100,
+          "reported_revision": 6,
+          "side": "blue",
+          "status": "ready"
+        }
+      ],
+      "red": [
+        {
+          "ammo": 100,
+          "ap": 4,
+          "authority": "none",
+          "cell_id": "c-550500-5601000",
+          "commander": {
+            "competence": 0.5,
+            "id": "commander-red-1"
+          },
+          "equipment": {
+            "fixture-vehicle": 10
+          },
+          "fatigue": 48,
+          "formation_id": "formation-red-1",
+          "fuel": 100,
+          "id": "red-1",
+          "max_ap": 4,
+          "name": "red-1",
+          "organization": 67,
+          "reported_revision": 6,
+          "side": "red",
+          "status": "ready"
+        },
+        {
+          "ammo": 100,
+          "ap": 4,
+          "authority": "none",
+          "cell_id": "c-551000-5602000",
+          "commander": {
+            "competence": 0.5,
+            "id": "commander-red-reserve"
+          },
+          "equipment": {
+            "fixture-vehicle": 10
+          },
+          "fatigue": 34,
+          "formation_id": "formation-red-reserve",
+          "fuel": 100,
+          "id": "red-reserve",
+          "max_ap": 4,
+          "name": "red-reserve",
+          "organization": 77,
+          "reported_revision": 6,
+          "side": "red",
+          "status": "ready"
+        }
+      ]
+    },
+    "revision": 6,
+    "rules": {
+      "ap_budget": 4,
+      "ap_charge_at": "execution",
+      "hold_ap": 1,
+      "phase_minutes": 240,
+      "phases": [
+        "morning",
+        "afternoon",
+        "evening"
+      ]
+    },
+    "ruleset_id": "m3-campaign",
+    "ruleset_version": "0.1.0-m3",
+    "scores": {
+      "blue": 2,
+      "red": 0
+    },
+    "seed": 1989,
+    "stocks": {
+      "blue": {
+        "ammo": 300,
+        "fuel": 300
+      },
+      "red": {
+        "ammo": 300,
+        "fuel": 300
+      }
+    },
+    "units": [
+      {
+        "ammo": 100,
+        "ap": 4,
+        "authority": "none",
+        "cell_id": "c-549500-5601000",
+        "commander": {
+          "competence": 0.5,
+          "id": "commander-blue-1"
+        },
+        "equipment": {
+          "fixture-vehicle": 10
+        },
+        "fatigue": 51,
+        "formation_id": "formation-blue-1",
+        "fuel": 95,
+        "id": "blue-1",
+        "max_ap": 4,
+        "name": "blue-1",
+        "organization": 67,
+        "reported_revision": 6,
+        "side": "blue",
+        "status": "ready"
+      },
+      {
+        "ammo": 100,
+        "ap": 4,
+        "authority": "none",
+        "cell_id": "c-548000-5600000",
+        "commander": {
+          "competence": 0.5,
+          "id": "commander-blue-reserve"
+        },
+        "equipment": {
+          "fixture-vehicle": 10
+        },
+        "fatigue": 34,
+        "formation_id": "formation-blue-reserve",
+        "fuel": 100,
+        "id": "blue-reserve",
+        "max_ap": 4,
+        "name": "blue-reserve",
+        "organization": 77,
+        "reported_revision": 6,
+        "side": "blue",
+        "status": "ready"
+      },
+      {
+        "ammo": 100,
+        "ap": 4,
+        "authority": "none",
+        "cell_id": "c-550500-5601000",
+        "commander": {
+          "competence": 0.5,
+          "id": "commander-red-1"
+        },
+        "equipment": {
+          "fixture-vehicle": 10
+        },
+        "fatigue": 48,
+        "formation_id": "formation-red-1",
+        "fuel": 100,
+        "id": "red-1",
+        "max_ap": 4,
+        "name": "red-1",
+        "organization": 67,
+        "reported_revision": 6,
+        "side": "red",
+        "status": "ready"
+      },
+      {
+        "ammo": 100,
+        "ap": 4,
+        "authority": "none",
+        "cell_id": "c-551000-5602000",
+        "commander": {
+          "competence": 0.5,
+          "id": "commander-red-reserve"
+        },
+        "equipment": {
+          "fixture-vehicle": 10
+        },
+        "fatigue": 34,
+        "formation_id": "formation-red-reserve",
+        "fuel": 100,
+        "id": "red-reserve",
+        "max_ap": 4,
+        "name": "red-reserve",
+        "organization": 77,
+        "reported_revision": 6,
+        "side": "red",
+        "status": "ready"
+      },
+      {
+        "ammo": 100,
+        "ap": 4,
+        "authority": "none",
+        "cell_id": "c-548000-5600500",
+        "commander": {
+          "competence": 0.5,
+          "id": "commander-blue-reinforcement"
+        },
+        "equipment": {
+          "fixture-vehicle": 10
+        },
+        "fatigue": 0,
+        "formation_id": "formation-blue-reinforcement",
+        "fuel": 100,
+        "id": "blue-reinforcement",
+        "max_ap": 4,
+        "name": "合成增援营",
+        "organization": 100,
+        "reported_revision": 6,
+        "side": "blue",
+        "status": "ready"
+      }
+    ]
+  }
+}

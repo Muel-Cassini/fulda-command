@@ -1,0 +1,100 @@
+{
+  "events": [
+    {
+      "id": "gap-fog",
+      "kind": "weather",
+      "title": "晨雾锁住富尔达河谷",
+      "description": "能见度低，空中支援无法起飞；这是开战第一小时的真正优势。",
+      "duration": 2,
+      "severity": 1200,
+      "visibility": "public",
+      "condition": {
+        "min_phase": 0,
+        "max_phase": 1
+      },
+      "chance": 1.0,
+      "cooldown": 1,
+      "scope": []
+    },
+    {
+      "id": "gap-jamming",
+      "kind": "comms",
+      "title": "电子压制：营连网中断",
+      "description": "跳频电台被压制，命令改由传令兵送达。",
+      "duration": 1,
+      "severity": 1250,
+      "visibility": "public",
+      "condition": {
+        "min_phase": 1,
+        "max_phase": 5
+      },
+      "chance": 0.7,
+      "cooldown": 2,
+      "scope": []
+    },
+    {
+      "id": "gap-air-window",
+      "kind": "weather",
+      "title": "天气窗口：A-10 进场",
+      "description": "云底抬高，空中力量短暂可用；二十分钟后天气再次关闭。",
+      "duration": 1,
+      "severity": 850,
+      "visibility": "public",
+      "condition": {
+        "min_phase": 1,
+        "max_phase": 3
+      },
+      "chance": 0.6,
+      "cooldown": 2,
+      "scope": []
+    },
+    {
+      "id": "gap-bridge",
+      "kind": "road",
+      "title": "许恩费尔德桥限行",
+      "description": "工兵准备爆破，难民与车队争用桥面。",
+      "duration": 1,
+      "severity": 1500,
+      "visibility": "public",
+      "condition": {
+        "min_phase": 2,
+        "max_phase": 4
+      },
+      "chance": 0.8,
+      "cooldown": 2,
+      "scope": []
+    },
+    {
+      "id": "gap-refugees",
+      "kind": "road",
+      "title": "难民潮堵塞 A7",
+      "description": "民用车辆与掉队单位占满道路，机动速度下降。",
+      "duration": 2,
+      "severity": 1350,
+      "visibility": "public",
+      "condition": {
+        "min_phase": 2,
+        "max_phase": 5
+      },
+      "chance": 0.7,
+      "cooldown": 2,
+      "scope": []
+    },
+    {
+      "id": "gap-friendly-fire",
+      "kind": "comms",
+      "title": "误击报告：7811 高地",
+      "description": "空中支援与地面识别冲突；报告与访谈对同一辆坦克给出不同结论。",
+      "duration": 1,
+      "severity": 1100,
+      "visibility": "public",
+      "condition": {
+        "min_phase": 5,
+        "max_phase": 7
+      },
+      "chance": 0.5,
+      "cooldown": 2,
+      "scope": []
+    }
+  ]
+}

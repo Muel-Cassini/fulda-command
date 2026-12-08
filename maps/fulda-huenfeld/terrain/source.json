@@ -1,0 +1,1 @@
+{"attribution":"Elevation: HVBG, modified/resampled; DHHN2016 NH. Transparent NoData outside source crop; clip terrain to vector/coverage.geojson.","bounds":[9.61,50.52,9.84,50.69],"encoding":"terrarium","maxzoom":11,"minzoom":10,"tileSize":256,"tiles":["terrain/{z}/{x}/{y}.png"],"type":"raster-dem"}
